@@ -86,8 +86,10 @@ export default function AuthCallbackPage() {
             avatarUrl,
           }),
         });
+        const redirectParam = searchParams.get('redirect');
+        const target = redirectParam ? decodeURIComponent(redirectParam) : '/';
         if (res.ok) {
-          router.replace('/');
+          router.replace(target);
         } else {
           router.replace('/auth/login?oauth_error=Profile_creation_failed');
         }
@@ -124,7 +126,9 @@ export default function AuthCallbackPage() {
       return;
     }
 
-    router.replace('/');
+    const searchParams = new URLSearchParams(window.location.search);
+    const redirectParam = searchParams.get('redirect');
+    router.replace(redirectParam ? decodeURIComponent(redirectParam) : '/');
   };
 
   const clearSupabaseSession = async () => {

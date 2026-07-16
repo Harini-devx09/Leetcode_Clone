@@ -16,6 +16,8 @@ function LoginContent() {
   const [error, setError] = useState('');
   const [touched, setTouched] = useState({ email: false, password: false });
 
+  const redirectTo = searchParams.get('redirect') || '/';
+
   useEffect(() => {
     const oauthError = searchParams.get('oauth_error');
     if (oauthError) {
@@ -48,7 +50,7 @@ function LoginContent() {
       return;
     }
 
-    router.push('/');
+    router.push(redirectTo);
   };
 
   const handleGoogleLogin = async () => {
@@ -56,7 +58,9 @@ function LoginContent() {
     setError('');
     const { error: authError } = await supabase.auth.signInWithOAuth({
       provider: 'google',
-      options: { redirectTo: `${window.location.origin}/auth/callback` },
+      options: {
+        redirectTo: `${window.location.origin}/auth/callback?redirect=${encodeURIComponent(redirectTo)}`,
+      },
     });
     if (authError) {
       setError(authError.message);
@@ -69,7 +73,9 @@ function LoginContent() {
     setError('');
     const { error: authError } = await supabase.auth.signInWithOAuth({
       provider: 'github',
-      options: { redirectTo: `${window.location.origin}/auth/callback` },
+      options: {
+        redirectTo: `${window.location.origin}/auth/callback?redirect=${encodeURIComponent(redirectTo)}`,
+      },
     });
     if (authError) {
       setError(authError.message);

@@ -46,7 +46,7 @@ Format the response strictly as a JSON object matching this schema:
 Do not wrap the JSON output in markdown blocks or prefix with anything. Return only the valid JSON.`;
 
       const response = await ai.models.generateContent({
-        model: 'gemini-3.5-flash',
+        model: 'gemini-2.0-flash',
         contents: prompt,
         config: {
           responseMimeType: 'application/json',

@@ -23,7 +23,7 @@ services:
     restart: unless-stopped
 
   server:
-    image: judge0/judge0:1.13.1
+    image: mrkushalsm/judge0
     container_name: judge0-server
     ports:
       - "2358:2358"
@@ -43,14 +43,14 @@ services:
       redis:
         condition: service_started
     volumes:
-      - /sys/fs/cgroup:/sys/fs/cgroup:ro
+      - /sys/fs/cgroup:/sys/fs/cgroup:rw
       - judge0-server-data:/tmp
     networks:
       - judge0-network
     restart: unless-stopped
 
   workers:
-    image: judge0/judge0:1.13.1
+    image: mrkushalsm/judge0
     container_name: judge0-workers
     command: ["/api/scripts/workers"]
     privileged: true
@@ -69,7 +69,7 @@ services:
       redis:
         condition: service_started
     volumes:
-      - /sys/fs/cgroup:/sys/fs/cgroup:ro
+      - /sys/fs/cgroup:/sys/fs/cgroup:rw
       - judge0-workers-data:/tmp
     networks:
       - judge0-network

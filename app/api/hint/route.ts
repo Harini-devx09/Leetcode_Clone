@@ -46,7 +46,7 @@ ${code}
 Give a subtle, helpful, and motivating hint (1-3 sentences) pointing them in the right direction. Do not write the full solution. Return as JSON with field "hint".`;
 
       const response = await ai.models.generateContent({
-        model: 'gemini-3.5-flash',
+        model: 'gemini-2.0-flash',
         contents: prompt,
         config: {
           responseMimeType: 'application/json',
