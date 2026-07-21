@@ -79,8 +79,8 @@ export default function PracticeArenaPage() {
       } else if (sortBy === 'acceptance') {
         comparison = parseFloat(a.acceptance) - parseFloat(b.acceptance);
       } else if (sortBy === 'difficulty') {
-        const order = { 'Easy': 1, 'Medium': 2, 'Hard': 3 };
-        comparison = order[a.difficulty] - order[b.difficulty];
+        const order: Record<string, number> = { 'Basic': 0, 'Easy': 1, 'Medium': 2, 'Hard': 3 };
+        comparison = (order[a.difficulty] ?? 0) - (order[b.difficulty] ?? 0);
       }
       return sortOrder === 'asc' ? comparison : -comparison;
     });
@@ -138,7 +138,7 @@ export default function PracticeArenaPage() {
         {/* Filters Panel */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-bg-card p-4 rounded-xl border border-border-card shadow-xs">
           <div className="flex flex-wrap items-center gap-2">
-            {['All Topics', 'Algorithms', 'Data Structures', 'Database'].map((category) => (
+            {(['All Topics', 'Algorithms', 'Database', 'Concurrency', 'Shell'] as const).map((category) => (
               <button
                 key={category}
                 onClick={() => { setSelectedCategory(category); setCurrentPage(1); }}

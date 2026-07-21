@@ -13,25 +13,12 @@ export default function ProblemPage() {
   const router = useRouter();
   const problemId = Number(params.id);
   const { streak, solveProblem, solvedIds: gameSolvedIds } = useGameState();
-  const [solvedProblemIds, setSolvedProblemIds] = useState<number[]>([1, 20]);
+  const [solvedProblemIds, setSolvedProblemIds] = useState<number[]>([]);
   const [userId, setUserId] = useState<string | null>(null);
 
   const problem = PROBLEMS_DATA.find((p) => p.id === problemId);
 
   useEffect(() => {
-    // Get authenticated user ID for DB writes.
-    supabase.auth.getSession().then(({ data: { session } }) => {
-      if (session?.user) setUserId(session.user.id);
-    });
-
-    const savedSolved = localStorage.getItem('leetcode_solved_ids');
-    if (savedSolved) {
-      try {
-        setSolvedProblemIds(JSON.parse(savedSolved));
-      } catch (err) {
-        console.error('Error loading solved IDs:', err);
-      }
-    }
     supabase.auth.getSession().then(({ data: { session } }) => {
       if (session?.user?.id) {
         setUserId(session.user.id);
@@ -41,7 +28,18 @@ export default function ProblemPage() {
         if (stored) setUserId(stored);
       }
     });
-  }, []);
+
+    const savedSolved = localStorage.getItem('leetcode_solved_ids');
+    if (savedSolved) {
+      try {
+        setSolvedProblemIds(JSON.parse(savedSolved));
+      } catch (err) {
+        console.error('Error loading solved IDs:', err);
+      }
+    } else if (gameSolvedIds && gameSolvedIds.length > 0) {
+      setSolvedProblemIds(gameSolvedIds);
+    }
+  }, [gameSolvedIds]);
 
   // Sync local solved IDs with game context when they change
   useEffect(() => {

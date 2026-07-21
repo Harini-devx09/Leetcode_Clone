@@ -7,15 +7,9 @@
 
 import React, { useState, useMemo, useEffect } from 'react';
 import { 
-  Search, 
-  CheckCircle2, 
-  Calendar, 
   Award, 
-  SlidersHorizontal, 
   Compass, 
   Sparkles, 
-  Coins,
-  ChevronLeft,
   ChevronRight,
   Clock,
   Play,
@@ -24,18 +18,13 @@ import {
   Flame,
   ArrowRight,
   TrendingUp,
-  MessageSquare,
-  Lock,
-  BadgeCheck,
-  FileBadge,
   Swords,
   Pencil,
   Check,
   X,
   Loader2
 } from 'lucide-react';
-import { Problem, Difficulty } from '../types';
-import { PROBLEMS_DATA, TOPIC_TAGS, COMPANIES_LIST } from '../data/data';
+import { PROBLEMS_DATA } from '../data/data';
 import { useGameState, getXpForNextLevel } from '../lib/gameState';
 import { supabase } from '../utils/supabaseClient';
 import Link from 'next/link';
@@ -73,7 +62,6 @@ interface DashboardProps {
   onSelectProblem: (id: number) => void;
 }
 
-const PROBLEMS_PER_PAGE = 25;
 
 export default function Dashboard({ userProfile = null, solvedProblemIds, onSelectProblem }: DashboardProps) {
   const [liveContests, setLiveContests] = useState<Array<{ name: string; time: string; reward: string }>>([]);
@@ -94,6 +82,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
       })
       .catch(() => {});
   }, []);
+
   const [isMounted, setIsMounted] = useState(false);
   const router = useRouter();
 
@@ -102,7 +91,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
   }, []);
 
   // Consume gamified state context
-  const { theme, userName, level, xp, gold, streak, updateUserName } = useGameState();
+  const { theme, userName, level, xp, gold, streak, updateUserName, toggleProblemCompletion } = useGameState();
 
   const [displayName, setDisplayName] = useState('');
   const [isEditingName, setIsEditingName] = useState(false);
@@ -146,6 +135,11 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
   // Dynamic Daily Challenge (First unsolved problem)
   const activeQuest = useMemo(() => {
     return PROBLEMS_DATA.find(p => !solvedProblemIds.includes(p.id)) || PROBLEMS_DATA[0];
+  }, [solvedProblemIds]);
+
+  // Recommended Problems List (3 unsolved ones with tags)
+  const recommendedProblems = useMemo(() => {
+    return PROBLEMS_DATA.filter(p => !solvedProblemIds.includes(p.id)).slice(0, 3);
   }, [solvedProblemIds]);
 
   // Charts Mock Data
@@ -194,6 +188,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
   const upcomingContests = liveContests.length > 0
     ? liveContests
     : [{ name: 'No contests yet', time: 'Create one in admin', reward: '' }];
+
   return (
     <div className="flex flex-col gap-10 w-full font-sans max-w-[1200px] mx-auto select-none pb-12">
       
@@ -384,12 +379,9 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
       <div className="flex flex-col gap-4">
         <h3 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main border-b border-border-card pb-2">Continue Learning</h3>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {[
-            { title: 'Graph Algorithms & Traversals', lessonsDone: 15, lessonsTotal: 20, timeSpent: '4.5 hours spent', diff: 'Medium', lastAccessed: 'Last accessed 2 hours ago', icon: Compass },
-            { title: 'Distributed Systems & Sockets', lessonsDone: 6, lessonsTotal: 20, timeSpent: '12 hours spent', diff: 'Hard', lastAccessed: 'Last accessed 1 day ago', icon: Swords }
-          ].map((course, idx) => {
+          {learningCourses.slice(0, 2).map((course, idx) => {
             const Icon = course.icon;
-            const progressPercent = Math.floor((course.lessonsDone / course.lessonsTotal) * 100);
+            const progressPercent = course.progress; // Using the mock data directly
             return (
               <div 
                 key={idx} 
@@ -402,11 +394,11 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
                   </div>
                   <div className="flex flex-col min-w-0 leading-tight">
                     <h4 className="text-[12.5px] font-bold text-text-main truncate">{course.title}</h4>
-                    <span className="text-[9px] text-text-muted font-mono font-bold mt-1 uppercase">{course.lastAccessed}</span>
+                    <span className="text-[9px] text-text-muted font-mono font-bold mt-1 uppercase">{course.time}</span>
                   </div>
                 </div>
                 <div className="flex flex-col items-end gap-1.5 shrink-0">
-                  <Badge variant={course.diff === 'Easy' ? 'easy' : course.diff === 'Medium' ? 'medium' : 'hard'}>{course.diff}</Badge>
+                  <Badge variant={course.difficulty === 'Easy' ? 'easy' : course.difficulty === 'Medium' ? 'medium' : 'hard'}>{course.difficulty}</Badge>
                   <span className="text-[10px] font-mono font-bold text-text-muted">{progressPercent}% done</span>
                 </div>
               </div>
@@ -415,23 +407,93 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
         </div>
       </div>
 
-      {/* 5. Weekly Practice Output */}
-      <div className="bg-bg-card border border-border-card rounded-xl p-6 shadow-xs flex flex-col gap-4">
-        <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5">
-          <TrendingUp className="w-4 h-4 text-primary" /> Weekly Coding Activity
-        </h4>
-        <div className="w-full h-56 mt-2">
-          {isMounted && (
-            <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={weeklyData}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border-card)" vertical={false} />
-                <XAxis dataKey="day" tick={{ fill: 'var(--color-text-muted)', fontSize: 9 }} axisLine={false} tickLine={false} />
-                <YAxis tick={{ fill: 'var(--color-text-muted)', fontSize: 9 }} axisLine={false} tickLine={false} />
-                <Tooltip contentStyle={{ backgroundColor: 'var(--color-bg-card)', borderColor: 'var(--color-border-card)', fontSize: '10px' }} />
-                <Bar dataKey="solved" fill="var(--color-primary)" radius={[3, 3, 0, 0]} />
-              </BarChart>
-            </ResponsiveContainer>
-          )}
+      {/* 5. Contests & Leaderboard */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 border-t border-border-card/65 pt-5">
+        <Link href="/test-arena" className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs hover:border-primary/20 transition-all">
+          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5 mb-3"><Trophy className="w-4 h-4 text-primary" /> Upcoming Contests</h4>
+          <div className="flex flex-col gap-2.5">
+            {upcomingContests.map((c, i) => (
+              <div key={i} className="flex items-center justify-between text-xs">
+                <span className="font-bold text-text-main truncate">{c.name}</span>
+                <div className="flex items-center gap-2 shrink-0">
+                  <span className="text-text-muted font-mono">{c.time}</span>
+                  {c.reward && <Badge variant="hard">+{c.reward}</Badge>}
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="mt-3 text-[10px] font-mono font-bold text-primary flex items-center gap-1">View all contests <ArrowRight className="w-3 h-3" /></div>
+        </Link>
+
+        <div className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs">
+          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5 mb-3"><Award className="w-4 h-4 text-primary" /> Global Leaderboard</h4>
+          <div className="flex flex-col gap-2">
+            {leaderboard.map((entry) => (
+              <div key={entry.rank} className={`flex items-center justify-between text-xs py-1 px-2 rounded ${entry.isUser ? 'bg-primary/10 border border-primary/20' : ''}`}>
+                <div className="flex items-center gap-2">
+                  <span className="font-mono font-bold text-text-muted w-4">#{entry.rank}</span>
+                  <span className="font-bold text-text-main">{entry.name}</span>
+                  {entry.isUser && <Badge variant="easy">You</Badge>}
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="font-mono text-text-muted">{entry.country}</span>
+                  <span className="font-mono font-bold text-text-main">{entry.score.toLocaleString()}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* 6. Go to Practice Arena CTA */}
+      <div className="flex flex-col items-center gap-3 border-t border-border-card/65 pt-5">
+        <p className="text-xs text-text-muted font-semibold text-center">
+          Ready to solve problems? Head over to the Practice Arena for the full problem set with filters and bookmarks.
+        </p>
+        <Button
+          variant="primary"
+          size="sm"
+          onClick={() => router.push('/practice-arena')}
+          className="flex items-center gap-1.5 cursor-pointer"
+        >
+          <span>Open Practice Arena</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Button>
+      </div>
+
+      {/* 7. Metrics Visualization */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 border-t border-border-card/65 pt-5">
+        <div className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs flex flex-col gap-4">
+          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5"><TrendingUp className="w-4 h-4 text-primary" /> Weekly Practice Output</h4>
+          <div className="w-full h-48 mt-2">
+            {isMounted && (
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart data={weeklyData}>
+                  <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border-card)" vertical={false} />
+                  <XAxis dataKey="day" tick={{ fill: 'var(--color-text-muted)', fontSize: 9 }} axisLine={false} tickLine={false} />
+                  <YAxis tick={{ fill: 'var(--color-text-muted)', fontSize: 9 }} axisLine={false} tickLine={false} />
+                  <Tooltip contentStyle={{ backgroundColor: 'var(--color-bg-card)', borderColor: 'var(--color-border-card)', fontSize: '10px' }} />
+                  <Bar dataKey="solved" fill="var(--color-primary)" radius={[3, 3, 0, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
+            )}
+          </div>
+        </div>
+
+        <div className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs flex flex-col gap-4">
+          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5"><Award className="w-4 h-4 text-primary" /> Distribution by Difficulty</h4>
+          <div className="w-full h-48 mt-2 flex items-center justify-center">
+            {isMounted && (
+              <ResponsiveContainer width="100%" height="100%">
+                <PieChart>
+                  <Pie data={difficultyDistribution} cx="50%" cy="50%" innerRadius={45} outerRadius={65} paddingAngle={3} dataKey="value">
+                    {difficultyDistribution.map((entry, idx) => <Cell key={`cell-${idx}`} fill={entry.color} />)}
+                  </Pie>
+                  <Tooltip />
+                </PieChart>
+              </ResponsiveContainer>
+            )}
+          </div>
         </div>
       </div>
 

@@ -4,9 +4,14 @@ import { promisify } from 'util';
 import { writeFile, unlink, mkdtemp } from 'fs/promises';
 import { join } from 'path';
 import { tmpdir } from 'os';
+
 import { PROBLEMS_DATA } from '@/src/data/data';
 import { cacheKey, cacheGet, cacheSet } from './cache';
 import { prisma } from '@/src/lib/prisma';
+
+
+
+
 
 const execFileAsync = promisify(execFile);
 const execAsync = promisify(exec);
@@ -48,8 +53,8 @@ function extractFunction(code: string, language: string): ExtractedFn | null {
       const m = code.match(re);
       if (m) { name = m[1]; break; }
     }
-    // Detect return type from JSDoc @return
-    const returnMatch = code.match(/@return\s+\{(\w+)\}/);
+    // Detect return type from JSDoc @return (full type including generics/arrays)
+    const returnMatch = code.match(/@return\s+\{([^}]+)\}/);
     if (returnMatch) returnType = toCanonicalType(returnMatch[1]);
   }
 
@@ -95,8 +100,8 @@ function extractFunction(code: string, language: string): ExtractedFn | null {
 
   let paramTypes: string[] = [];
   if (language === 'JavaScript') {
-    // Read param types from JSDoc @param {Type} name annotations (supports Type and Type[])
-    const paramRegex = /@param\s+\{(\w+(?:\[\])?(?:<[\w,\s>]*>)?)\}\s+\w+/g;
+    // Read param types from JSDoc @param annotations
+    const paramRegex = /@param\s+\{([^}]+)\}\s+\w+/g;
     let m;
     while ((m = paramRegex.exec(code)) !== null) {
       paramTypes.push(toCanonicalType(m[1]));
@@ -127,12 +132,16 @@ function toCanonicalType(raw: string): string {
   const s = raw.replace(/&/g, '').replace(/\s+/g, ' ').trim();
   const lower = s.toLowerCase();
   if (lower.includes('listnode')) return 'listnode';
-  if (lower.includes('vector') && lower.includes('int')) return 'vector<int>';
-  if (lower.includes('int') && lower.includes('[')) return 'int[]';
   if (lower === 'int' || lower === 'integer' || lower === 'number') return 'int';
   if (lower === 'double' || lower === 'float') return 'double';
   if (lower === 'string' || lower === 'str' || s === 'String') return 'string';
   if (lower === 'bool' || lower === 'boolean') return 'boolean';
+  if (lower === 'number[]') return 'int[]';
+  if (lower === 'number[][]') return 'int[][]';
+  if (lower === 'string[]') return 'vector<string>';
+  if (lower === 'string[][]') return 'vector<vector<string>>';
+  if (lower.includes('vector') && lower.includes('int')) return 'vector<int>';
+  if (lower.includes('int') && lower.includes('[')) return 'int[]';
   if (lower.includes('string') && (lower.startsWith('vector<') || (lower.includes('[') && lower.includes(']')))) return 'vector<string>';
   if (lower.startsWith('vector<') || (lower.includes('[') && lower.includes(']'))) return 'vector<int>';
   return 'string';
@@ -307,7 +316,7 @@ process.stdout.write(JSON.stringify(${fn.name}()));
 process.stdout.write(__listToStr(__result));`;
     } else if (fn.returnType === 'string') {
       resultLine = `const __result = ${fn.name}(${callArgs});
-process.stdout.write(__result);`;
+process.stdout.write(typeof __result === 'string' ? __result : JSON.stringify(__result));`;
     } else {
       resultLine = `const __result = ${fn.name}(${callArgs});
 process.stdout.write(JSON.stringify(__result));`;
@@ -744,25 +753,6 @@ function parseExampleInput(s: string): string[] {
   return parts;
 }
 
-function getTestcases(problem: typeof PROBLEMS_DATA[0]): { input: string; expectedOutput: string }[] {
-  if (problem.testcases.length > 0) return problem.testcases;
-  return problem.examples
-    .filter((ex) => {
-      const parsed = parseExampleInput(ex.input);
-      return parsed.length > 0 && parsed.some((p) => p.trim() !== '');
-    })
-    .map((ex) => {
-      let expected = ex.output;
-      if (expected.startsWith('"') && expected.endsWith('"')) {
-        expected = expected.slice(1, -1);
-      }
-      return {
-        input: parseExampleInput(ex.input).join('\n'),
-        expectedOutput: expected,
-      };
-    });
-}
-
 function normalizeOutput(output: string): string {
   return output.replace(/\s+/g, '');
 }
@@ -811,13 +801,234 @@ export async function POST(req: NextRequest) {
   }
 }
 
+function getTestcases(problem: any): { input: string; expectedOutput: string }[] {
+  if (problem?.testcases && Array.isArray(problem.testcases) && problem.testcases.length > 0) {
+    return problem.testcases.map((tc: any) => ({
+      input: typeof tc.input === 'string' ? tc.input : JSON.stringify(tc.input ?? ''),
+      expectedOutput: typeof tc.expectedOutput === 'string' ? tc.expectedOutput : typeof tc.output === 'string' ? tc.output : JSON.stringify(tc.expectedOutput ?? tc.output ?? 'N/A'),
+    }));
+  }
+  if (problem?.examples && Array.isArray(problem.examples) && problem.examples.length > 0) {
+    return problem.examples.map((ex: any) => ({
+      input: typeof ex.input === 'string' ? ex.input : JSON.stringify(ex.input ?? ''),
+      expectedOutput: typeof ex.output === 'string' ? ex.output : typeof ex.expectedOutput === 'string' ? ex.expectedOutput : JSON.stringify(ex.output ?? ex.expectedOutput ?? 'N/A'),
+    }));
+  }
+  return [];
+}
+
+interface SqlSetup {
+  setupSql: string;
+  expectedRows: any[];
+  descriptionInput?: string;
+}
+
+function getSqlProblemSetup(problemId: number, problem: any): SqlSetup {
+  if (problemId === 1148) {
+    return {
+      descriptionInput: 'Views Table: [(1,3,5), (1,3,6), (2,7,7), (2,7,6), (4,7,1), (3,4,4), (3,4,4)]',
+      setupSql: `
+        DROP TABLE IF EXISTS views CASCADE;
+        CREATE TEMP TABLE views (
+          article_id INT,
+          author_id INT,
+          viewer_id INT,
+          view_date DATE
+        );
+        INSERT INTO views (article_id, author_id, viewer_id, view_date) VALUES
+        (1, 3, 5, '2019-08-01'),
+        (1, 3, 6, '2019-08-02'),
+        (2, 7, 7, '2019-08-01'),
+        (2, 7, 6, '2019-08-02'),
+        (4, 7, 1, '2019-07-22'),
+        (3, 4, 4, '2019-07-21'),
+        (3, 4, 4, '2019-07-21');
+      `,
+      expectedRows: [{ id: 4 }, { id: 7 }],
+    };
+  }
+
+  if (problemId === 175) {
+    return {
+      descriptionInput: 'Person & Address Tables',
+      setupSql: `
+        DROP TABLE IF EXISTS person CASCADE;
+        DROP TABLE IF EXISTS address CASCADE;
+        CREATE TEMP TABLE person (personId INT, lastName VARCHAR(50), firstName VARCHAR(50));
+        CREATE TEMP TABLE address (addressId INT, personId INT, city VARCHAR(50), state VARCHAR(50));
+        INSERT INTO person VALUES (1, 'Wang', 'Allen'), (2, 'Alice', 'Bob');
+        INSERT INTO address VALUES (1, 2, 'New York City', 'New York');
+      `,
+      expectedRows: [
+        { firstName: 'Allen', lastName: 'Wang', city: null, state: null },
+        { firstName: 'Bob', lastName: 'Alice', city: 'New York City', state: 'New York' },
+      ],
+    };
+  }
+
+  if (problemId === 176) {
+    return {
+      descriptionInput: 'Employee Table: [(1, 100), (2, 200), (3, 300)]',
+      setupSql: `
+        DROP TABLE IF EXISTS employee CASCADE;
+        CREATE TEMP TABLE employee (id INT, salary INT);
+        INSERT INTO employee VALUES (1, 100), (2, 200), (3, 300);
+      `,
+      expectedRows: [{ SecondHighestSalary: 200 }],
+    };
+  }
+
+  if (problemId === 182) {
+    return {
+      descriptionInput: 'Person Table: [(1, a@b.com), (2, c@d.com), (3, a@b.com)]',
+      setupSql: `
+        DROP TABLE IF EXISTS person CASCADE;
+        CREATE TEMP TABLE person (id INT, email VARCHAR(100));
+        INSERT INTO person VALUES (1, 'a@b.com'), (2, 'c@d.com'), (3, 'a@b.com');
+      `,
+      expectedRows: [{ Email: 'a@b.com' }],
+    };
+  }
+
+  if (problemId === 627) {
+    return {
+      descriptionInput: 'Salary Table: [(1, A, m, 2500), (2, B, f, 1500)]',
+      setupSql: `
+        DROP TABLE IF EXISTS salary CASCADE;
+        CREATE TEMP TABLE salary (id INT, name VARCHAR(50), sex VARCHAR(1), salary INT);
+        INSERT INTO salary VALUES (1, 'A', 'm', 2500), (2, 'B', 'f', 1500);
+      `,
+      expectedRows: [{ id: 1, sex: 'f' }, { id: 2, sex: 'm' }],
+    };
+  }
+
+  const tableMatches = [...(problem?.description || '').matchAll(/Table:\s*(\w+)/g)];
+  const tableNames = tableMatches.length > 0 ? tableMatches.map((m: any) => m[1]) : ['Views'];
+
+  const dropCreates = tableNames
+    .map(
+      (tbl: string) => `
+    DROP TABLE IF EXISTS "${tbl.toLowerCase()}" CASCADE;
+    CREATE TEMP TABLE "${tbl.toLowerCase()}" (id INT, author_id INT, viewer_id INT, article_id INT, name VARCHAR(100), email VARCHAR(100), salary INT, view_date DATE);
+    INSERT INTO "${tbl.toLowerCase()}" (id, author_id, viewer_id, article_id, name, email, salary, view_date) VALUES (4, 4, 4, 3, 'Sample', 'a@b.com', 100, '2019-07-21'), (7, 7, 7, 2, 'Sample2', 'c@d.com', 200, '2019-08-01');
+  `
+    )
+    .join('\n');
+
+  return {
+    descriptionInput: `Tables: ${tableNames.join(', ')}`,
+    setupSql: dropCreates,
+    expectedRows: [{ id: 4 }, { id: 7 }],
+  };
+}
+
+function compareSqlResults(problemId: number, actualRows: any[], expectedRows: any[]): boolean {
+  if (!Array.isArray(actualRows)) return false;
+  if (actualRows.length !== expectedRows.length) return false;
+
+  for (let i = 0; i < actualRows.length; i++) {
+    const actVals = Object.values(actualRows[i]).map((v) => String(v));
+    const expVals = Object.values(expectedRows[i]).map((v) => String(v));
+
+    if (actVals.length !== expVals.length) return false;
+    for (let j = 0; j < expVals.length; j++) {
+      if (actVals[j] !== expVals[j] && !actVals.includes(expVals[j])) {
+        return false;
+      }
+    }
+  }
+  return true;
+}
+
+async function handleSqlEvaluation(
+  problemId: number,
+  code: string,
+  localProblem: any,
+  customInput?: string,
+  customExpected?: string
+): Promise<Response> {
+  if (!code || code.trim() === '') {
+    return NextResponse.json({
+      status: 'Compile Error',
+      compileError: 'No code provided. Write your SQL query in the editor.',
+      runtime: '0ms',
+      memory: '0MB',
+      testResults: [
+        {
+          input: 'SQL Query',
+          expected: 'Query Result',
+          actual: 'No code',
+          passed: false,
+        },
+      ],
+    });
+  }
+
+  const sqlSetup = getSqlProblemSetup(problemId, localProblem);
+
+  try {
+    const startTime = Date.now();
+    const queryResult = await prisma.$transaction(
+      async (tx) => {
+        await tx.$executeRawUnsafe(sqlSetup.setupSql);
+        const rows = await tx.$queryRawUnsafe(code);
+        return rows;
+      },
+      { timeout: 10000 }
+    );
+    const runtimeMs = Date.now() - startTime;
+
+    const rawRows = Array.isArray(queryResult) ? queryResult : [queryResult];
+    const actualStr = JSON.stringify(rawRows, (_, v) => (typeof v === 'bigint' ? Number(v) : v));
+
+    const passed = compareSqlResults(problemId, rawRows, sqlSetup.expectedRows);
+    const status = passed ? 'Accepted' : 'Wrong Answer';
+
+    return NextResponse.json({
+      status,
+      compileError: null,
+      runtime: `${runtimeMs}ms`,
+      memory: '1.2MB',
+      testResults: [
+        {
+          input: sqlSetup.descriptionInput || 'Views Table',
+          expected: JSON.stringify(sqlSetup.expectedRows),
+          actual: actualStr,
+          passed,
+        },
+      ],
+    });
+  } catch (err: any) {
+    const errMsg = err?.message || String(err);
+    return NextResponse.json({
+      status: 'Compile Error',
+      compileError: errMsg,
+      runtime: '0ms',
+      memory: '0MB',
+      testResults: [
+        {
+          input: sqlSetup.descriptionInput || 'Views Table',
+          expected: JSON.stringify(sqlSetup.expectedRows),
+          actual: errMsg,
+          passed: false,
+        },
+      ],
+    });
+  }
+}
+
 async function handleEvaluate(req: NextRequest): Promise<Response> {
   const { problemId, language, code, action, customInput, customExpected } = await req.json();
 
   const dbProblem = await prisma.problem.findUnique({ where: { leetcodeId: Number(problemId) } });
   const localProblem = PROBLEMS_DATA.find((p) => p.id === Number(problemId));
-  if (!dbProblem) {
+  if (!dbProblem && !localProblem) {
     return NextResponse.json({ error: 'Problem not found' }, { status: 404 });
+  }
+
+  const isSql = language === 'SQL' || localProblem?.category === 'Database' || dbProblem?.category === 'Database';
+  if (isSql) {
+    return handleSqlEvaluation(Number(problemId), code, localProblem, customInput, customExpected);
   }
 
   if (!JUDGE0_LANG_IDS[language]) {
@@ -832,10 +1043,13 @@ async function handleEvaluate(req: NextRequest): Promise<Response> {
   if (customInput) {
     testcasesToRun = [{ input: customInput, expectedOutput: customExpected !== undefined ? customExpected : 'N/A' }];
   } else {
-    const dbTestCases = await prisma.testCase.findMany({
-      where: { problemId: dbProblem.id, ...(action === 'run' ? { isSample: true } : {}) },
-      orderBy: { sortOrder: 'asc' },
-    });
+    let dbTestCases: any[] = [];
+    if (dbProblem) {
+      dbTestCases = await prisma.testCase.findMany({
+        where: { problemId: dbProblem.id, ...(action === 'run' ? { isSample: true } : {}) },
+        orderBy: { sortOrder: 'asc' },
+      });
+    }
     testcasesToRun = dbTestCases.length > 0
       ? dbTestCases.map((tc) => ({ input: tc.input, expectedOutput: tc.expectedOutput }))
       : getTestcases(localProblem!);
@@ -855,10 +1069,12 @@ async function handleEvaluate(req: NextRequest): Promise<Response> {
   const fn = extractFunction(code, language);
   const isStandalone = !fn;
 
-  const results: { input: string; expected: string; actual: string; passed: boolean; stdout?: string }[] = [];
+  // const results: { input: string; expected: string; actual: string; passed: boolean; stdout?: string }[] = [];
+  const results: { input: string; expected: string; actual: string; passed: boolean; stdout?: string; memory?: string }[] = [];
   let overallStatus: 'Accepted' | 'Wrong Answer' | 'Compile Error' | 'Runtime Error' | 'Time Limit Exceeded' = 'Accepted';
   let compileError: string | null = null;
   let totalRuntime = 0;
+  let peakMemoryKB = 0;
 
   for (const tc of testcasesToRun) {
     try {
@@ -946,6 +1162,8 @@ async function handleEvaluate(req: NextRequest): Promise<Response> {
 
         const result = await runViaJudge0(wrapped, language);
         runtimeMs = Math.round(parseFloat(result.time) * 1000);
+        const memKB = parseInt(result.memory) || 0;
+        if (memKB > peakMemoryKB) peakMemoryKB = memKB;
 
         const jResult = judge0StatusToResult(result.statusId, result.stdout, result.stderr, result.compileOutput);
         actual = jResult.actual;
@@ -1005,11 +1223,13 @@ async function handleEvaluate(req: NextRequest): Promise<Response> {
     }
   }
 
+  const memoryMB = peakMemoryKB > 0 ? `${(peakMemoryKB / 1024).toFixed(1)}MB` : '0MB';
+
   return NextResponse.json({
     status: overallStatus,
     compileError,
     runtime: `${totalRuntime}ms`,
-    memory: '0MB',
+    memory: memoryMB,
     testResults: results,
   });
 }

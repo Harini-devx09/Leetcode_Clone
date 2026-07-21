@@ -24,6 +24,8 @@ import {
 import { useGameState } from '@/src/lib/gameState';
 import { supabase } from '@/src/utils/supabaseClient';
 
+const ADMIN_EMAIL = 'deepika.tiwari.1408@gmail.com';
+
 interface SidebarProps {
   isMobileOpen: boolean;
   onMobileClose: () => void;
@@ -39,9 +41,15 @@ export default function LeftSidebar({
 }: SidebarProps) {
   const pathname = usePathname();
   const { userName } = useGameState();
+  
+  // State from HEAD (User Profile)
   const [profileName, setProfileName] = useState(userName || 'User');
   const [profileEmail, setProfileEmail] = useState('Premium Student');
+  
+  // State from Incoming Branch (Admin Check)
+  const [isAdmin, setIsAdmin] = useState(false);
 
+  // Effect from HEAD: Fetch session data from Supabase
   useEffect(() => {
     async function fetchSession() {
       try {
@@ -52,6 +60,7 @@ export default function LeftSidebar({
             .select('name, email')
             .eq('id', session.user.id)
             .maybeSingle();
+            
           if (profile?.name) {
             setProfileName(profile.name);
           } else if (session.user.user_metadata?.full_name) {
@@ -68,7 +77,13 @@ export default function LeftSidebar({
     fetchSession();
   }, [userName]);
 
-  const menuItems = [
+  // Effect from Incoming Branch: Check Admin status
+  useEffect(() => {
+    const email = localStorage.getItem('codenode_user_email') || '';
+    setIsAdmin(email === ADMIN_EMAIL);
+  }, []);
+
+  const allMenuItems = [
     { name: 'Dashboard', icon: LayoutDashboard, path: '/' },
     { name: 'Code Smash', icon: Gamepad2, path: '/code-smash' },
     { name: 'Practice Arena', icon: Swords, path: '/practice-arena' },
@@ -78,6 +93,8 @@ export default function LeftSidebar({
     { name: 'Profile', icon: User, path: '/profile' },
     { name: 'Admin', icon: Settings, path: '/admin/contests' }
   ];
+
+  const menuItems = allMenuItems.filter((item) => item.name !== 'Admin' || isAdmin);
 
   return (
     <>
