@@ -772,9 +772,6 @@ export default function Workspace({
             <Star className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-yellow-500' : ''}`} />
           </button>
           <div className="h-4 w-px bg-elevated" />
-          <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/10">
-            JS / Python
-          </span>
         </div>
       </div>
 

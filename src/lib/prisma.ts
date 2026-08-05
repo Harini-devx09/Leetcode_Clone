@@ -6,13 +6,26 @@ const globalForPrisma = globalThis as unknown as {
   prisma: PrismaClient | undefined
 }
 
+function parseConnectionString(url: string) {
+  const parsed = new URL(url)
+  return {
+    host: parsed.hostname,
+    port: Number(parsed.port) || 5432,
+    user: decodeURIComponent(parsed.username),
+    password: decodeURIComponent(parsed.password),
+    database: parsed.pathname.replace('/', ''),
+    ssl: { rejectUnauthorized: false },
+  }
+}
+
 function createPrismaClient(): PrismaClient {
+  const rawUrl = process.env.DIRECT_URL ?? process.env.DATABASE_URL!
+  const config = parseConnectionString(rawUrl)
   const pool = new Pool({
-    connectionString: process.env.DIRECT_URL ?? process.env.DATABASE_URL!,
+    ...config,
     max: 5,
     idleTimeoutMillis: 30000,
     connectionTimeoutMillis: 20000,
-    ssl: { rejectUnauthorized: false },
   })
   pool.on('error', () => {})
   const adapter = new PrismaPg(pool)

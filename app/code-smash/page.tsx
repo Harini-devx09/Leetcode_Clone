@@ -49,10 +49,14 @@ export default function CodeSmashPage() {
   
   // Mode 1 (Code Battle) state
   const [userCode, setUserCode] = useState(
-`function reverseWords(s) {
-  // Write your competitive code here...
+`/**
+ * @param {number[]} nums
+ * @param {number} target
+ * @return {number[]}
+ */
+var twoSum = function(nums, target) {
   
-}`
+};`
   );
   
   // Mode 2 (Quiz Battle) state
@@ -104,6 +108,17 @@ function findMax(arr) {
 }`
   );
   const [debugSubmitted, setDebugSubmitted] = useState(false);
+
+  // Code execution state
+  const [isRunning, setIsRunning] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [execResults, setExecResults] = useState<{
+    status: string;
+    compileError?: string;
+    runtime?: string;
+    memory?: string;
+    testResults?: { input: string; expected: string; actual: string; passed: boolean }[];
+  } | null>(null);
 
   // Result States
   const [ratingChange, setRatingChange] = useState(24);
@@ -246,36 +261,102 @@ function findMax(arr) {
 
   const [matchResult, setMatchResult] = useState<'victory' | 'defeat' | 'draw'>('victory');
 
+  // Run Tests handler (Code Battle)
+  const handleRunCodeTests = async () => {
+    if (isRunning) return;
+    setIsRunning(true);
+    setExecResults(null);
+    try {
+      const res = await fetch('/api/evaluate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          problemId: 1,
+          language: 'JavaScript',
+          code: userCode,
+          action: 'run',
+        }),
+      });
+      const data = await res.json();
+      if (data.fallback) {
+        setExecResults({ status: 'Runtime Error', compileError: 'Execution service is temporarily unavailable. Please try again.' });
+      } else {
+        setExecResults(data);
+      }
+    } catch {
+      setExecResults({ status: 'Runtime Error', compileError: 'Failed to reach execution server.' });
+    } finally {
+      setIsRunning(false);
+    }
+  };
+
   // Submit Code Battle handler
-  const handleSubmitCodeBattle = () => {
-    // Simulating validation results
-    setOpponentStatus('Submitted (Correct!)');
-    setTimeout(() => {
-      // Say we won because we submitted in under 1 minute!
-      setWinner(userName || 'Player');
-      setMatchResult('victory');
-      setSubTime('45s');
-      setExecTime('12ms');
-      setMemUsage('11.5MB');
-      setView('result');
-    }, 1500);
+  const handleSubmitCodeBattle = async () => {
+    if (isSubmitting) return;
+    setIsSubmitting(true);
+    setExecResults(null);
+    try {
+      const res = await fetch('/api/evaluate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          problemId: 1,
+          language: 'JavaScript',
+          code: userCode,
+          action: 'submit',
+        }),
+      });
+      const data = await res.json();
+      setExecResults(data);
+      setOpponentStatus(data.status === 'Accepted' ? 'Submitted (Correct!)' : 'Submitted (Wrong Answer)');
+      setExecTime(data.runtime || '12ms');
+      setMemUsage(data.memory || '11.5MB');
+      setTimeout(() => {
+        setWinner(userName || 'Player');
+        setMatchResult(data.status === 'Accepted' ? 'victory' : 'defeat');
+        setSubTime('45s');
+        setView('result');
+      }, 2000);
+    } catch {
+      setExecResults({ status: 'Runtime Error', compileError: 'Failed to reach execution server.' });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   // Submit Debug Battle handler
-  const handleSubmitDebugBattle = () => {
-    setDebugSubmitted(true);
-    setPlayerScore(1);
-    setTimeout(() => {
-      // Determine winner
-      if (playerScore >= opponentScore) {
-        setWinner(userName || 'Player');
-        setMatchResult('victory');
-      } else {
-        setWinner(opponentName);
-        setMatchResult('defeat');
-      }
-      setView('result');
-    }, 1500);
+  const handleSubmitDebugBattle = async () => {
+    if (isSubmitting) return;
+    setIsSubmitting(true);
+    setExecResults(null);
+    try {
+      // Wrap the findMax code with test cases for all-negative arrays
+      const wrappedCode = `${debugCode}\n\nconst testCases = [\n  { input: [1, 3, 2], expected: 3 },\n  { input: [-5, -3, -1], expected: -1 },\n  { input: [42], expected: 42 },\n];\n\ntestCases.forEach((tc, i) => {\n  const result = findMax(tc.input);\n  console.log(result === tc.expected ? 'PASS' : 'FAIL');\n});`;
+      const res = await fetch('/api/evaluate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          problemId: 1,
+          language: 'JavaScript',
+          code: wrappedCode,
+          action: 'run',
+        }),
+      });
+      const data = await res.json();
+      const passed = data.status === 'Accepted';
+      setExecResults(data);
+      setDebugSubmitted(true);
+      setPlayerScore(passed ? 1 : 0);
+      setTimeout(() => {
+        setWinner(passed ? (userName || 'Player') : opponentName);
+        setMatchResult(passed ? 'victory' : 'defeat');
+        setView('result');
+      }, 1500);
+    } catch {
+      setExecResults({ status: 'Runtime Error', compileError: 'Failed to reach execution server.' });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   // Format timer
@@ -604,13 +685,13 @@ function findMax(arr) {
                     <div className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs flex flex-col gap-4">
                       <div className="flex items-center justify-between">
                         <span className="text-[11px] font-bold text-primary font-mono uppercase">Problem Details</span>
-                        <Badge variant="medium">Medium</Badge>
+                        <Badge variant="easy">Easy</Badge>
                       </div>
-                      <h2 className="text-base font-black text-text-main">186. Reverse Words in a String</h2>
+                      <h2 className="text-base font-black text-text-main">1. Two Sum</h2>
                       <p className="text-xs text-text-muted leading-relaxed font-semibold">
-                        Given an input string `s`, reverse the order of the words.<br/><br/>
-                        A word is defined as a sequence of non-space characters. The words in `s` will be separated by at least one space.<br/><br/>
-                        Return a string of the words in reverse order concatenated by a single space.
+                        Given an array of integers <code>nums</code> and an integer <code>target</code>, return indices of the two numbers such that they add up to target.<br/><br/>
+                        You may assume that each input would have exactly one solution, and you may not use the same element twice.<br/><br/>
+                        You can return the answer in any order.
                       </p>
                     </div>
 
@@ -626,12 +707,48 @@ function findMax(arr) {
                         className="w-full min-h-[220px] bg-bg-base/65 focus:outline-none p-4 rounded-lg font-mono text-xs text-text-main border border-border-card/40 resize-none leading-relaxed"
                       />
                       <div className="flex justify-between items-center border-t border-border-card/40 pt-4">
-                        <span className="text-[10px] text-text-muted font-mono font-bold">Auto-save completed</span>
+                        <span className="text-[10px] text-text-muted font-mono font-bold">
+                          {isRunning ? 'Running tests...' : isSubmitting ? 'Submitting...' : 'Ready'}
+                        </span>
                         <div className="flex gap-2">
-                          <Button variant="secondary" size="sm" className="cursor-pointer">Run Tests</Button>
-                          <Button variant="primary" size="sm" onClick={handleSubmitCodeBattle} className="cursor-pointer">Submit Solution</Button>
+                          <Button variant="secondary" size="sm" onClick={handleRunCodeTests} disabled={isRunning || isSubmitting} className="cursor-pointer">
+                            {isRunning ? 'Running...' : 'Run Tests'}
+                          </Button>
+                          <Button variant="primary" size="sm" onClick={handleSubmitCodeBattle} disabled={isRunning || isSubmitting} className="cursor-pointer">
+                            {isSubmitting ? 'Submitting...' : 'Submit Solution'}
+                          </Button>
                         </div>
                       </div>
+
+                      {/* Execution Results Panel */}
+                      {execResults && (
+                        <div className="border-t border-border-card/40 pt-4 flex flex-col gap-3">
+                          <div className="flex items-center gap-2">
+                            <span className={`text-xs font-mono font-bold ${execResults.status === 'Accepted' ? 'text-primary' : 'text-red-500'}`}>
+                              Status: {execResults.status}
+                            </span>
+                            {execResults.runtime && <span className="text-[10px] text-text-muted font-mono">| {execResults.runtime}</span>}
+                            {execResults.memory && <span className="text-[10px] text-text-muted font-mono">| {execResults.memory}</span>}
+                          </div>
+                          {execResults.compileError && (
+                            <div className="p-3 bg-red-500/10 border border-red-500/20 rounded-lg text-xs font-mono text-red-400 whitespace-pre-wrap">
+                              {execResults.compileError}
+                            </div>
+                          )}
+                          {execResults.testResults && execResults.testResults.length > 0 && (
+                            <div className="flex flex-col gap-2">
+                              {execResults.testResults.map((tr, i) => (
+                                <div key={i} className={`p-2.5 rounded-lg border text-xs font-mono flex items-center justify-between ${tr.passed ? 'bg-primary/5 border-primary/20' : 'bg-red-500/5 border-red-500/20'}`}>
+                                  <span className="text-text-muted truncate max-w-[60%]">Case {i + 1}: {tr.input.slice(0, 30)}</span>
+                                  <span className={tr.passed ? 'text-primary font-bold' : 'text-red-500 font-bold'}>
+                                    {tr.passed ? 'Passed' : `Failed (got: ${tr.actual.slice(0, 20)})`}
+                                  </span>
+                                </div>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </div>
 
@@ -667,16 +784,31 @@ function findMax(arr) {
 
                     {/* Test Cases Panel */}
                     <div className="bg-bg-card border border-border-card rounded-xl p-5 flex flex-col gap-3 text-left">
-                      <h4 className="text-xs font-mono font-bold text-text-muted uppercase">Pre-run Validation</h4>
+                      <h4 className="text-xs font-mono font-bold text-text-muted uppercase">
+                        {execResults ? 'Test Results' : 'Pre-run Validation'}
+                      </h4>
                       <div className="flex flex-col gap-2 text-xs font-mono font-bold mt-1">
-                        <div className="p-2.5 bg-hover/40 border border-border-card/25 rounded-lg flex items-center justify-between">
-                          <span>Case 1: "the sky is blue"</span>
-                          <span className="text-primary">Passed</span>
-                        </div>
-                        <div className="p-2.5 bg-hover/40 border border-border-card/25 rounded-lg flex items-center justify-between">
-                          <span>Case 2: "  hello world  "</span>
-                          <span className="text-primary">Passed</span>
-                        </div>
+                        {execResults?.testResults ? (
+                          execResults.testResults.map((tr, i) => (
+                            <div key={i} className={`p-2.5 border rounded-lg flex items-center justify-between ${tr.passed ? 'bg-primary/5 border-primary/20' : 'bg-red-500/5 border-red-500/20'}`}>
+                              <span className="truncate max-w-[65%]">Case {i + 1}: {tr.input.slice(0, 25)}</span>
+                              <span className={tr.passed ? 'text-primary' : 'text-red-500'}>
+                                {tr.passed ? 'Passed' : 'Failed'}
+                              </span>
+                            </div>
+                          ))
+                        ) : (
+                          <>
+                            <div className="p-2.5 bg-hover/40 border border-border-card/25 rounded-lg flex items-center justify-between">
+                              <span>Case 1: "the sky is blue"</span>
+                              <span className="text-primary">Passed</span>
+                            </div>
+                            <div className="p-2.5 bg-hover/40 border border-border-card/25 rounded-lg flex items-center justify-between">
+                              <span>Case 2: "  hello world  "</span>
+                              <span className="text-primary">Passed</span>
+                            </div>
+                          </>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -749,16 +881,51 @@ function findMax(arr) {
                         onChange={(e) => setDebugCode(e.target.value)}
                         className="w-full min-h-[220px] bg-bg-base/65 focus:outline-none p-4 rounded-lg font-mono text-xs text-text-main border border-border-card/40 resize-none leading-relaxed"
                       />
-                      <div className="flex justify-end gap-2 border-t border-border-card/40 pt-4">
-                        <Button 
-                          variant="primary" 
-                          size="sm" 
-                          onClick={handleSubmitDebugBattle}
-                          className="cursor-pointer"
-                        >
-                          Submit Debug Fix
-                        </Button>
+                      <div className="flex justify-between items-center border-t border-border-card/40 pt-4">
+                        <span className="text-[10px] text-text-muted font-mono font-bold">
+                          {isSubmitting ? 'Testing fix...' : 'Fix the bug and submit'}
+                        </span>
+                        <div className="flex gap-2">
+                          <Button 
+                            variant="primary" 
+                            size="sm" 
+                            onClick={handleSubmitDebugBattle}
+                            disabled={isSubmitting}
+                            className="cursor-pointer"
+                          >
+                            {isSubmitting ? 'Testing...' : 'Submit Debug Fix'}
+                          </Button>
+                        </div>
                       </div>
+
+                      {/* Debug Execution Results */}
+                      {execResults && (
+                        <div className="border-t border-border-card/40 pt-4 flex flex-col gap-3">
+                          <div className="flex items-center gap-2">
+                            <span className={`text-xs font-mono font-bold ${execResults.status === 'Accepted' ? 'text-primary' : 'text-red-500'}`}>
+                              Status: {execResults.status}
+                            </span>
+                            {execResults.runtime && <span className="text-[10px] text-text-muted font-mono">| {execResults.runtime}</span>}
+                          </div>
+                          {execResults.compileError && (
+                            <div className="p-3 bg-red-500/10 border border-red-500/20 rounded-lg text-xs font-mono text-red-400 whitespace-pre-wrap">
+                              {execResults.compileError}
+                            </div>
+                          )}
+                          {execResults.testResults && execResults.testResults.length > 0 && (
+                            <div className="flex flex-col gap-2">
+                              {execResults.testResults.map((tr, i) => (
+                                <div key={i} className={`p-2.5 rounded-lg border text-xs font-mono flex items-center justify-between ${tr.passed ? 'bg-primary/5 border-primary/20' : 'bg-red-500/5 border-red-500/20'}`}>
+                                  <span className="text-text-muted truncate max-w-[60%]">Case {i + 1}: {tr.input.slice(0, 30)}</span>
+                                  <span className={tr.passed ? 'text-primary font-bold' : 'text-red-500 font-bold'}>
+                                    {tr.passed ? 'Passed' : `Failed (got: ${tr.actual.slice(0, 20)})`}
+                                  </span>
+                                </div>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </div>
 

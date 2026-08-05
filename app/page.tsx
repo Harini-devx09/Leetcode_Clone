@@ -9,7 +9,7 @@ const features = [
   {
     icon: Code,
     title: 'Coding Challenges',
-    description: '500+ problems across Python, C++, Java, Go and JavaScript with Judge0-powered code execution and comprehensive test cases.',
+    description: '500+ problems across Python, C++, Java, Go and JavaScript with comprehensive test cases.',
   },
   {
     icon: Brain,
