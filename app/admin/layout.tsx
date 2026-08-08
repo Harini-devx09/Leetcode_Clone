@@ -31,33 +31,31 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
   useEffect(() => {
     ;(async () => {
-      const stored = localStorage.getItem('codenode_user_email')
-      let email = stored || ''
-      let name = localStorage.getItem('codenode_user_name') || ''
-
-      if (!email) {
-        const { data: { session } } = await supabase.auth.getSession()
-        if (session?.user?.email) {
-          email = session.user.email
-          localStorage.setItem('codenode_user_email', email)
-          name = session.user.user_metadata?.full_name || email.split('@')[0]
-          localStorage.setItem('codenode_user_name', name)
-          const pid = session.user.id
-          localStorage.setItem('codenode_profile_id', pid)
-          fetch('/api/auth/sync', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ id: pid, email, name }),
-          }).catch(() => {})
-        }
+      const { data: { session } } = await supabase.auth.getSession()
+      if (!session || !session.user || !session.user.email) {
+        router.replace('/auth/login')
+        return
       }
+
+      const email = session.user.email
+      const name = session.user.user_metadata?.full_name || email.split('@')[0]
 
       if (email !== ADMIN_EMAIL) {
         router.replace('/')
         return
       }
 
-      setUserName(name || email.split('@')[0])
+      localStorage.setItem('codenode_user_email', email)
+      localStorage.setItem('codenode_user_name', name)
+      localStorage.setItem('codenode_profile_id', session.user.id)
+
+      fetch('/api/auth/sync', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id: session.user.id, email, name }),
+      }).catch(() => {})
+
+      setUserName(name)
       setIsAdmin(true)
       setChecking(false)
     })()
@@ -76,6 +74,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       const name = c.trim().split('=')[0]
       if (name.startsWith('sb-')) {
         document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;`
+        document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=${window.location.hostname};`
       }
     })
     await supabase.auth.signOut()

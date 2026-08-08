@@ -15,14 +15,10 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
     take: 50,
   })
 
-<<<<<<< HEAD
-  const ranked = attempts.map((a, i) => {
-=======
   // Filter out admin users
   const studentAttempts = attempts.filter((a) => !isAdminEmail(a.user.email))
 
   const ranked = studentAttempts.map((a, i) => {
->>>>>>> 4d45410d6eafe3ed17fac4b9a44c276b4ae6dee8
     const timeTaken = a.submittedAt && a.startedAt
       ? Math.round((a.submittedAt.getTime() - a.startedAt.getTime()) / 1000)
       : null

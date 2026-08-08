@@ -450,7 +450,7 @@ model users {
   sessions                    sessions[]
   webauthn_challenges         webauthn_challenges[]
   webauthn_credentials        webauthn_credentials[]
-  Profile                     Profile?
+  Profile                     Profile?               @ignore
 
   @@index([created_at(sort: Desc)], map: "idx_users_created_at_desc")
   @@index([email], map: "idx_users_email")
@@ -789,19 +789,19 @@ model UserProblemProgress {
 }
 
 model Contest {
-  id              String               @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
-  title           String
-  description     String?
-  durationMins    Int                  @map("duration_mins")
-  maxPoints       Int                  @default(0) @map("max_points")
-  startsAt        DateTime?            @map("starts_at") @db.Timestamptz(6)
-  endsAt          DateTime?            @map("ends_at") @db.Timestamptz(6)
-  isPublished     Boolean              @default(false) @map("is_published")
-  reminderMinutes Int?                 @default(10) @map("reminder_minutes")
-  maxViolations   Int                  @default(3) @map("max_violations")
-  createdBy       String               @map("created_by") @db.Uuid
-  createdAt       DateTime             @default(now()) @map("created_at") @db.Timestamptz(6)
-  updatedAt       DateTime             @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
+  id           String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  title        String
+  description  String?
+  durationMins Int              @map("duration_mins")
+  maxPoints    Int              @default(0) @map("max_points")
+  startsAt     DateTime?        @map("starts_at") @db.Timestamptz(6)
+  endsAt       DateTime?        @map("ends_at") @db.Timestamptz(6)
+  isPublished      Boolean          @default(false) @map("is_published")
+  reminderMinutes  Int?             @default(10) @map("reminder_minutes")
+  maxViolations    Int              @default(3) @map("max_violations")
+  createdBy        String           @map("created_by") @db.Uuid
+  createdAt    DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime         @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
   problems        ContestProblem[]
   creator         Profile              @relation(fields: [createdBy], references: [id], onDelete: Cascade, onUpdate: NoAction)
   contestAttempts ContestAttempt[]

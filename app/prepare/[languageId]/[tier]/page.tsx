@@ -128,7 +128,7 @@ export default function TierProblemsPage() {
               This dynamic route/tier configuration is currently under preparation.
             </p>
             <Link
-              href={languageKey ? `/prepare/${rawSlug}` : '/'}
+              href={languageKey ? `/prepare/${rawSlug}` : '/dashboard'}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary hover:bg-primary-hover text-white text-sm font-semibold transition-colors"
             >
               <ArrowLeft className="w-4 h-4" />

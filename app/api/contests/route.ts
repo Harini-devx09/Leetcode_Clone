@@ -1,14 +1,15 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/src/lib/prisma'
 import { isAdminEmail } from '@/src/lib/admin'
+import { getAuthenticatedUser } from '@/src/lib/auth'
 
 export async function GET(request: NextRequest) {
   const admin = request.nextUrl.searchParams.get('admin') === 'true'
 
   // Only admins can see all contests (including drafts)
   if (admin) {
-    const adminEmail = request.headers.get('x-admin-email') || ''
-    if (!isAdminEmail(adminEmail)) {
+    const user = await getAuthenticatedUser(request)
+    if (!user || !user.email || !isAdminEmail(user.email)) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 403 })
     }
   }
@@ -42,8 +43,8 @@ export async function POST(request: NextRequest) {
     reminderMinutes 
   } = body
 
-  const adminEmail = request.headers.get('x-admin-email') || ''
-  if (!isAdminEmail(adminEmail)) {
+  const user = await getAuthenticatedUser(request)
+  if (!user || !user.email || !isAdminEmail(user.email)) {
     return NextResponse.json({ error: 'Only admins can create contests' }, { status: 403 })
   }
 

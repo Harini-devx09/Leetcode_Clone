@@ -1,10 +1,10 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/src/lib/prisma'
 import { isAdminEmail } from '@/src/lib/admin'
+import { getAuthenticatedUser } from '@/src/lib/auth'
 
 export async function GET(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
-  const adminEmail = request.headers.get('x-admin-email') || ''
 
   const contest = await prisma.contest.findUnique({
     where: { id },
@@ -18,7 +18,13 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
   if (!contest) return NextResponse.json({ error: 'Not found' }, { status: 404 })
 
   // Non-admin users can only view published contests
-  if (!isAdminEmail(adminEmail) && !contest.isPublished) {
+  let isAdmin = false
+  const user = await getAuthenticatedUser(request)
+  if (user?.email && isAdminEmail(user.email)) {
+    isAdmin = true
+  }
+
+  if (!isAdmin && !contest.isPublished) {
     return NextResponse.json({ error: 'Not found' }, { status: 404 })
   }
 
@@ -29,20 +35,17 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
   const { id } = await params
   const body = await request.json()
 
-  const adminEmail = request.headers.get('x-admin-email') || ''
-  if (!isAdminEmail(adminEmail)) {
+  const user = await getAuthenticatedUser(request)
+  if (!user || !user.email || !isAdminEmail(user.email)) {
     return NextResponse.json({ error: 'Only admins can update contests' }, { status: 403 })
   }
 
-<<<<<<< HEAD
-  const { title, description, durationMins, maxPoints, startsAt, endsAt, isPublished, problemIds, reminderMinutes } = body
-=======
-  const { title, description, durationMins, maxPoints, maxViolations, startsAt, endsAt, isPublished, problemIds } = body
+  const { title, description, durationMins, maxPoints, maxViolations, startsAt, endsAt, isPublished, problemIds, reminderMinutes } = body
 
   if (startsAt && endsAt && new Date(startsAt) >= new Date(endsAt)) {
     return NextResponse.json({ error: 'endsAt must be after startsAt' }, { status: 400 })
   }
->>>>>>> 4d45410d6eafe3ed17fac4b9a44c276b4ae6dee8
+
 
   const updateData: Record<string, unknown> = {}
   if (title !== undefined) updateData.title = title
@@ -53,10 +56,7 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
   if (startsAt !== undefined) updateData.startsAt = startsAt ? new Date(startsAt) : null
   if (endsAt !== undefined) updateData.endsAt = endsAt ? new Date(endsAt) : null
   if (isPublished !== undefined) updateData.isPublished = isPublished
-<<<<<<< HEAD
   if (reminderMinutes !== undefined) updateData.reminderMinutes = reminderMinutes
-=======
->>>>>>> 4d45410d6eafe3ed17fac4b9a44c276b4ae6dee8
 
   if (problemIds !== undefined) {
     await prisma.contestProblem.deleteMany({ where: { contestId: id } })
@@ -88,8 +88,8 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
 
 export async function DELETE(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
-  const adminEmail = request.headers.get('x-admin-email') || ''
-  if (!isAdminEmail(adminEmail)) {
+  const user = await getAuthenticatedUser(request)
+  if (!user || !user.email || !isAdminEmail(user.email)) {
     return NextResponse.json({ error: 'Only admins can delete contests' }, { status: 403 })
   }
   await prisma.contest.delete({ where: { id } })

@@ -62,7 +62,7 @@ function ProfileSetupContent() {
         return;
       }
 
-      router.push('/');
+      router.push('/dashboard');
     } catch {
       setError('Network error. Please try again.');
       setIsLoading(false);

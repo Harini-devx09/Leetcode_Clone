@@ -5,7 +5,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useCallback } from 'react';
 import { 
   Award, 
   Compass, 
@@ -62,6 +62,7 @@ interface DashboardProps {
   onSelectProblem: (id: number) => void;
 }
 
+const PROBLEMS_PER_PAGE = 25;
 
 export default function Dashboard({ userProfile = null, solvedProblemIds, onSelectProblem }: DashboardProps) {
   const [liveContests, setLiveContests] = useState<Array<{ name: string; time: string; reward: string }>>([]);
@@ -97,6 +98,12 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
   const [isEditingName, setIsEditingName] = useState(false);
   const [tempName, setTempName] = useState('');
   const [isSavingName, setIsSavingName] = useState(false);
+
+  const [selectedCategory, setSelectedCategory] = useState('All Topics');
+  const [searchTerm, setSearchTerm] = useState('');
+  const [currentPage, setCurrentPage] = useState(1);
+  const [sortBy, setSortBy] = useState<'title' | 'difficulty' | 'acceptance'>('title');
+  const [sortOrder, setSortOrder] = useState<'asc' | 'desc'>('asc');
 
   useEffect(() => {
     setDisplayName(userProfile?.name || userName || 'Coder');
@@ -142,6 +149,48 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
     return PROBLEMS_DATA.filter(p => !solvedProblemIds.includes(p.id)).slice(0, 3);
   }, [solvedProblemIds]);
 
+  const handleSort = useCallback((column: 'title' | 'difficulty' | 'acceptance') => {
+    setSortBy((prev) => {
+      if (prev === column) {
+        setSortOrder((o) => (o === 'asc' ? 'desc' : 'asc'));
+        return column;
+      }
+      setSortOrder('asc');
+      return column;
+    });
+  }, []);
+
+  const filteredProblems = useMemo(() => {
+    let filtered = PROBLEMS_DATA;
+
+    if (selectedCategory !== 'All Topics') {
+      filtered = filtered.filter((p) => p.category === selectedCategory);
+    }
+
+    if (searchTerm.trim()) {
+      const term = searchTerm.toLowerCase();
+      filtered = filtered.filter((p) => p.title.toLowerCase().includes(term));
+    }
+
+    const difficultyOrder: Record<string, number> = { Easy: 0, Medium: 1, Hard: 2 };
+    filtered = [...filtered].sort((a, b) => {
+      let cmp = 0;
+      if (sortBy === 'title') cmp = a.title.localeCompare(b.title);
+      else if (sortBy === 'difficulty') cmp = (difficultyOrder[a.difficulty] ?? 0) - (difficultyOrder[b.difficulty] ?? 0);
+      else cmp = parseFloat(a.acceptance) - parseFloat(b.acceptance);
+      return sortOrder === 'asc' ? cmp : -cmp;
+    });
+
+    return filtered;
+  }, [selectedCategory, searchTerm, sortBy, sortOrder]);
+
+  const totalPages = Math.ceil(filteredProblems.length / PROBLEMS_PER_PAGE);
+
+  const paginatedProblems = useMemo(() => {
+    const start = (currentPage - 1) * PROBLEMS_PER_PAGE;
+    return filteredProblems.slice(start, start + PROBLEMS_PER_PAGE);
+  }, [filteredProblems, currentPage]);
+
   // Charts Mock Data
   const weeklyData = [
     { day: 'Mon', solved: 2 }, { day: 'Tue', solved: 4 }, { day: 'Wed', solved: 1 },
@@ -155,11 +204,11 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
   ];
 
   const leaderboard = [
-    { rank: 1, name: 'algo_sorcerer', score: 3480, country: '🇺🇸', streak: 42 },
-    { rank: 2, name: 'callback_hero', score: 2950, country: '🇬🇧', streak: 18 },
-    { rank: 3, name: displayName || 'You', score: 1000 + xp, country: '🇮🇳', streak: streak, isUser: true },
-    { rank: 4, name: 'byte_cruncher', score: 940, country: '🇨🇦', streak: 9 },
-    { rank: 5, name: 'kernel_guru', score: 810, country: '🇩🇪', streak: 4 }
+    { rank: 1, name: 'algo_sorcerer', score: 3480, streak: 42 },
+    { rank: 2, name: 'callback_hero', score: 2950, streak: 18 },
+    { rank: 3, name: displayName || 'You', score: 1000 + xp, streak: streak, isUser: true },
+    { rank: 4, name: 'byte_cruncher', score: 940, streak: 9 },
+    { rank: 5, name: 'kernel_guru', score: 810, streak: 4 }
   ];
 
   const achievements = [
@@ -241,7 +290,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
               </div>
             ) : (
               <h2 className="text-3xl font-black tracking-tight leading-none drop-shadow-md select-none flex items-center gap-2 group/name">
-                <span>Welcome back, {displayName}! 👋</span>
+                <span>Welcome back, {displayName}!</span>
                 <button
                   onClick={() => {
                     setTempName(displayName === 'Coder' ? '' : displayName);
@@ -272,10 +321,10 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
               <Button 
                 variant="secondary" 
                 size="sm" 
-                onClick={() => router.push(`/journey/frontend`)} 
+                onClick={() => router.push('/practice-arena')} 
                 className="cursor-pointer bg-white/10 hover:bg-white/20 border-white/20 text-white backdrop-blur-md"
               >
-                <span>View Roadmaps</span>
+                <span>Practice Arena</span>
               </Button>
             </div>
             {/* Daily Streak Indicator */}
@@ -375,9 +424,9 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
         </div>
       </div>
 
-      {/* 4. Continue Learning */}
+      {/* 4. Recommended Practice */}
       <div className="flex flex-col gap-4">
-        <h3 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main border-b border-border-card pb-2">Continue Learning</h3>
+        <h3 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main border-b border-border-card pb-2">Recommended Practice</h3>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {learningCourses.slice(0, 2).map((course, idx) => {
             const Icon = course.icon;
@@ -385,7 +434,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
             return (
               <div 
                 key={idx} 
-                onClick={() => router.push('/journey/frontend')}
+                onClick={() => router.push('/practice-arena')}
                 className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs hover:border-primary/20 hover:shadow-sm transition-all flex justify-between items-center gap-4 cursor-pointer"
               >
                 <div className="flex items-center gap-3.5 min-w-0">

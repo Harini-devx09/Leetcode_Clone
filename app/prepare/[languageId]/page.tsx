@@ -117,7 +117,7 @@ export default function LanguagePrepPage() {
               This Language Track is currently under preparation. Check back soon!
             </p>
             <Link
-              href="/"
+              href="/dashboard"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary hover:bg-primary-hover text-white text-sm font-semibold transition-colors"
             >
               <ArrowLeft className="w-4 h-4" />
@@ -137,7 +137,7 @@ export default function LanguagePrepPage() {
         {/* Header Section */}
         <div>
           <Link
-            href="/"
+            href="/dashboard"
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-text-muted hover:text-primary transition-colors mb-3"
           >
             <ArrowLeft className="w-3.5 h-3.5" />

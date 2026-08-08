@@ -41,12 +41,8 @@ export default function LeftSidebar({
 }: SidebarProps) {
   const pathname = usePathname();
   const { userName } = useGameState();
-  
-  // State from HEAD (User Profile)
   const [profileName, setProfileName] = useState(userName || 'User');
   const [profileEmail, setProfileEmail] = useState('Premium Student');
-  
-  // State from Incoming Branch (Admin Check)
   const [isAdmin, setIsAdmin] = useState(false);
 
   // Effect from HEAD: Fetch session data from Supabase
@@ -68,7 +64,9 @@ export default function LeftSidebar({
           } else {
             setProfileName(session.user.email?.split('@')[0] || userName || 'User');
           }
-          setProfileEmail(session.user.email || 'Premium Student');
+          const email = session.user.email || 'Premium Student';
+          setProfileEmail(email);
+          setIsAdmin(email === ADMIN_EMAIL);
         }
       } catch (err) {
         console.error('Error fetching LeftSidebar session:', err);
@@ -77,19 +75,12 @@ export default function LeftSidebar({
     fetchSession();
   }, [userName]);
 
-  // Effect from Incoming Branch: Check Admin status
-  useEffect(() => {
-    const email = localStorage.getItem('codenode_user_email') || '';
-    setIsAdmin(email === ADMIN_EMAIL);
-  }, []);
-
   const allMenuItems = [
-    { name: 'Dashboard', icon: LayoutDashboard, path: '/' },
+    { name: 'Dashboard', icon: LayoutDashboard, path: '/dashboard' },
     { name: 'Code Smash', icon: Gamepad2, path: '/code-smash' },
     { name: 'Practice Arena', icon: Swords, path: '/practice-arena' },
     { name: 'Test Arena', icon: Trophy, path: '/test-arena' },
     { name: 'AI Interview Prep', icon: Bot, path: '/ai-interview', isAi: true },
-    { name: 'Learn', icon: BookOpen, path: '/journey/frontend' },
     { name: 'Profile', icon: User, path: '/profile' },
     { name: 'Admin', icon: Settings, path: '/admin/contests' }
   ];
@@ -200,8 +191,8 @@ export default function LeftSidebar({
 
         {/* Sidebar Footer */}
         <div className="p-3.5 border-t border-border-card/50 flex gap-2.5 items-center select-none shrink-0 overflow-hidden">
-          <div className="w-8 h-8 rounded-full bg-hover flex items-center justify-center text-xs font-bold shrink-0">
-            🕵️‍♂️
+          <div className="w-8 h-8 rounded-full bg-primary/15 border border-primary/25 flex items-center justify-center text-xs font-bold text-primary shrink-0">
+            {profileName.charAt(0).toUpperCase()}
           </div>
           <div className={`flex-1 min-w-0 transition-all duration-300 ease-in-out origin-left ${
             isCollapsed && !isMobileOpen ? 'opacity-0 max-w-0 pointer-events-none' : 'opacity-100 max-w-[160px]'
