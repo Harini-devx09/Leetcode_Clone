@@ -45,6 +45,7 @@ export default function LeftSidebar({
   const [profileEmail, setProfileEmail] = useState('Premium Student');
   const [isAdmin, setIsAdmin] = useState(false);
 
+  // Effect from HEAD: Fetch session data from Supabase
   useEffect(() => {
     async function fetchSession() {
       try {
@@ -55,6 +56,7 @@ export default function LeftSidebar({
             .select('name, email')
             .eq('id', session.user.id)
             .maybeSingle();
+            
           if (profile?.name) {
             setProfileName(profile.name);
           } else if (session.user.user_metadata?.full_name) {
@@ -71,7 +73,7 @@ export default function LeftSidebar({
       }
     }
     fetchSession();
-  }, []);
+  }, [userName]);
 
   const allMenuItems = [
     { name: 'Dashboard', icon: LayoutDashboard, path: '/dashboard' },
@@ -79,7 +81,6 @@ export default function LeftSidebar({
     { name: 'Practice Arena', icon: Swords, path: '/practice-arena' },
     { name: 'Test Arena', icon: Trophy, path: '/test-arena' },
     { name: 'AI Interview Prep', icon: Bot, path: '/ai-interview', isAi: true },
-    { name: 'Learn', icon: BookOpen, path: '/journey/frontend' },
     { name: 'Profile', icon: User, path: '/profile' },
     { name: 'Admin', icon: Settings, path: '/admin/contests' }
   ];

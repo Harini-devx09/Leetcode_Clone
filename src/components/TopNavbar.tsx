@@ -16,13 +16,32 @@ import {
   LogOut
 } from 'lucide-react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 interface TopNavbarProps {
   onMobileMenuOpen: () => void;
 }
 
 export default function TopNavbar({ onMobileMenuOpen }: TopNavbarProps) {
+  const pathname = usePathname();
   const { theme, updateTheme, streak, level, xp, gold, userName, avatar } = useGameState();
+
+  const getBreadcrumbTitle = (path: string) => {
+    if (path.includes('/code-smash')) return 'Code Smash';
+    if (path.includes('/practice-arena')) return 'Practice Arena';
+    if (path.includes('/test-arena')) return 'Test Arena';
+    if (path.includes('/ai-interview')) return 'AI Interview Prep';
+    if (path.includes('/learn')) return 'Learn';
+    if (path.includes('/profile')) return 'Profile';
+    if (path.includes('/problems/')) {
+      const parts = path.split('/');
+      const problemId = parts[parts.length - 1];
+      return `Problem #${problemId}`;
+    }
+    return 'Dashboard';
+  };
+
+  const activePageTitle = getBreadcrumbTitle(pathname || '');
   const [profileName, setProfileName] = useState(userName);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const dropdownRef = React.useRef<HTMLDivElement>(null);
@@ -99,7 +118,7 @@ export default function TopNavbar({ onMobileMenuOpen }: TopNavbarProps) {
         <div className="hidden sm:flex items-center gap-2 text-xs font-medium text-text-muted">
           <span>Practice</span>
           <ChevronRight className="w-3.5 h-3.5 opacity-60" />
-          <span className="text-text-main font-semibold">Dashboard</span>
+          <span className="text-text-main font-semibold">{activePageTitle}</span>
         </div>
       </div>
 

@@ -518,21 +518,21 @@ model otps {
 
 /// User profile linked to Supabase Auth via profiles.id = auth.users.id.
 model Profile {
-  id           String                @id @db.Uuid
-  email        String                @unique
-  name         String
-  username     String?               @unique
-  avatar_url   String?
-  bio          String?               @default("")
-  solved_problems Json?              @default("[]")
-  streak        Int                  @default(0)
-  created_at   DateTime?             @default(now()) @db.Timestamptz(6)
-  updated_at   DateTime?             @default(now()) @db.Timestamptz(6)
-  contests        Contest[]
-  users           users                 @relation(fields: [id], references: [id], onDelete: Cascade, onUpdate: NoAction) @ignore
-  submissions     Submission[]
-  userProgress    UserProblemProgress[]
-  contestAttempts ContestAttempt[]
+  id                   String                @id @db.Uuid
+  email                String                @unique
+  name                 String
+  username             String?               @unique
+  avatar_url           String?
+  bio                  String?               @default("")
+  solved_problems      Json?                 @default("[]")
+  streak               Int                   @default(0)
+  created_at           DateTime?             @default(now()) @db.Timestamptz(6)
+  updated_at           DateTime?             @default(now()) @db.Timestamptz(6)
+  contests             Contest[]
+  users                users                 @relation(fields: [id], references: [id], onDelete: Cascade, onUpdate: NoAction) @ignore
+  submissions          Submission[]
+  userProgress         UserProblemProgress[]
+  contestAttempts      ContestAttempt[]
   contestRegistrations ContestRegistration[]
   contestViolations    ContestViolation[]
   contestSubmissions   ContestSubmission[]
@@ -803,7 +803,7 @@ model Contest {
   createdAt    DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
   updatedAt    DateTime         @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
   problems        ContestProblem[]
-  creator         Profile          @relation(fields: [createdBy], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  creator         Profile              @relation(fields: [createdBy], references: [id], onDelete: Cascade, onUpdate: NoAction)
   contestAttempts ContestAttempt[]
   registrations   ContestRegistration[]
   violations      ContestViolation[]
@@ -817,10 +817,10 @@ model Contest {
 }
 
 model ContestRegistration {
-  id         String   @id @default(uuid()) @db.Uuid
-  contestId  String   @map("contest_id") @db.Uuid
-  userId     String   @map("user_id") @db.Uuid
-  createdAt  DateTime @default(now()) @map("created_at")
+  id        String   @id @default(uuid()) @db.Uuid
+  contestId String   @map("contest_id") @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  createdAt DateTime @default(now()) @map("created_at")
 
   contest Contest @relation(fields: [contestId], references: [id], onDelete: Cascade)
   user    Profile @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -849,16 +849,16 @@ model ContestProblem {
 }
 
 model ContestAttempt {
-  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
-  contestId   String    @map("contest_id") @db.Uuid
-  userId      String    @map("user_id") @db.Uuid
-  score       Int?      @default(0)
-  timeTakenMs Int?      @map("time_taken_ms")
-  status      String    @default("running")
-  startedAt   DateTime? @default(now()) @map("started_at") @db.Timestamptz(6)
-  submittedAt DateTime? @map("submitted_at") @db.Timestamptz(6)
-  user        Profile   @relation(fields: [userId], references: [id], onDelete: Cascade, onUpdate: NoAction)
-  contest     Contest   @relation(fields: [contestId], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  id          String              @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  contestId   String              @map("contest_id") @db.Uuid
+  userId      String              @map("user_id") @db.Uuid
+  score       Int?                @default(0)
+  timeTakenMs Int?                @map("time_taken_ms")
+  status      String              @default("running")
+  startedAt   DateTime?           @default(now()) @map("started_at") @db.Timestamptz(6)
+  submittedAt DateTime?           @map("submitted_at") @db.Timestamptz(6)
+  user        Profile             @relation(fields: [userId], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  contest     Contest             @relation(fields: [contestId], references: [id], onDelete: Cascade, onUpdate: NoAction)
   submissions ContestSubmission[]
 
   @@unique([contestId, userId], map: "contest_attempts_cid_uid")
@@ -1022,4 +1022,21 @@ enum one_time_token_type {
   phone_change_token
 
   @@schema("auth")
+}
+
+
+model ai_interview_sessions {
+  id         String   @id @default(uuid()) @db.Uuid
+  userId     String   @map("user_id") @db.Uuid
+  category   String?
+  difficulty String?
+  duration   Int?
+  language   String?
+  status     String?
+  topics     String[]
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  @@map("ai_interview_sessions")
+  @@schema("public")
 }

@@ -33,6 +33,7 @@ export interface Problem {
     [language: string]: string;
   };
   testcases: Testcase[];
+  language?: string;
 }
 
 export interface EvaluationResult {

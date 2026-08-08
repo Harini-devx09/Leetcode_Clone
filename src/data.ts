@@ -72,7 +72,8 @@ public:
         
     }
 };`,
-      'Python': `class Solution:
+      'Python': `from typing import List, Optional
+class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         pass`,
       'Java': `class Solution {
@@ -265,7 +266,8 @@ public:
         
     }
 };`,
-      'Python': `class Solution:
+      'Python': `from typing import List, Optional
+class Solution:
     def maxArea(self, height: List[int]) -> int:
         pass`,
       'Java': `class Solution {
@@ -324,7 +326,8 @@ public:
         
     }
 };`,
-      'Python': `class Solution:
+      'Python': `from typing import List, Optional
+class Solution:
     def findMedianSortedArrays(self, nums1: List[int], nums2: List[int]) -> float:
         pass`,
       'Java': `class Solution {

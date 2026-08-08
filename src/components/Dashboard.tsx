@@ -7,15 +7,9 @@
 
 import React, { useState, useMemo, useEffect, useCallback } from 'react';
 import { 
-  Search, 
-  CheckCircle2, 
-  Calendar, 
   Award, 
-  SlidersHorizontal, 
   Compass, 
   Sparkles, 
-  Coins,
-  ChevronLeft,
   ChevronRight,
   Clock,
   Play,
@@ -24,18 +18,13 @@ import {
   Flame,
   ArrowRight,
   TrendingUp,
-  MessageSquare,
-  Lock,
-  BadgeCheck,
-  FileBadge,
   Swords,
   Pencil,
   Check,
   X,
   Loader2
 } from 'lucide-react';
-import { Problem, Difficulty } from '../types';
-import { PROBLEMS_DATA, TOPIC_TAGS, COMPANIES_LIST } from '../data/data';
+import { PROBLEMS_DATA } from '../data/data';
 import { useGameState, getXpForNextLevel } from '../lib/gameState';
 import { supabase } from '../utils/supabaseClient';
 import Link from 'next/link';
@@ -94,6 +83,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
       })
       .catch(() => {});
   }, []);
+
   const [isMounted, setIsMounted] = useState(false);
   const router = useRouter();
 
@@ -154,6 +144,11 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
     return PROBLEMS_DATA.find(p => !solvedProblemIds.includes(p.id)) || PROBLEMS_DATA[0];
   }, [solvedProblemIds]);
 
+  // Recommended Problems List (3 unsolved ones with tags)
+  const recommendedProblems = useMemo(() => {
+    return PROBLEMS_DATA.filter(p => !solvedProblemIds.includes(p.id)).slice(0, 3);
+  }, [solvedProblemIds]);
+
   const handleSort = useCallback((column: 'title' | 'difficulty' | 'acceptance') => {
     setSortBy((prev) => {
       if (prev === column) {
@@ -195,7 +190,6 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
     const start = (currentPage - 1) * PROBLEMS_PER_PAGE;
     return filteredProblems.slice(start, start + PROBLEMS_PER_PAGE);
   }, [filteredProblems, currentPage]);
-
 
   // Charts Mock Data
   const weeklyData = [
@@ -243,6 +237,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
   const upcomingContests = liveContests.length > 0
     ? liveContests
     : [{ name: 'No contests yet', time: 'Create one in admin', reward: '' }];
+
   return (
     <div className="flex flex-col gap-10 w-full font-sans max-w-[1200px] mx-auto select-none pb-12">
       
@@ -326,10 +321,10 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
               <Button 
                 variant="secondary" 
                 size="sm" 
-                onClick={() => router.push(`/journey/frontend`)} 
+                onClick={() => router.push('/practice-arena')} 
                 className="cursor-pointer bg-white/10 hover:bg-white/20 border-white/20 text-white backdrop-blur-md"
               >
-                <span>View Roadmaps</span>
+                <span>Practice Arena</span>
               </Button>
             </div>
             {/* Daily Streak Indicator */}
@@ -429,20 +424,17 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
         </div>
       </div>
 
-      {/* 4. Continue Learning */}
+      {/* 4. Recommended Practice */}
       <div className="flex flex-col gap-4">
-        <h3 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main border-b border-border-card pb-2">Continue Learning</h3>
+        <h3 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main border-b border-border-card pb-2">Recommended Practice</h3>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {[
-            { title: 'Graph Algorithms & Traversals', lessonsDone: 15, lessonsTotal: 20, timeSpent: '4.5 hours spent', diff: 'Medium', lastAccessed: 'Last accessed 2 hours ago', icon: Compass },
-            { title: 'Distributed Systems & Sockets', lessonsDone: 6, lessonsTotal: 20, timeSpent: '12 hours spent', diff: 'Hard', lastAccessed: 'Last accessed 1 day ago', icon: Swords }
-          ].map((course, idx) => {
+          {learningCourses.slice(0, 2).map((course, idx) => {
             const Icon = course.icon;
-            const progressPercent = Math.floor((course.lessonsDone / course.lessonsTotal) * 100);
+            const progressPercent = course.progress; // Using the mock data directly
             return (
               <div 
                 key={idx} 
-                onClick={() => router.push('/journey/frontend')}
+                onClick={() => router.push('/practice-arena')}
                 className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs hover:border-primary/20 hover:shadow-sm transition-all flex justify-between items-center gap-4 cursor-pointer"
               >
                 <div className="flex items-center gap-3.5 min-w-0">
@@ -451,11 +443,11 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
                   </div>
                   <div className="flex flex-col min-w-0 leading-tight">
                     <h4 className="text-[12.5px] font-bold text-text-main truncate">{course.title}</h4>
-                    <span className="text-[9px] text-text-muted font-mono font-bold mt-1 uppercase">{course.lastAccessed}</span>
+                    <span className="text-[9px] text-text-muted font-mono font-bold mt-1 uppercase">{course.time}</span>
                   </div>
                 </div>
                 <div className="flex flex-col items-end gap-1.5 shrink-0">
-                  <Badge variant={course.diff === 'Easy' ? 'easy' : course.diff === 'Medium' ? 'medium' : 'hard'}>{course.diff}</Badge>
+                  <Badge variant={course.difficulty === 'Easy' ? 'easy' : course.difficulty === 'Medium' ? 'medium' : 'hard'}>{course.difficulty}</Badge>
                   <span className="text-[10px] font-mono font-bold text-text-muted">{progressPercent}% done</span>
                 </div>
               </div>
@@ -502,87 +494,26 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
         </div>
       </div>
 
-      {/* 6. Core Library Filters & Table View */}
-      <div className="flex flex-col gap-4 border-t border-border-card/65 pt-5">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-bg-card p-4 rounded-xl border border-border-card shadow-xs">
-          <div className="flex flex-wrap items-center gap-2">
-            {['All Topics', 'Algorithms', 'Data Structures', 'Database'].map((category) => (
-              <button
-                key={category}
-                onClick={() => { setSelectedCategory(category); setCurrentPage(1); }}
-                className={`text-[11px] font-mono font-bold uppercase tracking-wider py-1.5 px-3.5 rounded-lg border transition-all ${
-                  selectedCategory === category ? 'bg-primary text-white border-primary' : 'bg-bg-base text-text-muted border-border-card/70'
-                }`}
-              >
-                {category}
-              </button>
-            ))}
-          </div>
-
-          <div className="relative w-full md:w-64">
-            <Search className="absolute left-2.5 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-text-muted" />
-            <input 
-              type="text" 
-              placeholder="Search challenges..."
-              value={searchTerm}
-              onChange={(e) => { setSearchTerm(e.target.value); setCurrentPage(1); }}
-              className="w-full bg-bg-base border border-border-card focus:border-primary/45 focus:outline-none rounded-lg pl-8 pr-3 py-1.5 text-xs text-text-main"
-            />
-          </div>
-        </div>
-
-        {/* Problems Table Rendering */}
-        <div className="bg-bg-card border border-border-card rounded-xl overflow-hidden shadow-xs">
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse text-xs font-semibold">
-              <thead>
-                <tr className="border-b border-border-card bg-bg-base/30 text-text-muted text-[10px] font-mono font-bold uppercase select-none">
-                  <th className="py-3.5 px-4 w-14 text-center">Status</th>
-                  <th className="py-3.5 px-4 cursor-pointer" onClick={() => handleSort('title')}>Title</th>
-                  <th className="py-3.5 px-4 cursor-pointer" onClick={() => handleSort('difficulty')}>Difficulty</th>
-                  <th className="py-3.5 px-4 cursor-pointer" onClick={() => handleSort('acceptance')}>Acceptance</th>
-                  <th className="py-3.5 px-4 w-28 text-center">Category</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-border-card/30">
-                {paginatedProblems.map((prob) => {
-                  const isSolved = solvedProblemIds.includes(prob.id);
-                  return (
-                    <tr key={prob.id} onClick={() => onSelectProblem(prob.id)} className="hover:bg-hover/20 border-b border-border-card/20 last:border-0 transition-all duration-100 group cursor-pointer">
-                      <td 
-                        className="py-3.5 px-4 text-center"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          toggleProblemCompletion(prob.id);
-                        }}
-                      >
-                        <div className="flex items-center justify-center cursor-pointer">
-                          {isSolved ? <CheckCircle2 className="w-4 h-4 text-primary" /> : <div className="w-4 h-4 rounded-full border border-border-card" />}
-                        </div>
-                      </td>
-                      <td className="py-3.5 px-4">
-                        <span className="text-[12.5px] font-bold text-text-main group-hover:text-primary transition-colors">{prob.id}. {prob.title}</span>
-                      </td>
-                      <td className="py-3.5 px-4">
-                        <Badge variant={prob.difficulty === 'Basic' ? 'easy' : prob.difficulty === 'Easy' ? 'easy' : prob.difficulty === 'Medium' ? 'medium' : 'hard'}>{prob.difficulty}</Badge>
-                      </td>
-                      <td className="py-3.5 px-4 font-mono text-[11px] text-text-muted">{prob.acceptance}</td>
-                      <td className="py-3.5 px-4 text-center">
-                        <span className="text-[9.5px] font-mono font-bold text-text-muted bg-hover/40 px-2 py-0.5 rounded border border-border-card/45">{prob.category}</span>
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </div>
+      {/* 6. Go to Practice Arena CTA */}
+      <div className="flex flex-col items-center gap-3 border-t border-border-card/65 pt-5">
+        <p className="text-xs text-text-muted font-semibold text-center">
+          Ready to solve problems? Head over to the Practice Arena for the full problem set with filters and bookmarks.
+        </p>
+        <Button
+          variant="primary"
+          size="sm"
+          onClick={() => router.push('/practice-arena')}
+          className="flex items-center gap-1.5 cursor-pointer"
+        >
+          <span>Open Practice Arena</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Button>
       </div>
 
       {/* 7. Metrics Visualization */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 border-t border-border-card/65 pt-5">
         <div className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs flex flex-col gap-4">
-          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5"><TrendingUp className="w-4 h-4" /> Weekly Practice Output</h4>
+          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5"><TrendingUp className="w-4 h-4 text-primary" /> Weekly Practice Output</h4>
           <div className="w-full h-48 mt-2">
             {isMounted && (
               <ResponsiveContainer width="100%" height="100%">
@@ -599,7 +530,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
         </div>
 
         <div className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs flex flex-col gap-4">
-          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5"><Award className="w-4 h-4" /> Distribution by Difficulty</h4>
+          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5"><Award className="w-4 h-4 text-primary" /> Distribution by Difficulty</h4>
           <div className="w-full h-48 mt-2 flex items-center justify-center">
             {isMounted && (
               <ResponsiveContainer width="100%" height="100%">

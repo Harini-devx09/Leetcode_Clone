@@ -26,6 +26,8 @@ interface Contest {
   description: string | null
   durationMins: number
   maxPoints: number
+  maxViolations?: number
+  reminderMinutes?: number
   startsAt: string | null
   endsAt: string | null
   isPublished: boolean

@@ -125,7 +125,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> twoSum(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def twoSum(self, nums: List[int], target: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def twoSum(self, nums: List[int], target: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] twoSum(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar twoSum = function(nums, target) {\n    \n};",
       "Go": "func twoSum(nums []int, target int) []int {\n    \n}"
@@ -163,7 +163,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def addTwoNumbers(self, l1: Optional[ListNode], l2: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def addTwoNumbers(self, l1: Optional[ListNode], l2: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode addTwoNumbers(ListNode l1, ListNode l2) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} l1\n * @param {ListNode} l2\n * @return {ListNode}\n */\nvar addTwoNumbers = function(l1, l2) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc addTwoNumbers(l1 *ListNode, l2 *ListNode) *ListNode {\n    \n}"
@@ -238,7 +238,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMedianSortedArrays(self, nums1: List[int], nums2: List[int]) -> float:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMedianSortedArrays(self, nums1: List[int], nums2: List[int]) -> float:\n        ",
       "Java": "class Solution {\n    public double findMedianSortedArrays(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number}\n */\nvar findMedianSortedArrays = function(nums1, nums2) {\n    \n};",
       "Go": "func findMedianSortedArrays(nums1 []int, nums2 []int) float64 {\n    \n}"
@@ -493,7 +493,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxArea(vector<int>& height) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxArea(self, height: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxArea(self, height: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxArea(int[] height) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} height\n * @return {number}\n */\nvar maxArea = function(height) {\n    \n};",
       "Go": "func maxArea(height []int) int {\n    \n}"
@@ -608,7 +608,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string longestCommonPrefix(vector<string>& strs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestCommonPrefix(self, strs: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestCommonPrefix(self, strs: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String longestCommonPrefix(String[] strs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @return {string}\n */\nvar longestCommonPrefix = function(strs) {\n    \n};",
       "Go": "func longestCommonPrefix(strs []string) string {\n    \n}"
@@ -647,7 +647,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> threeSum(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def threeSum(self, nums: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def threeSum(self, nums: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> threeSum(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[][]}\n */\nvar threeSum = function(nums) {\n    \n};",
       "Go": "func threeSum(nums []int) [][]int {\n    \n}"
@@ -682,7 +682,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int threeSumClosest(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def threeSumClosest(self, nums: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def threeSumClosest(self, nums: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int threeSumClosest(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar threeSumClosest = function(nums, target) {\n    \n};",
       "Go": "func threeSumClosest(nums []int, target int) int {\n    \n}"
@@ -719,7 +719,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> letterCombinations(string digits) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def letterCombinations(self, digits: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def letterCombinations(self, digits: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> letterCombinations(String digits) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} digits\n * @return {string[]}\n */\nvar letterCombinations = function(digits) {\n    \n};",
       "Go": "func letterCombinations(digits string) []string {\n    \n}"
@@ -752,7 +752,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> fourSum(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def fourSum(self, nums: List[int], target: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def fourSum(self, nums: List[int], target: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> fourSum(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[][]}\n */\nvar fourSum = function(nums, target) {\n    \n};",
       "Go": "func fourSum(nums []int, target int) [][]int {\n    \n}"
@@ -788,7 +788,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* removeNthFromEnd(ListNode* head, int n) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def removeNthFromEnd(self, head: Optional[ListNode], n: int) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def removeNthFromEnd(self, head: Optional[ListNode], n: int) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode removeNthFromEnd(ListNode head, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number} n\n * @return {ListNode}\n */\nvar removeNthFromEnd = function(head, n) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc removeNthFromEnd(head *ListNode, n int) *ListNode {\n    \n}"
@@ -868,7 +868,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode mergeTwoLists(ListNode list1, ListNode list2) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} list1\n * @param {ListNode} list2\n * @return {ListNode}\n */\nvar mergeTwoLists = function(list1, list2) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc mergeTwoLists(list1 *ListNode, list2 *ListNode) *ListNode {\n    \n}"
@@ -901,7 +901,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> generateParenthesis(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def generateParenthesis(self, n: int) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def generateParenthesis(self, n: int) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> generateParenthesis(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {string[]}\n */\nvar generateParenthesis = function(n) {\n    \n};",
       "Go": "func generateParenthesis(n int) []string {\n    \n}"
@@ -940,7 +940,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* mergeKLists(vector<ListNode*>& lists) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def mergeKLists(self, lists: List[Optional[ListNode]]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def mergeKLists(self, lists: List[Optional[ListNode]]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode mergeKLists(ListNode[] lists) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode[]} lists\n * @return {ListNode}\n */\nvar mergeKLists = function(lists) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc mergeKLists(lists []*ListNode) *ListNode {\n    \n}"
@@ -980,7 +980,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* swapPairs(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def swapPairs(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def swapPairs(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode swapPairs(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar swapPairs = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc swapPairs(head *ListNode) *ListNode {\n    \n}"
@@ -1012,7 +1012,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* reverseKGroup(ListNode* head, int k) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reverseKGroup(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reverseKGroup(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode reverseKGroup(ListNode head, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number} k\n * @return {ListNode}\n */\nvar reverseKGroup = function(head, k) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc reverseKGroup(head *ListNode, k int) *ListNode {\n    \n}"
@@ -1050,7 +1050,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int removeDuplicates(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeDuplicates(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeDuplicates(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int removeDuplicates(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar removeDuplicates = function(nums) {\n    \n};",
       "Go": "func removeDuplicates(nums []int) int {\n    \n}"
@@ -1088,7 +1088,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int removeElement(vector<int>& nums, int val) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeElement(self, nums: List[int], val: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeElement(self, nums: List[int], val: int) -> int:\n        ",
       "Java": "class Solution {\n    public int removeElement(int[] nums, int val) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} val\n * @return {number}\n */\nvar removeElement = function(nums, val) {\n    \n};",
       "Go": "func removeElement(nums []int, val int) int {\n    \n}"
@@ -1194,7 +1194,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findSubstring(string s, vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findSubstring(self, s: str, words: List[str]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findSubstring(self, s: str, words: List[str]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> findSubstring(String s, String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {string[]} words\n * @return {number[]}\n */\nvar findSubstring = function(s, words) {\n    \n};",
       "Go": "func findSubstring(s string, words []string) []int {\n    \n}"
@@ -1230,7 +1230,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void nextPermutation(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def nextPermutation(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def nextPermutation(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void nextPermutation(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {void} Do not return anything, modify nums in-place instead.\n */\nvar nextPermutation = function(nums) {\n    \n};",
       "Go": "func nextPermutation(nums []int)  {\n    \n}"
@@ -1305,7 +1305,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int search(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def search(self, nums: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def search(self, nums: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int search(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar search = function(nums, target) {\n    \n};",
       "Go": "func search(nums []int, target int) int {\n    \n}"
@@ -1341,7 +1341,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> searchRange(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def searchRange(self, nums: List[int], target: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def searchRange(self, nums: List[int], target: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] searchRange(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar searchRange = function(nums, target) {\n    \n};",
       "Go": "func searchRange(nums []int, target int) []int {\n    \n}"
@@ -1377,7 +1377,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int searchInsert(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def searchInsert(self, nums: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def searchInsert(self, nums: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int searchInsert(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar searchInsert = function(nums, target) {\n    \n};",
       "Go": "func searchInsert(nums []int, target int) int {\n    \n}"
@@ -1411,7 +1411,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isValidSudoku(vector<vector<char>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isValidSudoku(self, board: List[List[str]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isValidSudoku(self, board: List[List[str]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isValidSudoku(char[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @return {boolean}\n */\nvar isValidSudoku = function(board) {\n    \n};",
       "Go": "func isValidSudoku(board [][]byte) bool {\n    \n}"
@@ -1442,7 +1442,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void solveSudoku(vector<vector<char>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def solveSudoku(self, board: List[List[str]]) -> None:\n        \"\"\"\n        Do not return anything, modify board in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def solveSudoku(self, board: List[List[str]]) -> None:\n        \"\"\"\n        Do not return anything, modify board in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void solveSudoku(char[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @return {void} Do not return anything, modify board in-place instead.\n */\nvar solveSudoku = function(board) {\n    \n};",
       "Go": "func solveSudoku(board [][]byte)  {\n    \n}"
@@ -1505,7 +1505,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> combinationSum(vector<int>& candidates, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> combinationSum(int[] candidates, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} candidates\n * @param {number} target\n * @return {number[][]}\n */\nvar combinationSum = function(candidates, target) {\n    \n};",
       "Go": "func combinationSum(candidates []int, target int) [][]int {\n    \n}"
@@ -1537,7 +1537,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> combinationSum2(vector<int>& candidates, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def combinationSum2(self, candidates: List[int], target: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def combinationSum2(self, candidates: List[int], target: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> combinationSum2(int[] candidates, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} candidates\n * @param {number} target\n * @return {number[][]}\n */\nvar combinationSum2 = function(candidates, target) {\n    \n};",
       "Go": "func combinationSum2(candidates []int, target int) [][]int {\n    \n}"
@@ -1576,7 +1576,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int firstMissingPositive(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def firstMissingPositive(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def firstMissingPositive(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar firstMissingPositive = function(nums) {\n    \n};",
       "Go": "func firstMissingPositive(nums []int) int {\n    \n}"
@@ -1612,7 +1612,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int trap(vector<int>& height) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def trap(self, height: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def trap(self, height: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int trap(int[] height) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} height\n * @return {number}\n */\nvar trap = function(height) {\n    \n};",
       "Go": "func trap(height []int) int {\n    \n}"
@@ -1720,7 +1720,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int jump(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def jump(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def jump(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int jump(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar jump = function(nums) {\n    \n};",
       "Go": "func jump(nums []int) int {\n    \n}"
@@ -1756,7 +1756,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> permute(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def permute(self, nums: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def permute(self, nums: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> permute(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[][]}\n */\nvar permute = function(nums) {\n    \n};",
       "Go": "func permute(nums []int) [][]int {\n    \n}"
@@ -1789,7 +1789,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> permuteUnique(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def permuteUnique(self, nums: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def permuteUnique(self, nums: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> permuteUnique(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[][]}\n */\nvar permuteUnique = function(nums) {\n    \n};",
       "Go": "func permuteUnique(nums []int) [][]int {\n    \n}"
@@ -1822,7 +1822,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void rotate(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def rotate(self, matrix: List[List[int]]) -> None:\n        \"\"\"\n        Do not return anything, modify matrix in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def rotate(self, matrix: List[List[int]]) -> None:\n        \"\"\"\n        Do not return anything, modify matrix in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void rotate(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {void} Do not return anything, modify matrix in-place instead.\n */\nvar rotate = function(matrix) {\n    \n};",
       "Go": "func rotate(matrix [][]int)  {\n    \n}"
@@ -1860,7 +1860,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<string>> groupAnagrams(vector<string>& strs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public List<List<String>> groupAnagrams(String[] strs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @return {string[][]}\n */\nvar groupAnagrams = function(strs) {\n    \n};",
       "Go": "func groupAnagrams(strs []string) [][]string {\n    \n}"
@@ -1930,7 +1930,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<string>> solveNQueens(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def solveNQueens(self, n: int) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def solveNQueens(self, n: int) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public List<List<String>> solveNQueens(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {string[][]}\n */\nvar solveNQueens = function(n) {\n    \n};",
       "Go": "func solveNQueens(n int) [][]string {\n    \n}"
@@ -2002,7 +2002,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSubArray(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSubArray(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSubArray(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSubArray(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxSubArray = function(nums) {\n    \n};",
       "Go": "func maxSubArray(nums []int) int {\n    \n}"
@@ -2035,7 +2035,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> spiralOrder(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def spiralOrder(self, matrix: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def spiralOrder(self, matrix: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> spiralOrder(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {number[]}\n */\nvar spiralOrder = function(matrix) {\n    \n};",
       "Go": "func spiralOrder(matrix [][]int) []int {\n    \n}"
@@ -2070,7 +2070,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canJump(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canJump(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canJump(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canJump(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar canJump = function(nums) {\n    \n};",
       "Go": "func canJump(nums []int) bool {\n    \n}"
@@ -2104,7 +2104,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> merge(vector<vector<int>>& intervals) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def merge(self, intervals: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def merge(self, intervals: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] merge(int[][] intervals) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} intervals\n * @return {number[][]}\n */\nvar merge = function(intervals) {\n    \n};",
       "Go": "func merge(intervals [][]int) [][]int {\n    \n}"
@@ -2136,7 +2136,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> insert(vector<vector<int>>& intervals, vector<int>& newInterval) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def insert(self, intervals: List[List[int]], newInterval: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def insert(self, intervals: List[List[int]], newInterval: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] insert(int[][] intervals, int[] newInterval) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} intervals\n * @param {number[]} newInterval\n * @return {number[][]}\n */\nvar insert = function(intervals, newInterval) {\n    \n};",
       "Go": "func insert(intervals [][]int, newInterval []int) [][]int {\n    \n}"
@@ -2207,7 +2207,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> generateMatrix(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def generateMatrix(self, n: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def generateMatrix(self, n: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] generateMatrix(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {number[][]}\n */\nvar generateMatrix = function(n) {\n    \n};",
       "Go": "func generateMatrix(n int) [][]int {\n    \n}"
@@ -2275,7 +2275,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* rotateRight(ListNode* head, int k) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def rotateRight(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def rotateRight(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode rotateRight(ListNode head, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number} k\n * @return {ListNode}\n */\nvar rotateRight = function(head, k) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc rotateRight(head *ListNode, k int) *ListNode {\n    \n}"
@@ -2343,7 +2343,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int uniquePathsWithObstacles(vector<vector<int>>& obstacleGrid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def uniquePathsWithObstacles(self, obstacleGrid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def uniquePathsWithObstacles(self, obstacleGrid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int uniquePathsWithObstacles(int[][] obstacleGrid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} obstacleGrid\n * @return {number}\n */\nvar uniquePathsWithObstacles = function(obstacleGrid) {\n    \n};",
       "Go": "func uniquePathsWithObstacles(obstacleGrid [][]int) int {\n    \n}"
@@ -2377,7 +2377,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minPathSum(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minPathSum(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minPathSum(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minPathSum(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar minPathSum = function(grid) {\n    \n};",
       "Go": "func minPathSum(grid [][]int) int {\n    \n}"
@@ -2451,7 +2451,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> plusOne(vector<int>& digits) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def plusOne(self, digits: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def plusOne(self, digits: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] plusOne(int[] digits) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} digits\n * @return {number[]}\n */\nvar plusOne = function(digits) {\n    \n};",
       "Go": "func plusOne(digits []int) []int {\n    \n}"
@@ -2523,7 +2523,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> fullJustify(vector<string>& words, int maxWidth) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def fullJustify(self, words: List[str], maxWidth: int) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def fullJustify(self, words: List[str], maxWidth: int) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> fullJustify(String[] words, int maxWidth) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {number} maxWidth\n * @return {string[]}\n */\nvar fullJustify = function(words, maxWidth) {\n    \n};",
       "Go": "func fullJustify(words []string, maxWidth int) []string {\n    \n}"
@@ -2701,7 +2701,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void setZeroes(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def setZeroes(self, matrix: List[List[int]]) -> None:\n        \"\"\"\n        Do not return anything, modify matrix in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def setZeroes(self, matrix: List[List[int]]) -> None:\n        \"\"\"\n        Do not return anything, modify matrix in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void setZeroes(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {void} Do not return anything, modify matrix in-place instead.\n */\nvar setZeroes = function(matrix) {\n    \n};",
       "Go": "func setZeroes(matrix [][]int)  {\n    \n}"
@@ -2734,7 +2734,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool searchMatrix(vector<vector<int>>& matrix, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean searchMatrix(int[][] matrix, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @param {number} target\n * @return {boolean}\n */\nvar searchMatrix = function(matrix, target) {\n    \n};",
       "Go": "func searchMatrix(matrix [][]int, target int) bool {\n    \n}"
@@ -2767,7 +2767,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void sortColors(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sortColors(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sortColors(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void sortColors(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {void} Do not return anything, modify nums in-place instead.\n */\nvar sortColors = function(nums) {\n    \n};",
       "Go": "func sortColors(nums []int)  {\n    \n}"
@@ -2840,7 +2840,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> combine(int n, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def combine(self, n: int, k: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def combine(self, n: int, k: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> combine(int n, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number} k\n * @return {number[][]}\n */\nvar combine = function(n, k) {\n    \n};",
       "Go": "func combine(n int, k int) [][]int {\n    \n}"
@@ -2873,7 +2873,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> subsets(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def subsets(self, nums: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def subsets(self, nums: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> subsets(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[][]}\n */\nvar subsets = function(nums) {\n    \n};",
       "Go": "func subsets(nums []int) [][]int {\n    \n}"
@@ -2912,7 +2912,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool exist(vector<vector<char>>& board, string word) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def exist(self, board: List[List[str]], word: str) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def exist(self, board: List[List[str]], word: str) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean exist(char[][] board, String word) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @param {string} word\n * @return {boolean}\n */\nvar exist = function(board, word) {\n    \n};",
       "Go": "func exist(board [][]byte, word string) bool {\n    \n}"
@@ -2950,7 +2950,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int removeDuplicates(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeDuplicates(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeDuplicates(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int removeDuplicates(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar removeDuplicates = function(nums) {\n    \n};",
       "Go": "func removeDuplicates(nums []int) int {\n    \n}"
@@ -2982,7 +2982,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool search(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def search(self, nums: List[int], target: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def search(self, nums: List[int], target: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean search(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {boolean}\n */\nvar search = function(nums, target) {\n    \n};",
       "Go": "func search(nums []int, target int) bool {\n    \n}"
@@ -3014,7 +3014,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* deleteDuplicates(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def deleteDuplicates(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def deleteDuplicates(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode deleteDuplicates(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar deleteDuplicates = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc deleteDuplicates(head *ListNode) *ListNode {\n    \n}"
@@ -3045,7 +3045,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* deleteDuplicates(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def deleteDuplicates(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def deleteDuplicates(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode deleteDuplicates(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar deleteDuplicates = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc deleteDuplicates(head *ListNode) *ListNode {\n    \n}"
@@ -3079,7 +3079,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largestRectangleArea(vector<int>& heights) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestRectangleArea(self, heights: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestRectangleArea(self, heights: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int largestRectangleArea(int[] heights) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} heights\n * @return {number}\n */\nvar largestRectangleArea = function(heights) {\n    \n};",
       "Go": "func largestRectangleArea(heights []int) int {\n    \n}"
@@ -3119,7 +3119,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maximalRectangle(vector<vector<char>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maximalRectangle(self, matrix: List[List[str]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maximalRectangle(self, matrix: List[List[str]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maximalRectangle(char[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} matrix\n * @return {number}\n */\nvar maximalRectangle = function(matrix) {\n    \n};",
       "Go": "func maximalRectangle(matrix [][]byte) int {\n    \n}"
@@ -3151,7 +3151,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* partition(ListNode* head, int x) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def partition(self, head: Optional[ListNode], x: int) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def partition(self, head: Optional[ListNode], x: int) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode partition(ListNode head, int x) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number} x\n * @return {ListNode}\n */\nvar partition = function(head, x) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc partition(head *ListNode, x int) *ListNode {\n    \n}"
@@ -3228,7 +3228,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def merge(self, nums1: List[int], m: int, nums2: List[int], n: int) -> None:\n        \"\"\"\n        Do not return anything, modify nums1 in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def merge(self, nums1: List[int], m: int, nums2: List[int], n: int) -> None:\n        \"\"\"\n        Do not return anything, modify nums1 in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void merge(int[] nums1, int m, int[] nums2, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number} m\n * @param {number[]} nums2\n * @param {number} n\n * @return {void} Do not return anything, modify nums1 in-place instead.\n */\nvar merge = function(nums1, m, nums2, n) {\n    \n};",
       "Go": "func merge(nums1 []int, m int, nums2 []int, n int)  {\n    \n}"
@@ -3261,7 +3261,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> grayCode(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def grayCode(self, n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def grayCode(self, n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> grayCode(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {number[]}\n */\nvar grayCode = function(n) {\n    \n};",
       "Go": "func grayCode(n int) []int {\n    \n}"
@@ -3294,7 +3294,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> subsetsWithDup(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def subsetsWithDup(self, nums: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def subsetsWithDup(self, nums: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> subsetsWithDup(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[][]}\n */\nvar subsetsWithDup = function(nums) {\n    \n};",
       "Go": "func subsetsWithDup(nums []int) [][]int {\n    \n}"
@@ -3361,7 +3361,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* reverseBetween(ListNode* head, int left, int right) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reverseBetween(self, head: Optional[ListNode], left: int, right: int) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reverseBetween(self, head: Optional[ListNode], left: int, right: int) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode reverseBetween(ListNode head, int left, int right) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number} left\n * @param {number} right\n * @return {ListNode}\n */\nvar reverseBetween = function(head, left, right) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc reverseBetween(head *ListNode, left int, right int) *ListNode {\n    \n}"
@@ -3397,7 +3397,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> restoreIpAddresses(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def restoreIpAddresses(self, s: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def restoreIpAddresses(self, s: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> restoreIpAddresses(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {string[]}\n */\nvar restoreIpAddresses = function(s) {\n    \n};",
       "Go": "func restoreIpAddresses(s string) []string {\n    \n}"
@@ -3439,7 +3439,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> inorderTraversal(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Integer> inorderTraversal(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar inorderTraversal = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc inorderTraversal(root *TreeNode) []int {\n    \n}"
@@ -3474,7 +3474,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<TreeNode*> generateTrees(int n) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def generateTrees(self, n: int) -> List[Optional[TreeNode]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def generateTrees(self, n: int) -> List[Optional[TreeNode]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<TreeNode> generateTrees(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number} n\n * @return {TreeNode[]}\n */\nvar generateTrees = function(n) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc generateTrees(n int) []*TreeNode {\n    \n}"
@@ -3582,7 +3582,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isValidBST(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isValidBST(self, root: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isValidBST(self, root: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isValidBST(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {boolean}\n */\nvar isValidBST = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isValidBST(root *TreeNode) bool {\n    \n}"
@@ -3618,7 +3618,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    void recoverTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def recoverTree(self, root: Optional[TreeNode]) -> None:\n        \"\"\"\n        Do not return anything, modify root in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def recoverTree(self, root: Optional[TreeNode]) -> None:\n        \"\"\"\n        Do not return anything, modify root in-place instead.\n        \"\"\"\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public void recoverTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {void} Do not return anything, modify root in-place instead.\n */\nvar recoverTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc recoverTree(root *TreeNode)  {\n    \n}"
@@ -3656,7 +3656,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isSameTree(TreeNode* p, TreeNode* q) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSameTree(self, p: Optional[TreeNode], q: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSameTree(self, p: Optional[TreeNode], q: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isSameTree(TreeNode p, TreeNode q) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} p\n * @param {TreeNode} q\n * @return {boolean}\n */\nvar isSameTree = function(p, q) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isSameTree(p *TreeNode, q *TreeNode) bool {\n    \n}"
@@ -3690,7 +3690,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isSymmetric(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSymmetric(self, root: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSymmetric(self, root: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isSymmetric(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {boolean}\n */\nvar isSymmetric = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isSymmetric(root *TreeNode) bool {\n    \n}"
@@ -3727,7 +3727,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> levelOrder(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<List<Integer>> levelOrder(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[][]}\n */\nvar levelOrder = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc levelOrder(root *TreeNode) [][]int {\n    \n}"
@@ -3764,7 +3764,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> zigzagLevelOrder(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def zigzagLevelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def zigzagLevelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<List<Integer>> zigzagLevelOrder(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[][]}\n */\nvar zigzagLevelOrder = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc zigzagLevelOrder(root *TreeNode) [][]int {\n    \n}"
@@ -3798,7 +3798,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int maxDepth(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxDepth(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxDepth(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int maxDepth(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar maxDepth = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc maxDepth(root *TreeNode) int {\n    \n}"
@@ -3833,7 +3833,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def buildTree(self, preorder: List[int], inorder: List[int]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def buildTree(self, preorder: List[int], inorder: List[int]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode buildTree(int[] preorder, int[] inorder) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number[]} preorder\n * @param {number[]} inorder\n * @return {TreeNode}\n */\nvar buildTree = function(preorder, inorder) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc buildTree(preorder []int, inorder []int) *TreeNode {\n    \n}"
@@ -3868,7 +3868,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* buildTree(vector<int>& inorder, vector<int>& postorder) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def buildTree(self, inorder: List[int], postorder: List[int]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def buildTree(self, inorder: List[int], postorder: List[int]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode buildTree(int[] inorder, int[] postorder) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number[]} inorder\n * @param {number[]} postorder\n * @return {TreeNode}\n */\nvar buildTree = function(inorder, postorder) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc buildTree(inorder []int, postorder []int) *TreeNode {\n    \n}"
@@ -3905,7 +3905,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> levelOrderBottom(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def levelOrderBottom(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def levelOrderBottom(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<List<Integer>> levelOrderBottom(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[][]}\n */\nvar levelOrderBottom = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc levelOrderBottom(root *TreeNode) [][]int {\n    \n}"
@@ -3942,7 +3942,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* sortedArrayToBST(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sortedArrayToBST(self, nums: List[int]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sortedArrayToBST(self, nums: List[int]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode sortedArrayToBST(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number[]} nums\n * @return {TreeNode}\n */\nvar sortedArrayToBST = function(nums) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc sortedArrayToBST(nums []int) *TreeNode {\n    \n}"
@@ -3978,7 +3978,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\n/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* sortedListToBST(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sortedListToBST(self, head: Optional[ListNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sortedListToBST(self, head: Optional[ListNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\n/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode sortedListToBST(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {TreeNode}\n */\nvar sortedListToBST = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\n/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc sortedListToBST(head *ListNode) *TreeNode {\n    \n}"
@@ -4015,7 +4015,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isBalanced(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isBalanced(self, root: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isBalanced(self, root: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isBalanced(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {boolean}\n */\nvar isBalanced = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isBalanced(root *TreeNode) bool {\n    \n}"
@@ -4049,7 +4049,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int minDepth(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def minDepth(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def minDepth(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int minDepth(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar minDepth = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc minDepth(root *TreeNode) int {\n    \n}"
@@ -4090,7 +4090,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool hasPathSum(TreeNode* root, int targetSum) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def hasPathSum(self, root: Optional[TreeNode], targetSum: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def hasPathSum(self, root: Optional[TreeNode], targetSum: int) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean hasPathSum(TreeNode root, int targetSum) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} targetSum\n * @return {boolean}\n */\nvar hasPathSum = function(root, targetSum) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc hasPathSum(root *TreeNode, targetSum int) bool {\n    \n}"
@@ -4129,7 +4129,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> pathSum(TreeNode* root, int targetSum) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def pathSum(self, root: Optional[TreeNode], targetSum: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def pathSum(self, root: Optional[TreeNode], targetSum: int) -> List[List[int]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<List<Integer>> pathSum(TreeNode root, int targetSum) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} targetSum\n * @return {number[][]}\n */\nvar pathSum = function(root, targetSum) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc pathSum(root *TreeNode, targetSum int) [][]int {\n    \n}"
@@ -4168,7 +4168,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    void flatten(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def flatten(self, root: Optional[TreeNode]) -> None:\n        \"\"\"\n        Do not return anything, modify root in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def flatten(self, root: Optional[TreeNode]) -> None:\n        \"\"\"\n        Do not return anything, modify root in-place instead.\n        \"\"\"\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public void flatten(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {void} Do not return anything, modify root in-place instead.\n */\nvar flatten = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc flatten(root *TreeNode)  {\n    \n}"
@@ -4240,7 +4240,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a Node.\nclass Node {\npublic:\n    int val;\n    Node* left;\n    Node* right;\n    Node* next;\n\n    Node() : val(0), left(NULL), right(NULL), next(NULL) {}\n\n    Node(int _val) : val(_val), left(NULL), right(NULL), next(NULL) {}\n\n    Node(int _val, Node* _left, Node* _right, Node* _next)\n        : val(_val), left(_left), right(_right), next(_next) {}\n};\n*/\n\nclass Solution {\npublic:\n    Node* connect(Node* root) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: int = 0, left: 'Node' = None, right: 'Node' = None, next: 'Node' = None):\n        self.val = val\n        self.left = left\n        self.right = right\n        self.next = next\n\"\"\"\n\nclass Solution:\n    def connect(self, root: 'Optional[Node]') -> 'Optional[Node]':\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: int = 0, left: 'Node' = None, right: 'Node' = None, next: 'Node' = None):\n        self.val = val\n        self.left = left\n        self.right = right\n        self.next = next\n\"\"\"\n\nclass Solution:\n    def connect(self, root: 'Optional[Node]') -> 'Optional[Node]':\n        ",
       "Java": "/*\n// Definition for a Node.\nclass Node {\n    public int val;\n    public Node left;\n    public Node right;\n    public Node next;\n\n    public Node() {}\n    \n    public Node(int _val) {\n        val = _val;\n    }\n\n    public Node(int _val, Node _left, Node _right, Node _next) {\n        val = _val;\n        left = _left;\n        right = _right;\n        next = _next;\n    }\n};\n*/\n\nclass Solution {\n    public Node connect(Node root) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a _Node.\n * function _Node(val, left, right, next) {\n *    this.val = val === undefined ? null : val;\n *    this.left = left === undefined ? null : left;\n *    this.right = right === undefined ? null : right;\n *    this.next = next === undefined ? null : next;\n * };\n */\n\n/**\n * @param {_Node} root\n * @return {_Node}\n */\nvar connect = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a Node.\n * type Node struct {\n *     Val int\n *     Left *Node\n *     Right *Node\n *     Next *Node\n * }\n */\n\nfunc connect(root *Node) *Node {\n\t\n}"
@@ -4312,7 +4312,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> generate(int numRows) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def generate(self, numRows: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def generate(self, numRows: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> generate(int numRows) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} numRows\n * @return {number[][]}\n */\nvar generate = function(numRows) {\n    \n};",
       "Go": "func generate(numRows int) [][]int {\n    \n}"
@@ -4348,7 +4348,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> getRow(int rowIndex) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def getRow(self, rowIndex: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def getRow(self, rowIndex: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> getRow(int rowIndex) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} rowIndex\n * @return {number[]}\n */\nvar getRow = function(rowIndex) {\n    \n};",
       "Go": "func getRow(rowIndex int) []int {\n    \n}"
@@ -4381,7 +4381,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minimumTotal(vector<vector<int>>& triangle) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minimumTotal(self, triangle: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minimumTotal(self, triangle: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minimumTotal(List<List<Integer>> triangle) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} triangle\n * @return {number}\n */\nvar minimumTotal = function(triangle) {\n    \n};",
       "Go": "func minimumTotal(triangle [][]int) int {\n    \n}"
@@ -4415,7 +4415,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProfit(vector<int>& prices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProfit(int[] prices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} prices\n * @return {number}\n */\nvar maxProfit = function(prices) {\n    \n};",
       "Go": "func maxProfit(prices []int) int {\n    \n}"
@@ -4455,7 +4455,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProfit(vector<int>& prices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProfit(int[] prices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} prices\n * @return {number}\n */\nvar maxProfit = function(prices) {\n    \n};",
       "Go": "func maxProfit(prices []int) int {\n    \n}"
@@ -4494,7 +4494,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProfit(vector<int>& prices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProfit(int[] prices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} prices\n * @return {number}\n */\nvar maxProfit = function(prices) {\n    \n};",
       "Go": "func maxProfit(prices []int) int {\n    \n}"
@@ -4530,7 +4530,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int maxPathSum(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxPathSum(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxPathSum(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int maxPathSum(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar maxPathSum = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc maxPathSum(root *TreeNode) int {\n    \n}"
@@ -4605,7 +4605,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<string>> findLadders(string beginWord, string endWord, vector<string>& wordList) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLadders(self, beginWord: str, endWord: str, wordList: List[str]) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLadders(self, beginWord: str, endWord: str, wordList: List[str]) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public List<List<String>> findLadders(String beginWord, String endWord, List<String> wordList) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} beginWord\n * @param {string} endWord\n * @param {string[]} wordList\n * @return {string[][]}\n */\nvar findLadders = function(beginWord, endWord, wordList) {\n    \n};",
       "Go": "func findLadders(beginWord string, endWord string, wordList []string) [][]string {\n    \n}"
@@ -4640,7 +4640,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int ladderLength(string beginWord, string endWord, vector<string>& wordList) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def ladderLength(self, beginWord: str, endWord: str, wordList: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def ladderLength(self, beginWord: str, endWord: str, wordList: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int ladderLength(String beginWord, String endWord, List<String> wordList) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} beginWord\n * @param {string} endWord\n * @param {string[]} wordList\n * @return {number}\n */\nvar ladderLength = function(beginWord, endWord, wordList) {\n    \n};",
       "Go": "func ladderLength(beginWord string, endWord string, wordList []string) int {\n    \n}"
@@ -4678,7 +4678,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestConsecutive(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestConsecutive(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestConsecutive(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int longestConsecutive(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar longestConsecutive = function(nums) {\n    \n};",
       "Go": "func longestConsecutive(nums []int) int {\n    \n}"
@@ -4711,7 +4711,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int sumNumbers(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumNumbers(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumNumbers(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int sumNumbers(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar sumNumbers = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc sumNumbers(root *TreeNode) int {\n    \n}"
@@ -4746,7 +4746,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void solve(vector<vector<char>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def solve(self, board: List[List[str]]) -> None:\n        \"\"\"\n        Do not return anything, modify board in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def solve(self, board: List[List[str]]) -> None:\n        \"\"\"\n        Do not return anything, modify board in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void solve(char[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @return {void} Do not return anything, modify board in-place instead.\n */\nvar solve = function(board) {\n    \n};",
       "Go": "func solve(board [][]byte)  {\n    \n}"
@@ -4779,7 +4779,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<string>> partition(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def partition(self, s: str) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def partition(self, s: str) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public List<List<String>> partition(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {string[][]}\n */\nvar partition = function(s) {\n    \n};",
       "Go": "func partition(s string) [][]string {\n    \n}"
@@ -4893,7 +4893,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int canCompleteCircuit(vector<int>& gas, vector<int>& cost) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canCompleteCircuit(self, gas: List[int], cost: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canCompleteCircuit(self, gas: List[int], cost: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int canCompleteCircuit(int[] gas, int[] cost) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} gas\n * @param {number[]} cost\n * @return {number}\n */\nvar canCompleteCircuit = function(gas, cost) {\n    \n};",
       "Go": "func canCompleteCircuit(gas []int, cost []int) int {\n    \n}"
@@ -4927,7 +4927,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int candy(vector<int>& ratings) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def candy(self, ratings: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def candy(self, ratings: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int candy(int[] ratings) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} ratings\n * @return {number}\n */\nvar candy = function(ratings) {\n    \n};",
       "Go": "func candy(ratings []int) int {\n    \n}"
@@ -4963,7 +4963,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int singleNumber(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def singleNumber(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def singleNumber(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int singleNumber(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar singleNumber = function(nums) {\n    \n};",
       "Go": "func singleNumber(nums []int) int {\n    \n}"
@@ -4995,7 +4995,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int singleNumber(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def singleNumber(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def singleNumber(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int singleNumber(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar singleNumber = function(nums) {\n    \n};",
       "Go": "func singleNumber(nums []int) int {\n    \n}"
@@ -5031,7 +5031,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a Node.\nclass Node {\npublic:\n    int val;\n    Node* next;\n    Node* random;\n    \n    Node(int _val) {\n        val = _val;\n        next = NULL;\n        random = NULL;\n    }\n};\n*/\n\nclass Solution {\npublic:\n    Node* copyRandomList(Node* head) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, x: int, next: 'Node' = None, random: 'Node' = None):\n        self.val = int(x)\n        self.next = next\n        self.random = random\n\"\"\"\n\nclass Solution:\n    def copyRandomList(self, head: 'Optional[Node]') -> 'Optional[Node]':\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, x: int, next: 'Node' = None, random: 'Node' = None):\n        self.val = int(x)\n        self.next = next\n        self.random = random\n\"\"\"\n\nclass Solution:\n    def copyRandomList(self, head: 'Optional[Node]') -> 'Optional[Node]':\n        ",
       "Java": "/*\n// Definition for a Node.\nclass Node {\n    int val;\n    Node next;\n    Node random;\n\n    public Node(int val) {\n        this.val = val;\n        this.next = null;\n        this.random = null;\n    }\n}\n*/\n\nclass Solution {\n    public Node copyRandomList(Node head) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a _Node.\n * function _Node(val, next, random) {\n *    this.val = val;\n *    this.next = next;\n *    this.random = random;\n * };\n */\n\n/**\n * @param {_Node} head\n * @return {_Node}\n */\nvar copyRandomList = function(head) {\n    \n};",
       "Go": "/**\n * Definition for a Node.\n * type Node struct {\n *     Val int\n *     Next *Node\n *     Random *Node\n * }\n */\n\nfunc copyRandomList(head *Node) *Node {\n    \n}"
@@ -5073,7 +5073,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool wordBreak(string s, vector<string>& wordDict) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def wordBreak(self, s: str, wordDict: List[str]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def wordBreak(self, s: str, wordDict: List[str]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean wordBreak(String s, List<String> wordDict) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {string[]} wordDict\n * @return {boolean}\n */\nvar wordBreak = function(s, wordDict) {\n    \n};",
       "Go": "func wordBreak(s string, wordDict []string) bool {\n    \n}"
@@ -5115,7 +5115,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> wordBreak(string s, vector<string>& wordDict) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def wordBreak(self, s: str, wordDict: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def wordBreak(self, s: str, wordDict: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> wordBreak(String s, List<String> wordDict) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {string[]} wordDict\n * @return {string[]}\n */\nvar wordBreak = function(s, wordDict) {\n    \n};",
       "Go": "func wordBreak(s string, wordDict []string) []string {\n    \n}"
@@ -5155,7 +5155,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode(int x) : val(x), next(NULL) {}\n * };\n */\nclass Solution {\npublic:\n    bool hasCycle(ListNode *head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.next = None\n\nclass Solution:\n    def hasCycle(self, head: Optional[ListNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.next = None\n\nclass Solution:\n    def hasCycle(self, head: Optional[ListNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode(int x) {\n *         val = x;\n *         next = null;\n *     }\n * }\n */\npublic class Solution {\n    public boolean hasCycle(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val) {\n *     this.val = val;\n *     this.next = null;\n * }\n */\n\n/**\n * @param {ListNode} head\n * @return {boolean}\n */\nvar hasCycle = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc hasCycle(head *ListNode) bool {\n    \n}"
@@ -5195,7 +5195,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode(int x) : val(x), next(NULL) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode *detectCycle(ListNode *head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.next = None\n\nclass Solution:\n    def detectCycle(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.next = None\n\nclass Solution:\n    def detectCycle(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode(int x) {\n *         val = x;\n *         next = null;\n *     }\n * }\n */\npublic class Solution {\n    public ListNode detectCycle(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val) {\n *     this.val = val;\n *     this.next = null;\n * }\n */\n\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar detectCycle = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc detectCycle(head *ListNode) *ListNode {\n    \n}"
@@ -5237,7 +5237,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    void reorderList(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reorderList(self, head: Optional[ListNode]) -> None:\n        \"\"\"\n        Do not return anything, modify head in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reorderList(self, head: Optional[ListNode]) -> None:\n        \"\"\"\n        Do not return anything, modify head in-place instead.\n        \"\"\"\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public void reorderList(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {void} Do not return anything, modify head in-place instead.\n */\nvar reorderList = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc reorderList(head *ListNode)  {\n    \n}"
@@ -5279,7 +5279,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> preorderTraversal(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def preorderTraversal(self, root: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def preorderTraversal(self, root: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Integer> preorderTraversal(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar preorderTraversal = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc preorderTraversal(root *TreeNode) []int {\n    \n}"
@@ -5321,7 +5321,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> postorderTraversal(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def postorderTraversal(self, root: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def postorderTraversal(self, root: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Integer> postorderTraversal(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar postorderTraversal = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc postorderTraversal(root *TreeNode) []int {\n    \n}"
@@ -5383,7 +5383,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* insertionSortList(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def insertionSortList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def insertionSortList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode insertionSortList(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar insertionSortList = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc insertionSortList(head *ListNode) *ListNode {\n    \n}"
@@ -5422,7 +5422,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* sortList(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def sortList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def sortList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode sortList(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar sortList = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc sortList(head *ListNode) *ListNode {\n    \n}"
@@ -5456,7 +5456,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxPoints(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxPoints(self, points: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxPoints(self, points: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxPoints(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {number}\n */\nvar maxPoints = function(points) {\n    \n};",
       "Go": "func maxPoints(points [][]int) int {\n    \n}"
@@ -5496,7 +5496,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int evalRPN(vector<string>& tokens) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def evalRPN(self, tokens: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def evalRPN(self, tokens: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int evalRPN(String[] tokens) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} tokens\n * @return {number}\n */\nvar evalRPN = function(tokens) {\n    \n};",
       "Go": "func evalRPN(tokens []string) int {\n    \n}"
@@ -5568,7 +5568,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProduct(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProduct(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProduct(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProduct(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxProduct = function(nums) {\n    \n};",
       "Go": "func maxProduct(nums []int) int {\n    \n}"
@@ -5607,7 +5607,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMin(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMin(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMin(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMin(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findMin = function(nums) {\n    \n};",
       "Go": "func findMin(nums []int) int {\n    \n}"
@@ -5639,7 +5639,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMin(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMin(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMin(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMin(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findMin = function(nums) {\n    \n};",
       "Go": "func findMin(nums []int) int {\n    \n}"
@@ -5796,7 +5796,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode(int x) : val(x), next(NULL) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.next = None\n\nclass Solution:\n    def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.next = None\n\nclass Solution:\n    def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode(int x) {\n *         val = x;\n *         next = null;\n *     }\n * }\n */\npublic class Solution {\n    public ListNode getIntersectionNode(ListNode headA, ListNode headB) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val) {\n *     this.val = val;\n *     this.next = null;\n * }\n */\n\n/**\n * @param {ListNode} headA\n * @param {ListNode} headB\n * @return {ListNode}\n */\nvar getIntersectionNode = function(headA, headB) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc getIntersectionNode(headA, headB *ListNode) *ListNode {\n    \n}"
@@ -5852,7 +5852,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findPeakElement(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findPeakElement(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findPeakElement(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findPeakElement(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findPeakElement = function(nums) {\n    \n};",
       "Go": "func findPeakElement(nums []int) int {\n    \n}"
@@ -5910,7 +5910,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maximumGap(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maximumGap(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maximumGap(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maximumGap(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maximumGap = function(nums) {\n    \n};",
       "Go": "func maximumGap(nums []int) int {\n    \n}"
@@ -6023,7 +6023,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> twoSum(vector<int>& numbers, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def twoSum(self, numbers: List[int], target: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def twoSum(self, numbers: List[int], target: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] twoSum(int[] numbers, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} numbers\n * @param {number} target\n * @return {number[]}\n */\nvar twoSum = function(numbers, target) {\n    \n};",
       "Go": "func twoSum(numbers []int, target int) []int {\n    \n}"
@@ -6098,7 +6098,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int majorityElement(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def majorityElement(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def majorityElement(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int majorityElement(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar majorityElement = function(nums) {\n    \n};",
       "Go": "func majorityElement(nums []int) int {\n    \n}"
@@ -6229,7 +6229,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass BSTIterator {\npublic:\n    BSTIterator(TreeNode* root) {\n        \n    }\n    \n    int next() {\n        \n    }\n    \n    bool hasNext() {\n        \n    }\n};\n\n/**\n * Your BSTIterator object will be instantiated and called as such:\n * BSTIterator* obj = new BSTIterator(root);\n * int param_1 = obj->next();\n * bool param_2 = obj->hasNext();\n */",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass BSTIterator:\n\n    def __init__(self, root: Optional[TreeNode]):\n        \n\n    def next(self) -> int:\n        \n\n    def hasNext(self) -> bool:\n        \n\n\n# Your BSTIterator object will be instantiated and called as such:\n# obj = BSTIterator(root)\n# param_1 = obj.next()\n# param_2 = obj.hasNext()",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass BSTIterator:\n\n    def __init__(self, root: Optional[TreeNode]):\n        \n\n    def next(self) -> int:\n        \n\n    def hasNext(self) -> bool:\n        \n\n\n# Your BSTIterator object will be instantiated and called as such:\n# obj = BSTIterator(root)\n# param_1 = obj.next()\n# param_2 = obj.hasNext()",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass BSTIterator {\n\n    public BSTIterator(TreeNode root) {\n        \n    }\n    \n    public int next() {\n        \n    }\n    \n    public boolean hasNext() {\n        \n    }\n}\n\n/**\n * Your BSTIterator object will be instantiated and called as such:\n * BSTIterator obj = new BSTIterator(root);\n * int param_1 = obj.next();\n * boolean param_2 = obj.hasNext();\n */",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n */\nvar BSTIterator = function(root) {\n    \n};\n\n/**\n * @return {number}\n */\nBSTIterator.prototype.next = function() {\n    \n};\n\n/**\n * @return {boolean}\n */\nBSTIterator.prototype.hasNext = function() {\n    \n};\n\n/** \n * Your BSTIterator object will be instantiated and called as such:\n * var obj = new BSTIterator(root)\n * var param_1 = obj.next()\n * var param_2 = obj.hasNext()\n */",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\ntype BSTIterator struct {\n    \n}\n\n\nfunc Constructor(root *TreeNode) BSTIterator {\n    \n}\n\n\nfunc (this *BSTIterator) Next() int {\n    \n}\n\n\nfunc (this *BSTIterator) HasNext() bool {\n    \n}\n\n\n/**\n * Your BSTIterator object will be instantiated and called as such:\n * obj := Constructor(root);\n * param_1 := obj.Next();\n * param_2 := obj.HasNext();\n */"
@@ -6263,7 +6263,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int calculateMinimumHP(vector<vector<int>>& dungeon) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def calculateMinimumHP(self, dungeon: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def calculateMinimumHP(self, dungeon: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int calculateMinimumHP(int[][] dungeon) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} dungeon\n * @return {number}\n */\nvar calculateMinimumHP = function(dungeon) {\n    \n};",
       "Go": "func calculateMinimumHP(dungeon [][]int) int {\n    \n}"
@@ -6433,7 +6433,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string largestNumber(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestNumber(self, nums: List[int]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestNumber(self, nums: List[int]) -> str:\n        ",
       "Java": "class Solution {\n    public String largestNumber(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {string}\n */\nvar largestNumber = function(nums) {\n    \n};",
       "Go": "func largestNumber(nums []int) string {\n    \n}"
@@ -6693,7 +6693,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findRepeatedDnaSequences(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findRepeatedDnaSequences(self, s: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findRepeatedDnaSequences(self, s: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> findRepeatedDnaSequences(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {string[]}\n */\nvar findRepeatedDnaSequences = function(s) {\n    \n};",
       "Go": "func findRepeatedDnaSequences(s string) []string {\n    \n}"
@@ -6727,7 +6727,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProfit(int k, vector<int>& prices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProfit(self, k: int, prices: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProfit(self, k: int, prices: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProfit(int k, int[] prices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} k\n * @param {number[]} prices\n * @return {number}\n */\nvar maxProfit = function(k, prices) {\n    \n};",
       "Go": "func maxProfit(k int, prices []int) int {\n    \n}"
@@ -6760,7 +6760,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void rotate(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def rotate(self, nums: List[int], k: int) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def rotate(self, nums: List[int], k: int) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void rotate(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {void} Do not return anything, modify nums in-place instead.\n */\nvar rotate = function(nums, k) {\n    \n};",
       "Go": "func rotate(nums []int, k int)  {\n    \n}"
@@ -7049,7 +7049,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int rob(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def rob(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def rob(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int rob(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar rob = function(nums) {\n    \n};",
       "Go": "func rob(nums []int) int {\n    \n}"
@@ -7091,7 +7091,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> rightSideView(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def rightSideView(self, root: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def rightSideView(self, root: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Integer> rightSideView(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar rightSideView = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc rightSideView(root *TreeNode) []int {\n    \n}"
@@ -7126,7 +7126,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numIslands(vector<vector<char>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numIslands(self, grid: List[List[str]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numIslands(self, grid: List[List[str]]) -> int:\n        ",
       "Java": "class Solution {\n    public int numIslands(char[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} grid\n * @return {number}\n */\nvar numIslands = function(grid) {\n    \n};",
       "Go": "func numIslands(grid [][]byte) int {\n    \n}"
@@ -7230,7 +7230,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* removeElements(ListNode* head, int val) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def removeElements(self, head: Optional[ListNode], val: int) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def removeElements(self, head: Optional[ListNode], val: int) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode removeElements(ListNode head, int val) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number} val\n * @return {ListNode}\n */\nvar removeElements = function(head, val) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc removeElements(head *ListNode, val int) *ListNode {\n    \n}"
@@ -7341,7 +7341,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* reverseList(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode reverseList(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar reverseList = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc reverseList(head *ListNode) *ListNode {\n    \n}"
@@ -7377,7 +7377,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canFinish(int numCourses, int[][] prerequisites) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} numCourses\n * @param {number[][]} prerequisites\n * @return {boolean}\n */\nvar canFinish = function(numCourses, prerequisites) {\n    \n};",
       "Go": "func canFinish(numCourses int, prerequisites [][]int) bool {\n    \n}"
@@ -7446,7 +7446,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minSubArrayLen(int target, vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minSubArrayLen(self, target: int, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minSubArrayLen(self, target: int, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minSubArrayLen(int target, int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} target\n * @param {number[]} nums\n * @return {number}\n */\nvar minSubArrayLen = function(target, nums) {\n    \n};",
       "Go": "func minSubArrayLen(target int, nums []int) int {\n    \n}"
@@ -7486,7 +7486,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] findOrder(int numCourses, int[][] prerequisites) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} numCourses\n * @param {number[][]} prerequisites\n * @return {number[]}\n */\nvar findOrder = function(numCourses, prerequisites) {\n    \n};",
       "Go": "func findOrder(numCourses int, prerequisites [][]int) []int {\n    \n}"
@@ -7551,7 +7551,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findWords(vector<vector<char>>& board, vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findWords(self, board: List[List[str]], words: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findWords(self, board: List[List[str]], words: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> findWords(char[][] board, String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @param {string[]} words\n * @return {string[]}\n */\nvar findWords = function(board, words) {\n    \n};",
       "Go": "func findWords(board [][]byte, words []string) []string {\n    \n}"
@@ -7589,7 +7589,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int rob(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def rob(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def rob(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int rob(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar rob = function(nums) {\n    \n};",
       "Go": "func rob(nums []int) int {\n    \n}"
@@ -7658,7 +7658,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findKthLargest(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findKthLargest(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findKthLargest(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findKthLargest(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar findKthLargest = function(nums, k) {\n    \n};",
       "Go": "func findKthLargest(nums []int, k int) int {\n    \n}"
@@ -7695,7 +7695,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> combinationSum3(int k, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def combinationSum3(self, k: int, n: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def combinationSum3(self, k: int, n: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> combinationSum3(int k, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} k\n * @param {number} n\n * @return {number[][]}\n */\nvar combinationSum3 = function(k, n) {\n    \n};",
       "Go": "func combinationSum3(k int, n int) [][]int {\n    \n}"
@@ -7732,7 +7732,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool containsDuplicate(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def containsDuplicate(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def containsDuplicate(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean containsDuplicate(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar containsDuplicate = function(nums) {\n    \n};",
       "Go": "func containsDuplicate(nums []int) bool {\n    \n}"
@@ -7769,7 +7769,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> getSkyline(vector<vector<int>>& buildings) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def getSkyline(self, buildings: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def getSkyline(self, buildings: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> getSkyline(int[][] buildings) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} buildings\n * @return {number[][]}\n */\nvar getSkyline = function(buildings) {\n    \n};",
       "Go": "func getSkyline(buildings [][]int) [][]int {\n    \n}"
@@ -7806,7 +7806,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool containsNearbyDuplicate(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def containsNearbyDuplicate(self, nums: List[int], k: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def containsNearbyDuplicate(self, nums: List[int], k: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean containsNearbyDuplicate(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {boolean}\n */\nvar containsNearbyDuplicate = function(nums, k) {\n    \n};",
       "Go": "func containsNearbyDuplicate(nums []int, k int) bool {\n    \n}"
@@ -7843,7 +7843,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool containsNearbyAlmostDuplicate(vector<int>& nums, int indexDiff, int valueDiff) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def containsNearbyAlmostDuplicate(self, nums: List[int], indexDiff: int, valueDiff: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def containsNearbyAlmostDuplicate(self, nums: List[int], indexDiff: int, valueDiff: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean containsNearbyAlmostDuplicate(int[] nums, int indexDiff, int valueDiff) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} indexDiff\n * @param {number} valueDiff\n * @return {boolean}\n */\nvar containsNearbyAlmostDuplicate = function(nums, indexDiff, valueDiff) {\n    \n};",
       "Go": "func containsNearbyAlmostDuplicate(nums []int, indexDiff int, valueDiff int) bool {\n    \n}"
@@ -7880,7 +7880,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maximalSquare(vector<vector<char>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maximalSquare(self, matrix: List[List[str]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maximalSquare(self, matrix: List[List[str]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maximalSquare(char[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} matrix\n * @return {number}\n */\nvar maximalSquare = function(matrix) {\n    \n};",
       "Go": "func maximalSquare(matrix [][]byte) int {\n    \n}"
@@ -7918,7 +7918,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int countNodes(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def countNodes(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def countNodes(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int countNodes(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar countNodes = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc countNodes(root *TreeNode) int {\n    \n}"
@@ -8055,7 +8055,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* invertTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def invertTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def invertTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode invertTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar invertTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc invertTree(root *TreeNode) *TreeNode {\n    \n}"
@@ -8125,7 +8125,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> summaryRanges(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def summaryRanges(self, nums: List[int]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def summaryRanges(self, nums: List[int]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> summaryRanges(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {string[]}\n */\nvar summaryRanges = function(nums) {\n    \n};",
       "Go": "func summaryRanges(nums []int) []string {\n    \n}"
@@ -8163,7 +8163,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> majorityElement(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def majorityElement(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def majorityElement(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> majorityElement(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar majorityElement = function(nums) {\n    \n};",
       "Go": "func majorityElement(nums []int) []int {\n    \n}"
@@ -8197,7 +8197,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int kthSmallest(TreeNode* root, int k) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def kthSmallest(self, root: Optional[TreeNode], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def kthSmallest(self, root: Optional[TreeNode], k: int) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int kthSmallest(TreeNode root, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} k\n * @return {number}\n */\nvar kthSmallest = function(root, k) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc kthSmallest(root *TreeNode, k int) int {\n    \n}"
@@ -8332,7 +8332,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    bool isPalindrome(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def isPalindrome(self, head: Optional[ListNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def isPalindrome(self, head: Optional[ListNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public boolean isPalindrome(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {boolean}\n */\nvar isPalindrome = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc isPalindrome(head *ListNode) bool {\n    \n}"
@@ -8476,7 +8476,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> productExceptSelf(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def productExceptSelf(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def productExceptSelf(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] productExceptSelf(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar productExceptSelf = function(nums) {\n    \n};",
       "Go": "func productExceptSelf(nums []int) []int {\n    \n}"
@@ -8511,7 +8511,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> maxSlidingWindow(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSlidingWindow(self, nums: List[int], k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSlidingWindow(self, nums: List[int], k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] maxSlidingWindow(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar maxSlidingWindow = function(nums, k) {\n    \n};",
       "Go": "func maxSlidingWindow(nums []int, k int) []int {\n    \n}"
@@ -8545,7 +8545,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool searchMatrix(vector<vector<int>>& matrix, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean searchMatrix(int[][] matrix, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @param {number} target\n * @return {boolean}\n */\nvar searchMatrix = function(matrix, target) {\n    \n};",
       "Go": "func searchMatrix(matrix [][]int, target int) bool {\n    \n}"
@@ -8580,7 +8580,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> diffWaysToCompute(string expression) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def diffWaysToCompute(self, expression: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def diffWaysToCompute(self, expression: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> diffWaysToCompute(String expression) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} expression\n * @return {number[]}\n */\nvar diffWaysToCompute = function(expression) {\n    \n};",
       "Go": "func diffWaysToCompute(expression string) []int {\n    \n}"
@@ -8957,7 +8957,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<string> binaryTreePaths(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def binaryTreePaths(self, root: Optional[TreeNode]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def binaryTreePaths(self, root: Optional[TreeNode]) -> List[str]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<String> binaryTreePaths(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {string[]}\n */\nvar binaryTreePaths = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc binaryTreePaths(root *TreeNode) []string {\n    \n}"
@@ -9050,7 +9050,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> singleNumber(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def singleNumber(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def singleNumber(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] singleNumber(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar singleNumber = function(nums) {\n    \n};",
       "Go": "func singleNumber(nums []int) []int {\n    \n}"
@@ -9287,7 +9287,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int missingNumber(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def missingNumber(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def missingNumber(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int missingNumber(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar missingNumber = function(nums) {\n    \n};",
       "Go": "func missingNumber(nums []int) int {\n    \n}"
@@ -9448,7 +9448,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int hIndex(vector<int>& citations) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def hIndex(self, citations: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def hIndex(self, citations: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int hIndex(int[] citations) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} citations\n * @return {number}\n */\nvar hIndex = function(citations) {\n    \n};",
       "Go": "func hIndex(citations []int) int {\n    \n}"
@@ -9481,7 +9481,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int hIndex(vector<int>& citations) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def hIndex(self, citations: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def hIndex(self, citations: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int hIndex(int[] citations) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} citations\n * @return {number}\n */\nvar hIndex = function(citations) {\n    \n};",
       "Go": "func hIndex(citations []int) int {\n    \n}"
@@ -9676,7 +9676,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> addOperators(string num, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def addOperators(self, num: str, target: int) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def addOperators(self, num: str, target: int) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> addOperators(String num, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} num\n * @param {number} target\n * @return {string[]}\n */\nvar addOperators = function(num, target) {\n    \n};",
       "Go": "func addOperators(num string, target int) []string {\n    \n}"
@@ -9708,7 +9708,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void moveZeroes(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def moveZeroes(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def moveZeroes(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void moveZeroes(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {void} Do not return anything, modify nums in-place instead.\n */\nvar moveZeroes = function(nums) {\n    \n};",
       "Go": "func moveZeroes(nums []int)  {\n    \n}"
@@ -9737,7 +9737,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n * Below is the interface for Iterator, which is already defined for you.\n * **DO NOT** modify the interface for Iterator.\n *\n *  class Iterator {\n *\t\tstruct Data;\n * \t\tData* data;\n *  public:\n *\t\tIterator(const vector<int>& nums);\n * \t\tIterator(const Iterator& iter);\n *\n * \t\t// Returns the next element in the iteration.\n *\t\tint next();\n *\n *\t\t// Returns true if the iteration has more elements.\n *\t\tbool hasNext() const;\n *\t};\n */\n\nclass PeekingIterator : public Iterator {\npublic:\n\tPeekingIterator(const vector<int>& nums) : Iterator(nums) {\n\t    // Initialize any member here.\n\t    // **DO NOT** save a copy of nums and manipulate it directly.\n\t    // You should only use the Iterator interface methods.\n\t    \n\t}\n\t\n    // Returns the next element in the iteration without advancing the iterator.\n\tint peek() {\n        \n\t}\n\t\n\t// hasNext() and next() should behave the same as in the Iterator interface.\n\t// Override them if needed.\n\tint next() {\n\t    \n\t}\n\t\n\tbool hasNext() const {\n\t    \n\t}\n};",
-      "Python": "# Below is the interface for Iterator, which is already defined for you.\n#\n# class Iterator:\n#     def __init__(self, nums):\n#         \"\"\"\n#         Initializes an iterator object to the beginning of a list.\n#         :type nums: List[int]\n#         \"\"\"\n#\n#     def hasNext(self):\n#         \"\"\"\n#         Returns true if the iteration has more elements.\n#         :rtype: bool\n#         \"\"\"\n#\n#     def next(self):\n#         \"\"\"\n#         Returns the next element in the iteration.\n#         :rtype: int\n#         \"\"\"\n\nclass PeekingIterator:\n    def __init__(self, iterator):\n        \"\"\"\n        Initialize your data structure here.\n        :type iterator: Iterator\n        \"\"\"\n        \n\n    def peek(self):\n        \"\"\"\n        Returns the next element in the iteration without advancing the iterator.\n        :rtype: int\n        \"\"\"\n        \n\n    def next(self):\n        \"\"\"\n        :rtype: int\n        \"\"\"\n        \n\n    def hasNext(self):\n        \"\"\"\n        :rtype: bool\n        \"\"\"\n        \n\n# Your PeekingIterator object will be instantiated and called as such:\n# iter = PeekingIterator(Iterator(nums))\n# while iter.hasNext():\n#     val = iter.peek()   # Get the next element but not advance the iterator.\n#     iter.next()         # Should return the same value as [val].",
+      "Python": "from typing import List, Optional\n# Below is the interface for Iterator, which is already defined for you.\n#\n# class Iterator:\n#     def __init__(self, nums):\n#         \"\"\"\n#         Initializes an iterator object to the beginning of a list.\n#         :type nums: List[int]\n#         \"\"\"\n#\n#     def hasNext(self):\n#         \"\"\"\n#         Returns true if the iteration has more elements.\n#         :rtype: bool\n#         \"\"\"\n#\n#     def next(self):\n#         \"\"\"\n#         Returns the next element in the iteration.\n#         :rtype: int\n#         \"\"\"\n\nclass PeekingIterator:\n    def __init__(self, iterator):\n        \"\"\"\n        Initialize your data structure here.\n        :type iterator: Iterator\n        \"\"\"\n        \n\n    def peek(self):\n        \"\"\"\n        Returns the next element in the iteration without advancing the iterator.\n        :rtype: int\n        \"\"\"\n        \n\n    def next(self):\n        \"\"\"\n        :rtype: int\n        \"\"\"\n        \n\n    def hasNext(self):\n        \"\"\"\n        :rtype: bool\n        \"\"\"\n        \n\n# Your PeekingIterator object will be instantiated and called as such:\n# iter = PeekingIterator(Iterator(nums))\n# while iter.hasNext():\n#     val = iter.peek()   # Get the next element but not advance the iterator.\n#     iter.next()         # Should return the same value as [val].",
       "Java": "// Java Iterator interface reference:\n// https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html\n\nclass PeekingIterator implements Iterator<Integer> {\n\tpublic PeekingIterator(Iterator<Integer> iterator) {\n\t    // initialize any member here.\n\t    \n\t}\n\t\n    // Returns the next element in the iteration without advancing the iterator.\n\tpublic Integer peek() {\n        \n\t}\n\t\n\t// hasNext() and next() should behave the same as in the Iterator interface.\n\t// Override them if needed.\n\t@Override\n\tpublic Integer next() {\n\t    \n\t}\n\t\n\t@Override\n\tpublic boolean hasNext() {\n\t    \n\t}\n}",
       "JavaScript": "/**\n * // This is the Iterator's API interface.\n * // You should not implement it, or speculate about its implementation.\n * function Iterator() {\n *    @ return {number}\n *    this.next = function() { // return the next number of the iterator\n *       ...\n *    }; \n *\n *    @return {boolean}\n *    this.hasNext = function() { // return true if it still has numbers\n *       ...\n *    };\n * };\n */\n\n/**\n * @param {Iterator} iterator\n */\nvar PeekingIterator = function(iterator) {\n    \n};\n\n/**\n * @return {number}\n */\nPeekingIterator.prototype.peek = function() {\n    \n};\n\n/**\n * @return {number}\n */\nPeekingIterator.prototype.next = function() {\n    \n};\n\n/**\n * @return {boolean}\n */\nPeekingIterator.prototype.hasNext = function() {\n    \n};\n\n/** \n * Your PeekingIterator object will be instantiated and called as such:\n * var obj = new PeekingIterator(arr)\n * var param_1 = obj.peek()\n * var param_2 = obj.next()\n * var param_3 = obj.hasNext()\n */",
       "Go": "/*   Below is the interface for Iterator, which is already defined for you.\n *\n *   type Iterator struct {\n *       \n *   }\n *\n *   func (this *Iterator) hasNext() bool {\n *\t\t// Returns true if the iteration has more elements.\n *   }\n *\n *   func (this *Iterator) next() int {\n *\t\t// Returns the next element in the iteration.\n *   }\n */\n\ntype PeekingIterator struct {\n    \n}\n\nfunc Constructor(iter *Iterator) *PeekingIterator {\n    \n}\n\nfunc (this *PeekingIterator) hasNext() bool {\n    \n}\n\nfunc (this *PeekingIterator) next() int {\n    \n}\n\nfunc (this *PeekingIterator) peek() int {\n    \n}"
@@ -9819,7 +9819,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findDuplicate(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findDuplicate(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findDuplicate(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findDuplicate(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findDuplicate = function(nums) {\n    \n};",
       "Go": "func findDuplicate(nums []int) int {\n    \n}"
@@ -9874,7 +9874,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void gameOfLife(vector<vector<int>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def gameOfLife(self, board: List[List[int]]) -> None:\n        \"\"\"\n        Do not return anything, modify board in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def gameOfLife(self, board: List[List[int]]) -> None:\n        \"\"\"\n        Do not return anything, modify board in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void gameOfLife(int[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} board\n * @return {void} Do not return anything, modify board in-place instead.\n */\nvar gameOfLife = function(board) {\n    \n};",
       "Go": "func gameOfLife(board [][]int)  {\n    \n}"
@@ -10198,7 +10198,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int lengthOfLIS(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def lengthOfLIS(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def lengthOfLIS(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int lengthOfLIS(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar lengthOfLIS = function(nums) {\n    \n};",
       "Go": "func lengthOfLIS(nums []int) int {\n    \n}"
@@ -10235,7 +10235,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> removeInvalidParentheses(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeInvalidParentheses(self, s: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeInvalidParentheses(self, s: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> removeInvalidParentheses(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {string[]}\n */\nvar removeInvalidParentheses = function(s) {\n    \n};",
       "Go": "func removeInvalidParentheses(s string) []string {\n    \n}"
@@ -10286,7 +10286,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class NumArray {\npublic:\n    NumArray(vector<int>& nums) {\n        \n    }\n    \n    int sumRange(int left, int right) {\n        \n    }\n};\n\n/**\n * Your NumArray object will be instantiated and called as such:\n * NumArray* obj = new NumArray(nums);\n * int param_1 = obj->sumRange(left,right);\n */",
-      "Python": "class NumArray:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def sumRange(self, left: int, right: int) -> int:\n        \n\n\n# Your NumArray object will be instantiated and called as such:\n# obj = NumArray(nums)\n# param_1 = obj.sumRange(left,right)",
+      "Python": "from typing import List, Optional\nclass NumArray:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def sumRange(self, left: int, right: int) -> int:\n        \n\n\n# Your NumArray object will be instantiated and called as such:\n# obj = NumArray(nums)\n# param_1 = obj.sumRange(left,right)",
       "Java": "class NumArray {\n\n    public NumArray(int[] nums) {\n        \n    }\n    \n    public int sumRange(int left, int right) {\n        \n    }\n}\n\n/**\n * Your NumArray object will be instantiated and called as such:\n * NumArray obj = new NumArray(nums);\n * int param_1 = obj.sumRange(left,right);\n */",
       "JavaScript": "/**\n * @param {number[]} nums\n */\nvar NumArray = function(nums) {\n    \n};\n\n/** \n * @param {number} left \n * @param {number} right\n * @return {number}\n */\nNumArray.prototype.sumRange = function(left, right) {\n    \n};\n\n/** \n * Your NumArray object will be instantiated and called as such:\n * var obj = new NumArray(nums)\n * var param_1 = obj.sumRange(left,right)\n */",
       "Go": "type NumArray struct {\n    \n}\n\n\nfunc Constructor(nums []int) NumArray {\n    \n}\n\n\nfunc (this *NumArray) SumRange(left int, right int) int {\n    \n}\n\n\n/**\n * Your NumArray object will be instantiated and called as such:\n * obj := Constructor(nums);\n * param_1 := obj.SumRange(left,right);\n */"
@@ -10316,7 +10316,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class NumMatrix {\npublic:\n    NumMatrix(vector<vector<int>>& matrix) {\n        \n    }\n    \n    int sumRegion(int row1, int col1, int row2, int col2) {\n        \n    }\n};\n\n/**\n * Your NumMatrix object will be instantiated and called as such:\n * NumMatrix* obj = new NumMatrix(matrix);\n * int param_1 = obj->sumRegion(row1,col1,row2,col2);\n */",
-      "Python": "class NumMatrix:\n\n    def __init__(self, matrix: List[List[int]]):\n        \n\n    def sumRegion(self, row1: int, col1: int, row2: int, col2: int) -> int:\n        \n\n\n# Your NumMatrix object will be instantiated and called as such:\n# obj = NumMatrix(matrix)\n# param_1 = obj.sumRegion(row1,col1,row2,col2)",
+      "Python": "from typing import List, Optional\nclass NumMatrix:\n\n    def __init__(self, matrix: List[List[int]]):\n        \n\n    def sumRegion(self, row1: int, col1: int, row2: int, col2: int) -> int:\n        \n\n\n# Your NumMatrix object will be instantiated and called as such:\n# obj = NumMatrix(matrix)\n# param_1 = obj.sumRegion(row1,col1,row2,col2)",
       "Java": "class NumMatrix {\n\n    public NumMatrix(int[][] matrix) {\n        \n    }\n    \n    public int sumRegion(int row1, int col1, int row2, int col2) {\n        \n    }\n}\n\n/**\n * Your NumMatrix object will be instantiated and called as such:\n * NumMatrix obj = new NumMatrix(matrix);\n * int param_1 = obj.sumRegion(row1,col1,row2,col2);\n */",
       "JavaScript": "/**\n * @param {number[][]} matrix\n */\nvar NumMatrix = function(matrix) {\n    \n};\n\n/** \n * @param {number} row1 \n * @param {number} col1 \n * @param {number} row2 \n * @param {number} col2\n * @return {number}\n */\nNumMatrix.prototype.sumRegion = function(row1, col1, row2, col2) {\n    \n};\n\n/** \n * Your NumMatrix object will be instantiated and called as such:\n * var obj = new NumMatrix(matrix)\n * var param_1 = obj.sumRegion(row1,col1,row2,col2)\n */",
       "Go": "type NumMatrix struct {\n    \n}\n\n\nfunc Constructor(matrix [][]int) NumMatrix {\n    \n}\n\n\nfunc (this *NumMatrix) SumRegion(row1 int, col1 int, row2 int, col2 int) int {\n    \n}\n\n\n/**\n * Your NumMatrix object will be instantiated and called as such:\n * obj := Constructor(matrix);\n * param_1 := obj.SumRegion(row1,col1,row2,col2);\n */"
@@ -10400,7 +10400,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class NumArray {\npublic:\n    NumArray(vector<int>& nums) {\n        \n    }\n    \n    void update(int index, int val) {\n        \n    }\n    \n    int sumRange(int left, int right) {\n        \n    }\n};\n\n/**\n * Your NumArray object will be instantiated and called as such:\n * NumArray* obj = new NumArray(nums);\n * obj->update(index,val);\n * int param_2 = obj->sumRange(left,right);\n */",
-      "Python": "class NumArray:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def update(self, index: int, val: int) -> None:\n        \n\n    def sumRange(self, left: int, right: int) -> int:\n        \n\n\n# Your NumArray object will be instantiated and called as such:\n# obj = NumArray(nums)\n# obj.update(index,val)\n# param_2 = obj.sumRange(left,right)",
+      "Python": "from typing import List, Optional\nclass NumArray:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def update(self, index: int, val: int) -> None:\n        \n\n    def sumRange(self, left: int, right: int) -> int:\n        \n\n\n# Your NumArray object will be instantiated and called as such:\n# obj = NumArray(nums)\n# obj.update(index,val)\n# param_2 = obj.sumRange(left,right)",
       "Java": "class NumArray {\n\n    public NumArray(int[] nums) {\n        \n    }\n    \n    public void update(int index, int val) {\n        \n    }\n    \n    public int sumRange(int left, int right) {\n        \n    }\n}\n\n/**\n * Your NumArray object will be instantiated and called as such:\n * NumArray obj = new NumArray(nums);\n * obj.update(index,val);\n * int param_2 = obj.sumRange(left,right);\n */",
       "JavaScript": "/**\n * @param {number[]} nums\n */\nvar NumArray = function(nums) {\n    \n};\n\n/** \n * @param {number} index \n * @param {number} val\n * @return {void}\n */\nNumArray.prototype.update = function(index, val) {\n    \n};\n\n/** \n * @param {number} left \n * @param {number} right\n * @return {number}\n */\nNumArray.prototype.sumRange = function(left, right) {\n    \n};\n\n/** \n * Your NumArray object will be instantiated and called as such:\n * var obj = new NumArray(nums)\n * obj.update(index,val)\n * var param_2 = obj.sumRange(left,right)\n */",
       "Go": "type NumArray struct {\n    \n}\n\n\nfunc Constructor(nums []int) NumArray {\n    \n}\n\n\nfunc (this *NumArray) Update(index int, val int)  {\n    \n}\n\n\nfunc (this *NumArray) SumRange(left int, right int) int {\n    \n}\n\n\n/**\n * Your NumArray object will be instantiated and called as such:\n * obj := Constructor(nums);\n * obj.Update(index,val);\n * param_2 := obj.SumRange(left,right);\n */"
@@ -10455,7 +10455,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProfit(vector<int>& prices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProfit(int[] prices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} prices\n * @return {number}\n */\nvar maxProfit = function(prices) {\n    \n};",
       "Go": "func maxProfit(prices []int) int {\n    \n}"
@@ -10490,7 +10490,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findMinHeightTrees(int n, vector<vector<int>>& edges) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMinHeightTrees(self, n: int, edges: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMinHeightTrees(self, n: int, edges: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> findMinHeightTrees(int n, int[][] edges) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} edges\n * @return {number[]}\n */\nvar findMinHeightTrees = function(n, edges) {\n    \n};",
       "Go": "func findMinHeightTrees(n int, edges [][]int) []int {\n    \n}"
@@ -10544,7 +10544,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxCoins(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxCoins(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxCoins(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxCoins(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxCoins = function(nums) {\n    \n};",
       "Go": "func maxCoins(nums []int) int {\n    \n}"
@@ -10579,7 +10579,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int nthSuperUglyNumber(int n, vector<int>& primes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def nthSuperUglyNumber(self, n: int, primes: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def nthSuperUglyNumber(self, n: int, primes: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int nthSuperUglyNumber(int n, int[] primes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[]} primes\n * @return {number}\n */\nvar nthSuperUglyNumber = function(n, primes) {\n    \n};",
       "Go": "func nthSuperUglyNumber(n int, primes []int) int {\n    \n}"
@@ -10642,7 +10642,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> countSmaller(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countSmaller(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countSmaller(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> countSmaller(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar countSmaller = function(nums) {\n    \n};",
       "Go": "func countSmaller(nums []int) []int {\n    \n}"
@@ -10738,7 +10738,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProduct(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProduct(self, words: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProduct(self, words: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProduct(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {number}\n */\nvar maxProduct = function(words) {\n    \n};",
       "Go": "func maxProduct(words []string) int {\n    \n}"
@@ -10836,7 +10836,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> maxNumber(vector<int>& nums1, vector<int>& nums2, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxNumber(self, nums1: List[int], nums2: List[int], k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxNumber(self, nums1: List[int], nums2: List[int], k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] maxNumber(int[] nums1, int[] nums2, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @param {number} k\n * @return {number[]}\n */\nvar maxNumber = function(nums1, nums2, k) {\n    \n};",
       "Go": "func maxNumber(nums1 []int, nums2 []int, k int) []int {\n    \n}"
@@ -10874,7 +10874,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int coinChange(vector<int>& coins, int amount) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def coinChange(self, coins: List[int], amount: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def coinChange(self, coins: List[int], amount: int) -> int:\n        ",
       "Java": "class Solution {\n    public int coinChange(int[] coins, int amount) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} coins\n * @param {number} amount\n * @return {number}\n */\nvar coinChange = function(coins, amount) {\n    \n};",
       "Go": "func coinChange(coins []int, amount int) int {\n    \n}"
@@ -10932,7 +10932,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void wiggleSort(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def wiggleSort(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def wiggleSort(self, nums: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify nums in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void wiggleSort(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {void} Do not return anything, modify nums in-place instead.\n */\nvar wiggleSort = function(nums) {\n    \n};",
       "Go": "func wiggleSort(nums []int)  {\n    \n}"
@@ -11032,7 +11032,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int countRangeSum(vector<int>& nums, int lower, int upper) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countRangeSum(self, nums: List[int], lower: int, upper: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countRangeSum(self, nums: List[int], lower: int, upper: int) -> int:\n        ",
       "Java": "class Solution {\n    public int countRangeSum(int[] nums, int lower, int upper) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} lower\n * @param {number} upper\n * @return {number}\n */\nvar countRangeSum = function(nums, lower, upper) {\n    \n};",
       "Go": "func countRangeSum(nums []int, lower int, upper int) int {\n    \n}"
@@ -11063,7 +11063,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* oddEvenList(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def oddEvenList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def oddEvenList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode oddEvenList(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar oddEvenList = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc oddEvenList(head *ListNode) *ListNode {\n    \n}"
@@ -11107,7 +11107,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestIncreasingPath(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestIncreasingPath(self, matrix: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestIncreasingPath(self, matrix: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int longestIncreasingPath(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {number}\n */\nvar longestIncreasingPath = function(matrix) {\n    \n};",
       "Go": "func longestIncreasingPath(matrix [][]int) int {\n    \n}"
@@ -11144,7 +11144,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minPatches(vector<int>& nums, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minPatches(self, nums: List[int], n: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minPatches(self, nums: List[int], n: int) -> int:\n        ",
       "Java": "class Solution {\n    public int minPatches(int[] nums, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} n\n * @return {number}\n */\nvar minPatches = function(nums, n) {\n    \n};",
       "Go": "func minPatches(nums []int, n int) int {\n    \n}"
@@ -11216,7 +11216,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findItinerary(vector<vector<string>>& tickets) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findItinerary(self, tickets: List[List[str]]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findItinerary(self, tickets: List[List[str]]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> findItinerary(List<List<String>> tickets) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[][]} tickets\n * @return {string[]}\n */\nvar findItinerary = function(tickets) {\n    \n};",
       "Go": "func findItinerary(tickets [][]string) []string {\n    \n}"
@@ -11277,7 +11277,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool increasingTriplet(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def increasingTriplet(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def increasingTriplet(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean increasingTriplet(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar increasingTriplet = function(nums) {\n    \n};",
       "Go": "func increasingTriplet(nums []int) bool {\n    \n}"
@@ -11317,7 +11317,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isSelfCrossing(vector<int>& distance) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isSelfCrossing(self, distance: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isSelfCrossing(self, distance: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isSelfCrossing(int[] distance) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} distance\n * @return {boolean}\n */\nvar isSelfCrossing = function(distance) {\n    \n};",
       "Go": "func isSelfCrossing(distance []int) bool {\n    \n}"
@@ -11358,7 +11358,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> palindromePairs(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def palindromePairs(self, words: List[str]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def palindromePairs(self, words: List[str]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> palindromePairs(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {number[][]}\n */\nvar palindromePairs = function(words) {\n    \n};",
       "Go": "func palindromePairs(words []string) [][]int {\n    \n}"
@@ -11394,7 +11394,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int rob(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def rob(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def rob(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int rob(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar rob = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc rob(root *TreeNode) int {\n    \n}"
@@ -11426,7 +11426,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> countBits(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countBits(self, n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countBits(self, n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] countBits(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {number[]}\n */\nvar countBits = function(n) {\n    \n};",
       "Go": "func countBits(n int) []int {\n    \n}"
@@ -11616,7 +11616,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void reverseString(vector<char>& s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def reverseString(self, s: List[str]) -> None:\n        \"\"\"\n        Do not return anything, modify s in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def reverseString(self, s: List[str]) -> None:\n        \"\"\"\n        Do not return anything, modify s in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void reverseString(char[] s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[]} s\n * @return {void} Do not return anything, modify s in-place instead.\n */\nvar reverseString = function(s) {\n    \n};",
       "Go": "func reverseString(s []byte)  {\n    \n}"
@@ -11708,7 +11708,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> topKFrequent(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def topKFrequent(self, nums: List[int], k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def topKFrequent(self, nums: List[int], k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] topKFrequent(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar topKFrequent = function(nums, k) {\n    \n};",
       "Go": "func topKFrequent(nums []int, k int) []int {\n    \n}"
@@ -11766,7 +11766,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> intersection(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def intersection(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def intersection(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] intersection(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number[]}\n */\nvar intersection = function(nums1, nums2) {\n    \n};",
       "Go": "func intersection(nums1 []int, nums2 []int) []int {\n    \n}"
@@ -11802,7 +11802,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> intersect(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def intersect(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def intersect(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] intersect(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number[]}\n */\nvar intersect = function(nums1, nums2) {\n    \n};",
       "Go": "func intersect(nums1 []int, nums2 []int) []int {\n    \n}"
@@ -11853,7 +11853,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class SummaryRanges {\npublic:\n    SummaryRanges() {\n        \n    }\n    \n    void addNum(int value) {\n        \n    }\n    \n    vector<vector<int>> getIntervals() {\n        \n    }\n};\n\n/**\n * Your SummaryRanges object will be instantiated and called as such:\n * SummaryRanges* obj = new SummaryRanges();\n * obj->addNum(value);\n * vector<vector<int>> param_2 = obj->getIntervals();\n */",
-      "Python": "class SummaryRanges:\n\n    def __init__(self):\n        \n\n    def addNum(self, value: int) -> None:\n        \n\n    def getIntervals(self) -> List[List[int]]:\n        \n\n\n# Your SummaryRanges object will be instantiated and called as such:\n# obj = SummaryRanges()\n# obj.addNum(value)\n# param_2 = obj.getIntervals()",
+      "Python": "from typing import List, Optional\nclass SummaryRanges:\n\n    def __init__(self):\n        \n\n    def addNum(self, value: int) -> None:\n        \n\n    def getIntervals(self) -> List[List[int]]:\n        \n\n\n# Your SummaryRanges object will be instantiated and called as such:\n# obj = SummaryRanges()\n# obj.addNum(value)\n# param_2 = obj.getIntervals()",
       "Java": "class SummaryRanges {\n\n    public SummaryRanges() {\n        \n    }\n    \n    public void addNum(int value) {\n        \n    }\n    \n    public int[][] getIntervals() {\n        \n    }\n}\n\n/**\n * Your SummaryRanges object will be instantiated and called as such:\n * SummaryRanges obj = new SummaryRanges();\n * obj.addNum(value);\n * int[][] param_2 = obj.getIntervals();\n */",
       "JavaScript": "\nvar SummaryRanges = function() {\n    \n};\n\n/** \n * @param {number} value\n * @return {void}\n */\nSummaryRanges.prototype.addNum = function(value) {\n    \n};\n\n/**\n * @return {number[][]}\n */\nSummaryRanges.prototype.getIntervals = function() {\n    \n};\n\n/** \n * Your SummaryRanges object will be instantiated and called as such:\n * var obj = new SummaryRanges()\n * obj.addNum(value)\n * var param_2 = obj.getIntervals()\n */",
       "Go": "type SummaryRanges struct {\n    \n}\n\n\nfunc Constructor() SummaryRanges {\n    \n}\n\n\nfunc (this *SummaryRanges) AddNum(value int)  {\n    \n}\n\n\nfunc (this *SummaryRanges) GetIntervals() [][]int {\n    \n}\n\n\n/**\n * Your SummaryRanges object will be instantiated and called as such:\n * obj := Constructor();\n * obj.AddNum(value);\n * param_2 := obj.GetIntervals();\n */"
@@ -11910,7 +11910,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxEnvelopes(vector<vector<int>>& envelopes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxEnvelopes(self, envelopes: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxEnvelopes(self, envelopes: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxEnvelopes(int[][] envelopes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} envelopes\n * @return {number}\n */\nvar maxEnvelopes = function(envelopes) {\n    \n};",
       "Go": "func maxEnvelopes(envelopes [][]int) int {\n    \n}"
@@ -11940,7 +11940,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Twitter {\npublic:\n    Twitter() {\n        \n    }\n    \n    void postTweet(int userId, int tweetId) {\n        \n    }\n    \n    vector<int> getNewsFeed(int userId) {\n        \n    }\n    \n    void follow(int followerId, int followeeId) {\n        \n    }\n    \n    void unfollow(int followerId, int followeeId) {\n        \n    }\n};\n\n/**\n * Your Twitter object will be instantiated and called as such:\n * Twitter* obj = new Twitter();\n * obj->postTweet(userId,tweetId);\n * vector<int> param_2 = obj->getNewsFeed(userId);\n * obj->follow(followerId,followeeId);\n * obj->unfollow(followerId,followeeId);\n */",
-      "Python": "class Twitter:\n\n    def __init__(self):\n        \n\n    def postTweet(self, userId: int, tweetId: int) -> None:\n        \n\n    def getNewsFeed(self, userId: int) -> List[int]:\n        \n\n    def follow(self, followerId: int, followeeId: int) -> None:\n        \n\n    def unfollow(self, followerId: int, followeeId: int) -> None:\n        \n\n\n# Your Twitter object will be instantiated and called as such:\n# obj = Twitter()\n# obj.postTweet(userId,tweetId)\n# param_2 = obj.getNewsFeed(userId)\n# obj.follow(followerId,followeeId)\n# obj.unfollow(followerId,followeeId)",
+      "Python": "from typing import List, Optional\nclass Twitter:\n\n    def __init__(self):\n        \n\n    def postTweet(self, userId: int, tweetId: int) -> None:\n        \n\n    def getNewsFeed(self, userId: int) -> List[int]:\n        \n\n    def follow(self, followerId: int, followeeId: int) -> None:\n        \n\n    def unfollow(self, followerId: int, followeeId: int) -> None:\n        \n\n\n# Your Twitter object will be instantiated and called as such:\n# obj = Twitter()\n# obj.postTweet(userId,tweetId)\n# param_2 = obj.getNewsFeed(userId)\n# obj.follow(followerId,followeeId)\n# obj.unfollow(followerId,followeeId)",
       "Java": "class Twitter {\n\n    public Twitter() {\n        \n    }\n    \n    public void postTweet(int userId, int tweetId) {\n        \n    }\n    \n    public List<Integer> getNewsFeed(int userId) {\n        \n    }\n    \n    public void follow(int followerId, int followeeId) {\n        \n    }\n    \n    public void unfollow(int followerId, int followeeId) {\n        \n    }\n}\n\n/**\n * Your Twitter object will be instantiated and called as such:\n * Twitter obj = new Twitter();\n * obj.postTweet(userId,tweetId);\n * List<Integer> param_2 = obj.getNewsFeed(userId);\n * obj.follow(followerId,followeeId);\n * obj.unfollow(followerId,followeeId);\n */",
       "JavaScript": "\nvar Twitter = function() {\n    \n};\n\n/** \n * @param {number} userId \n * @param {number} tweetId\n * @return {void}\n */\nTwitter.prototype.postTweet = function(userId, tweetId) {\n    \n};\n\n/** \n * @param {number} userId\n * @return {number[]}\n */\nTwitter.prototype.getNewsFeed = function(userId) {\n    \n};\n\n/** \n * @param {number} followerId \n * @param {number} followeeId\n * @return {void}\n */\nTwitter.prototype.follow = function(followerId, followeeId) {\n    \n};\n\n/** \n * @param {number} followerId \n * @param {number} followeeId\n * @return {void}\n */\nTwitter.prototype.unfollow = function(followerId, followeeId) {\n    \n};\n\n/** \n * Your Twitter object will be instantiated and called as such:\n * var obj = new Twitter()\n * obj.postTweet(userId,tweetId)\n * var param_2 = obj.getNewsFeed(userId)\n * obj.follow(followerId,followeeId)\n * obj.unfollow(followerId,followeeId)\n */",
       "Go": "type Twitter struct {\n    \n}\n\n\nfunc Constructor() Twitter {\n    \n}\n\n\nfunc (this *Twitter) PostTweet(userId int, tweetId int)  {\n    \n}\n\n\nfunc (this *Twitter) GetNewsFeed(userId int) []int {\n    \n}\n\n\nfunc (this *Twitter) Follow(followerId int, followeeId int)  {\n    \n}\n\n\nfunc (this *Twitter) Unfollow(followerId int, followeeId int)  {\n    \n}\n\n\n/**\n * Your Twitter object will be instantiated and called as such:\n * obj := Constructor();\n * obj.PostTweet(userId,tweetId);\n * param_2 := obj.GetNewsFeed(userId);\n * obj.Follow(followerId,followeeId);\n * obj.Unfollow(followerId,followeeId);\n */"
@@ -12143,7 +12143,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSumSubmatrix(vector<vector<int>>& matrix, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSumSubmatrix(self, matrix: List[List[int]], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSumSubmatrix(self, matrix: List[List[int]], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSumSubmatrix(int[][] matrix, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @param {number} k\n * @return {number}\n */\nvar maxSumSubmatrix = function(matrix, k) {\n    \n};",
       "Go": "func maxSumSubmatrix(matrix [][]int, k int) int {\n    \n}"
@@ -12294,7 +12294,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> largestDivisibleSubset(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestDivisibleSubset(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestDivisibleSubset(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> largestDivisibleSubset(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar largestDivisibleSubset = function(nums) {\n    \n};",
       "Go": "func largestDivisibleSubset(nums []int) []int {\n    \n}"
@@ -12406,7 +12406,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int superPow(int a, vector<int>& b) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def superPow(self, a: int, b: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def superPow(self, a: int, b: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int superPow(int a, int[] b) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} a\n * @param {number[]} b\n * @return {number}\n */\nvar superPow = function(a, b) {\n    \n};",
       "Go": "func superPow(a int, b []int) int {\n    \n}"
@@ -12440,7 +12440,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> kSmallestPairs(vector<int>& nums1, vector<int>& nums2, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def kSmallestPairs(self, nums1: List[int], nums2: List[int], k: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def kSmallestPairs(self, nums1: List[int], nums2: List[int], k: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> kSmallestPairs(int[] nums1, int[] nums2, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @param {number} k\n * @return {number[][]}\n */\nvar kSmallestPairs = function(nums1, nums2, k) {\n    \n};",
       "Go": "func kSmallestPairs(nums1 []int, nums2 []int, k int) [][]int {\n    \n}"
@@ -12555,7 +12555,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int wiggleMaxLength(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def wiggleMaxLength(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def wiggleMaxLength(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int wiggleMaxLength(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar wiggleMaxLength = function(nums) {\n    \n};",
       "Go": "func wiggleMaxLength(nums []int) int {\n    \n}"
@@ -12587,7 +12587,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int combinationSum4(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def combinationSum4(self, nums: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def combinationSum4(self, nums: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int combinationSum4(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar combinationSum4 = function(nums, target) {\n    \n};",
       "Go": "func combinationSum4(nums []int, target int) int {\n    \n}"
@@ -12623,7 +12623,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int kthSmallest(vector<vector<int>>& matrix, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def kthSmallest(self, matrix: List[List[int]], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def kthSmallest(self, matrix: List[List[int]], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int kthSmallest(int[][] matrix, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @param {number} k\n * @return {number}\n */\nvar kthSmallest = function(matrix, k) {\n    \n};",
       "Go": "func kthSmallest(matrix [][]int, k int) int {\n    \n}"
@@ -12737,7 +12737,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    Solution(ListNode* head) {\n        \n    }\n    \n    int getRandom() {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(head);\n * int param_1 = obj->getRandom();\n */",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n\n    def __init__(self, head: Optional[ListNode]):\n        \n\n    def getRandom(self) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(head)\n# param_1 = obj.getRandom()",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n\n    def __init__(self, head: Optional[ListNode]):\n        \n\n    def getRandom(self) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(head)\n# param_1 = obj.getRandom()",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n\n    public Solution(ListNode head) {\n        \n    }\n    \n    public int getRandom() {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(head);\n * int param_1 = obj.getRandom();\n */",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n */\nvar Solution = function(head) {\n    \n};\n\n/**\n * @return {number}\n */\nSolution.prototype.getRandom = function() {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(head)\n * var param_1 = obj.getRandom()\n */",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\ntype Solution struct {\n    \n}\n\n\nfunc Constructor(head *ListNode) Solution {\n    \n}\n\n\nfunc (this *Solution) GetRandom() int {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(head);\n * param_1 := obj.GetRandom();\n */"
@@ -12804,7 +12804,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    Solution(vector<int>& nums) {\n        \n    }\n    \n    vector<int> reset() {\n        \n    }\n    \n    vector<int> shuffle() {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(nums);\n * vector<int> param_1 = obj->reset();\n * vector<int> param_2 = obj->shuffle();\n */",
-      "Python": "class Solution:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def reset(self) -> List[int]:\n        \n\n    def shuffle(self) -> List[int]:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(nums)\n# param_1 = obj.reset()\n# param_2 = obj.shuffle()",
+      "Python": "from typing import List, Optional\nclass Solution:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def reset(self) -> List[int]:\n        \n\n    def shuffle(self) -> List[int]:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(nums)\n# param_1 = obj.reset()\n# param_2 = obj.shuffle()",
       "Java": "class Solution {\n\n    public Solution(int[] nums) {\n        \n    }\n    \n    public int[] reset() {\n        \n    }\n    \n    public int[] shuffle() {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(nums);\n * int[] param_1 = obj.reset();\n * int[] param_2 = obj.shuffle();\n */",
       "JavaScript": "/**\n * @param {number[]} nums\n */\nvar Solution = function(nums) {\n    \n};\n\n/**\n * @return {number[]}\n */\nSolution.prototype.reset = function() {\n    \n};\n\n/**\n * @return {number[]}\n */\nSolution.prototype.shuffle = function() {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(nums)\n * var param_1 = obj.reset()\n * var param_2 = obj.shuffle()\n */",
       "Go": "type Solution struct {\n    \n}\n\n\nfunc Constructor(nums []int) Solution {\n    \n}\n\n\nfunc (this *Solution) Reset() []int {\n    \n}\n\n\nfunc (this *Solution) Shuffle() []int {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(nums);\n * param_1 := obj.Reset();\n * param_2 := obj.Shuffle();\n */"
@@ -12839,7 +12839,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * // This is the interface that allows for creating nested lists.\n * // You should not implement it, or speculate about its implementation\n * class NestedInteger {\n *   public:\n *     // Constructor initializes an empty nested list.\n *     NestedInteger();\n *\n *     // Constructor initializes a single integer.\n *     NestedInteger(int value);\n *\n *     // Return true if this NestedInteger holds a single integer, rather than a nested list.\n *     bool isInteger() const;\n *\n *     // Return the single integer that this NestedInteger holds, if it holds a single integer\n *     // The result is undefined if this NestedInteger holds a nested list\n *     int getInteger() const;\n *\n *     // Set this NestedInteger to hold a single integer.\n *     void setInteger(int value);\n *\n *     // Set this NestedInteger to hold a nested list and adds a nested integer to it.\n *     void add(const NestedInteger &ni);\n *\n *     // Return the nested list that this NestedInteger holds, if it holds a nested list\n *     // The result is undefined if this NestedInteger holds a single integer\n *     const vector<NestedInteger> &getList() const;\n * };\n */\nclass Solution {\npublic:\n    NestedInteger deserialize(string s) {\n        \n    }\n};",
-      "Python": "# \"\"\"\n# This is the interface that allows for creating nested lists.\n# You should not implement it, or speculate about its implementation\n# \"\"\"\n#class NestedInteger:\n#    def __init__(self, value=None):\n#        \"\"\"\n#        If value is not specified, initializes an empty list.\n#        Otherwise initializes a single integer equal to value.\n#        \"\"\"\n#\n#    def isInteger(self):\n#        \"\"\"\n#        @return True if this NestedInteger holds a single integer, rather than a nested list.\n#        :rtype bool\n#        \"\"\"\n#\n#    def add(self, elem):\n#        \"\"\"\n#        Set this NestedInteger to hold a nested list and adds a nested integer elem to it.\n#        :rtype void\n#        \"\"\"\n#\n#    def setInteger(self, value):\n#        \"\"\"\n#        Set this NestedInteger to hold a single integer equal to value.\n#        :rtype void\n#        \"\"\"\n#\n#    def getInteger(self):\n#        \"\"\"\n#        @return the single integer that this NestedInteger holds, if it holds a single integer\n#        Return None if this NestedInteger holds a nested list\n#        :rtype int\n#        \"\"\"\n#\n#    def getList(self):\n#        \"\"\"\n#        @return the nested list that this NestedInteger holds, if it holds a nested list\n#        Return None if this NestedInteger holds a single integer\n#        :rtype List[NestedInteger]\n#        \"\"\"\n\nclass Solution:\n    def deserialize(self, s: str) -> NestedInteger:\n        ",
+      "Python": "from typing import List, Optional\n# \"\"\"\n# This is the interface that allows for creating nested lists.\n# You should not implement it, or speculate about its implementation\n# \"\"\"\n#class NestedInteger:\n#    def __init__(self, value=None):\n#        \"\"\"\n#        If value is not specified, initializes an empty list.\n#        Otherwise initializes a single integer equal to value.\n#        \"\"\"\n#\n#    def isInteger(self):\n#        \"\"\"\n#        @return True if this NestedInteger holds a single integer, rather than a nested list.\n#        :rtype bool\n#        \"\"\"\n#\n#    def add(self, elem):\n#        \"\"\"\n#        Set this NestedInteger to hold a nested list and adds a nested integer elem to it.\n#        :rtype void\n#        \"\"\"\n#\n#    def setInteger(self, value):\n#        \"\"\"\n#        Set this NestedInteger to hold a single integer equal to value.\n#        :rtype void\n#        \"\"\"\n#\n#    def getInteger(self):\n#        \"\"\"\n#        @return the single integer that this NestedInteger holds, if it holds a single integer\n#        Return None if this NestedInteger holds a nested list\n#        :rtype int\n#        \"\"\"\n#\n#    def getList(self):\n#        \"\"\"\n#        @return the nested list that this NestedInteger holds, if it holds a nested list\n#        Return None if this NestedInteger holds a single integer\n#        :rtype List[NestedInteger]\n#        \"\"\"\n\nclass Solution:\n    def deserialize(self, s: str) -> NestedInteger:\n        ",
       "Java": "/**\n * // This is the interface that allows for creating nested lists.\n * // You should not implement it, or speculate about its implementation\n * public interface NestedInteger {\n *     // Constructor initializes an empty nested list.\n *     public NestedInteger();\n *\n *     // Constructor initializes a single integer.\n *     public NestedInteger(int value);\n *\n *     // @return true if this NestedInteger holds a single integer, rather than a nested list.\n *     public boolean isInteger();\n *\n *     // @return the single integer that this NestedInteger holds, if it holds a single integer\n *     // Return null if this NestedInteger holds a nested list\n *     public Integer getInteger();\n *\n *     // Set this NestedInteger to hold a single integer.\n *     public void setInteger(int value);\n *\n *     // Set this NestedInteger to hold a nested list and adds a nested integer to it.\n *     public void add(NestedInteger ni);\n *\n *     // @return the nested list that this NestedInteger holds, if it holds a nested list\n *     // Return empty list if this NestedInteger holds a single integer\n *     public List<NestedInteger> getList();\n * }\n */\nclass Solution {\n    public NestedInteger deserialize(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * // This is the interface that allows for creating nested lists.\n * // You should not implement it, or speculate about its implementation\n * function NestedInteger() {\n *\n *     Return true if this NestedInteger holds a single integer, rather than a nested list.\n *     @return {boolean}\n *     this.isInteger = function() {\n *         ...\n *     };\n *\n *     Return the single integer that this NestedInteger holds, if it holds a single integer\n *     Return null if this NestedInteger holds a nested list\n *     @return {integer}\n *     this.getInteger = function() {\n *         ...\n *     };\n *\n *     Set this NestedInteger to hold a single integer equal to value.\n *     @return {void}\n *     this.setInteger = function(value) {\n *         ...\n *     };\n *\n *     Set this NestedInteger to hold a nested list and adds a nested integer elem to it.\n *     @return {void}\n *     this.add = function(elem) {\n *         ...\n *     };\n *\n *     Return the nested list that this NestedInteger holds, if it holds a nested list\n *     Return null if this NestedInteger holds a single integer\n *     @return {NestedInteger[]}\n *     this.getList = function() {\n *         ...\n *     };\n * };\n */\n/**\n * @param {string} s\n * @return {NestedInteger}\n */\nvar deserialize = function(s) {\n    \n};",
       "Go": "/**\n * // This is the interface that allows for creating nested lists.\n * // You should not implement it, or speculate about its implementation\n * type NestedInteger struct {\n * }\n *\n * // Return true if this NestedInteger holds a single integer, rather than a nested list.\n * func (n NestedInteger) IsInteger() bool {}\n *\n * // Return the single integer that this NestedInteger holds, if it holds a single integer\n * // The result is undefined if this NestedInteger holds a nested list\n * // So before calling this method, you should have a check\n * func (n NestedInteger) GetInteger() int {}\n *\n * // Set this NestedInteger to hold a single integer.\n * func (n *NestedInteger) SetInteger(value int) {}\n *\n * // Set this NestedInteger to hold a nested list and adds a nested integer to it.\n * func (n *NestedInteger) Add(elem NestedInteger) {}\n *\n * // Return the nested list that this NestedInteger holds, if it holds a nested list\n * // The list length is zero if this NestedInteger holds a single integer\n * // You can access NestedInteger's List element directly if you want to modify it\n * func (n NestedInteger) GetList() []*NestedInteger {}\n */\nfunc deserialize(s string) *NestedInteger {\n    \n}"
@@ -12871,7 +12871,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> lexicalOrder(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def lexicalOrder(self, n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def lexicalOrder(self, n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> lexicalOrder(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {number[]}\n */\nvar lexicalOrder = function(n) {\n    \n};",
       "Go": "func lexicalOrder(n int) []int {\n    \n}"
@@ -13062,7 +13062,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isRectangleCover(vector<vector<int>>& rectangles) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isRectangleCover(self, rectangles: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isRectangleCover(self, rectangles: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isRectangleCover(int[][] rectangles) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} rectangles\n * @return {boolean}\n */\nvar isRectangleCover = function(rectangles) {\n    \n};",
       "Go": "func isRectangleCover(rectangles [][]int) bool {\n    \n}"
@@ -13133,7 +13133,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool validUtf8(vector<int>& data) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def validUtf8(self, data: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def validUtf8(self, data: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean validUtf8(int[] data) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} data\n * @return {boolean}\n */\nvar validUtf8 = function(data) {\n    \n};",
       "Go": "func validUtf8(data []int) bool {\n    \n}"
@@ -13239,7 +13239,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxRotateFunction(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxRotateFunction(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxRotateFunction(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxRotateFunction(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxRotateFunction = function(nums) {\n    \n};",
       "Go": "func maxRotateFunction(nums []int) int {\n    \n}"
@@ -13309,7 +13309,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    Solution(vector<int>& nums) {\n        \n    }\n    \n    int pick(int target) {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(nums);\n * int param_1 = obj->pick(target);\n */",
-      "Python": "class Solution:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def pick(self, target: int) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(nums)\n# param_1 = obj.pick(target)",
+      "Python": "from typing import List, Optional\nclass Solution:\n\n    def __init__(self, nums: List[int]):\n        \n\n    def pick(self, target: int) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(nums)\n# param_1 = obj.pick(target)",
       "Java": "class Solution {\n\n    public Solution(int[] nums) {\n        \n    }\n    \n    public int pick(int target) {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(nums);\n * int param_1 = obj.pick(target);\n */",
       "JavaScript": "/**\n * @param {number[]} nums\n */\nvar Solution = function(nums) {\n    \n};\n\n/** \n * @param {number} target\n * @return {number}\n */\nSolution.prototype.pick = function(target) {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(nums)\n * var param_1 = obj.pick(target)\n */",
       "Go": "type Solution struct {\n    \n}\n\n\nfunc Constructor(nums []int) Solution {\n    \n}\n\n\nfunc (this *Solution) Pick(target int) int {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(nums);\n * param_1 := obj.Pick(target);\n */"
@@ -13350,7 +13350,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<double> calcEquation(vector<vector<string>>& equations, vector<double>& values, vector<vector<string>>& queries) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def calcEquation(self, equations: List[List[str]], values: List[float], queries: List[List[str]]) -> List[float]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def calcEquation(self, equations: List[List[str]], values: List[float], queries: List[List[str]]) -> List[float]:\n        ",
       "Java": "class Solution {\n    public double[] calcEquation(List<List<String>> equations, double[] values, List<List<String>> queries) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[][]} equations\n * @param {number[]} values\n * @param {string[][]} queries\n * @return {number[]}\n */\nvar calcEquation = function(equations, values, queries) {\n    \n};",
       "Go": "func calcEquation(equations [][]string, values []float64, queries [][]string) []float64 {\n    \n}"
@@ -13415,7 +13415,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> readBinaryWatch(int turnedOn) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def readBinaryWatch(self, turnedOn: int) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def readBinaryWatch(self, turnedOn: int) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> readBinaryWatch(int turnedOn) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} turnedOn\n * @return {string[]}\n */\nvar readBinaryWatch = function(turnedOn) {\n    \n};",
       "Go": "func readBinaryWatch(turnedOn int) []string {\n    \n}"
@@ -13490,7 +13490,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canCross(vector<int>& stones) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canCross(self, stones: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canCross(self, stones: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canCross(int[] stones) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} stones\n * @return {boolean}\n */\nvar canCross = function(stones) {\n    \n};",
       "Go": "func canCross(stones []int) bool {\n    \n}"
@@ -13525,7 +13525,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int sumOfLeftLeaves(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumOfLeftLeaves(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumOfLeftLeaves(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int sumOfLeftLeaves(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar sumOfLeftLeaves = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc sumOfLeftLeaves(root *TreeNode) int {\n    \n}"
@@ -13592,7 +13592,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> reconstructQueue(vector<vector<int>>& people) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def reconstructQueue(self, people: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def reconstructQueue(self, people: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] reconstructQueue(int[][] people) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} people\n * @return {number[][]}\n */\nvar reconstructQueue = function(people) {\n    \n};",
       "Go": "func reconstructQueue(people [][]int) [][]int {\n    \n}"
@@ -13627,7 +13627,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int trapRainWater(vector<vector<int>>& heightMap) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def trapRainWater(self, heightMap: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def trapRainWater(self, heightMap: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int trapRainWater(int[][] heightMap) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} heightMap\n * @return {number}\n */\nvar trapRainWater = function(heightMap) {\n    \n};",
       "Go": "func trapRainWater(heightMap [][]int) int {\n    \n}"
@@ -13721,7 +13721,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int splitArray(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def splitArray(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def splitArray(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int splitArray(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar splitArray = function(nums, k) {\n    \n};",
       "Go": "func splitArray(nums []int, k int) int {\n    \n}"
@@ -13780,7 +13780,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> fizzBuzz(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def fizzBuzz(self, n: int) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def fizzBuzz(self, n: int) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> fizzBuzz(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {string[]}\n */\nvar fizzBuzz = function(n) {\n    \n};",
       "Go": "func fizzBuzz(n int) []string {\n    \n}"
@@ -13814,7 +13814,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numberOfArithmeticSlices(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numberOfArithmeticSlices(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numberOfArithmeticSlices(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numberOfArithmeticSlices(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar numberOfArithmeticSlices = function(nums) {\n    \n};",
       "Go": "func numberOfArithmeticSlices(nums []int) int {\n    \n}"
@@ -13850,7 +13850,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int thirdMax(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def thirdMax(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def thirdMax(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int thirdMax(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar thirdMax = function(nums) {\n    \n};",
       "Go": "func thirdMax(nums []int) int {\n    \n}"
@@ -13921,7 +13921,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canPartition(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canPartition(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canPartition(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canPartition(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar canPartition = function(nums) {\n    \n};",
       "Go": "func canPartition(nums []int) bool {\n    \n}"
@@ -13957,7 +13957,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> pacificAtlantic(vector<vector<int>>& heights) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def pacificAtlantic(self, heights: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def pacificAtlantic(self, heights: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> pacificAtlantic(int[][] heights) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} heights\n * @return {number[][]}\n */\nvar pacificAtlantic = function(heights) {\n    \n};",
       "Go": "func pacificAtlantic(heights [][]int) [][]int {\n    \n}"
@@ -14012,7 +14012,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int countBattleships(vector<vector<char>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countBattleships(self, board: List[List[str]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countBattleships(self, board: List[List[str]]) -> int:\n        ",
       "Java": "class Solution {\n    public int countBattleships(char[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @return {number}\n */\nvar countBattleships = function(board) {\n    \n};",
       "Go": "func countBattleships(board [][]byte) int {\n    \n}"
@@ -14084,7 +14084,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMaximumXOR(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMaximumXOR(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMaximumXOR(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMaximumXOR(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findMaximumXOR = function(nums) {\n    \n};",
       "Go": "func findMaximumXOR(nums []int) int {\n    \n}"
@@ -14260,7 +14260,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a QuadTree node.\nclass Node {\npublic:\n    bool val;\n    bool isLeaf;\n    Node* topLeft;\n    Node* topRight;\n    Node* bottomLeft;\n    Node* bottomRight;\n    \n    Node() {\n        val = false;\n        isLeaf = false;\n        topLeft = NULL;\n        topRight = NULL;\n        bottomLeft = NULL;\n        bottomRight = NULL;\n    }\n    \n    Node(bool _val, bool _isLeaf) {\n        val = _val;\n        isLeaf = _isLeaf;\n        topLeft = NULL;\n        topRight = NULL;\n        bottomLeft = NULL;\n        bottomRight = NULL;\n    }\n    \n    Node(bool _val, bool _isLeaf, Node* _topLeft, Node* _topRight, Node* _bottomLeft, Node* _bottomRight) {\n        val = _val;\n        isLeaf = _isLeaf;\n        topLeft = _topLeft;\n        topRight = _topRight;\n        bottomLeft = _bottomLeft;\n        bottomRight = _bottomRight;\n    }\n};\n*/\n\nclass Solution {\npublic:\n    Node* construct(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a QuadTree node.\nclass Node:\n    def __init__(self, val, isLeaf, topLeft, topRight, bottomLeft, bottomRight):\n        self.val = val\n        self.isLeaf = isLeaf\n        self.topLeft = topLeft\n        self.topRight = topRight\n        self.bottomLeft = bottomLeft\n        self.bottomRight = bottomRight\n\"\"\"\n\nclass Solution:\n    def construct(self, grid: List[List[int]]) -> 'Node':\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a QuadTree node.\nclass Node:\n    def __init__(self, val, isLeaf, topLeft, topRight, bottomLeft, bottomRight):\n        self.val = val\n        self.isLeaf = isLeaf\n        self.topLeft = topLeft\n        self.topRight = topRight\n        self.bottomLeft = bottomLeft\n        self.bottomRight = bottomRight\n\"\"\"\n\nclass Solution:\n    def construct(self, grid: List[List[int]]) -> 'Node':\n        ",
       "Java": "/*\n// Definition for a QuadTree node.\nclass Node {\n    public boolean val;\n    public boolean isLeaf;\n    public Node topLeft;\n    public Node topRight;\n    public Node bottomLeft;\n    public Node bottomRight;\n\n    \n    public Node() {\n        this.val = false;\n        this.isLeaf = false;\n        this.topLeft = null;\n        this.topRight = null;\n        this.bottomLeft = null;\n        this.bottomRight = null;\n    }\n    \n    public Node(boolean val, boolean isLeaf) {\n        this.val = val;\n        this.isLeaf = isLeaf;\n        this.topLeft = null;\n        this.topRight = null;\n        this.bottomLeft = null;\n        this.bottomRight = null;\n    }\n    \n    public Node(boolean val, boolean isLeaf, Node topLeft, Node topRight, Node bottomLeft, Node bottomRight) {\n        this.val = val;\n        this.isLeaf = isLeaf;\n        this.topLeft = topLeft;\n        this.topRight = topRight;\n        this.bottomLeft = bottomLeft;\n        this.bottomRight = bottomRight;\n    }\n}\n*/\n\nclass Solution {\n    public Node construct(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a QuadTree node.\n * function _Node(val,isLeaf,topLeft,topRight,bottomLeft,bottomRight) {\n *    this.val = val;\n *    this.isLeaf = isLeaf;\n *    this.topLeft = topLeft;\n *    this.topRight = topRight;\n *    this.bottomLeft = bottomLeft;\n *    this.bottomRight = bottomRight;\n * };\n */\n\n/**\n * @param {number[][]} grid\n * @return {_Node}\n */\nvar construct = function(grid) {\n    \n};",
       "Go": "/**\n * Definition for a QuadTree node.\n * type Node struct {\n *     Val bool\n *     IsLeaf bool\n *     TopLeft *Node\n *     TopRight *Node\n *     BottomLeft *Node\n *     BottomRight *Node\n * }\n */\n\nfunc construct(grid [][]int) *Node {\n    \n}"
@@ -14314,7 +14314,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a Node.\nclass Node {\npublic:\n    int val;\n    vector<Node*> children;\n\n    Node() {}\n\n    Node(int _val) {\n        val = _val;\n    }\n\n    Node(int _val, vector<Node*> _children) {\n        val = _val;\n        children = _children;\n    }\n};\n*/\n\nclass Solution {\npublic:\n    vector<vector<int>> levelOrder(Node* root) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def levelOrder(self, root: 'Node') -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def levelOrder(self, root: 'Node') -> List[List[int]]:\n        ",
       "Java": "/*\n// Definition for a Node.\nclass Node {\n    public int val;\n    public List<Node> children;\n\n    public Node() {}\n\n    public Node(int _val) {\n        val = _val;\n    }\n\n    public Node(int _val, List<Node> _children) {\n        val = _val;\n        children = _children;\n    }\n};\n*/\n\nclass Solution {\n    public List<List<Integer>> levelOrder(Node root) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a _Node.\n * function _Node(val,children) {\n *    this.val = val;\n *    this.children = children;\n * };\n */\n\n/**\n * @param {_Node|null} root\n * @return {number[][]}\n */\nvar levelOrder = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a Node.\n * type Node struct {\n *     Val int\n *     Children []*Node\n * }\n */\n\nfunc levelOrder(root *Node) [][]int {\n    \n}"
@@ -14370,7 +14370,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a Node.\nclass Node {\npublic:\n    int val;\n    Node* prev;\n    Node* next;\n    Node* child;\n};\n*/\n\nclass Solution {\npublic:\n    Node* flatten(Node* head) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val, prev, next, child):\n        self.val = val\n        self.prev = prev\n        self.next = next\n        self.child = child\n\"\"\"\n\nclass Solution:\n    def flatten(self, head: 'Optional[Node]') -> 'Optional[Node]':\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val, prev, next, child):\n        self.val = val\n        self.prev = prev\n        self.next = next\n        self.child = child\n\"\"\"\n\nclass Solution:\n    def flatten(self, head: 'Optional[Node]') -> 'Optional[Node]':\n        ",
       "Java": "/*\n// Definition for a Node.\nclass Node {\n    public int val;\n    public Node prev;\n    public Node next;\n    public Node child;\n};\n*/\n\nclass Solution {\n    public Node flatten(Node head) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a _Node.\n * function _Node(val,prev,next,child) {\n *    this.val = val;\n *    this.prev = prev;\n *    this.next = next;\n *    this.child = child;\n * };\n */\n\n/**\n * @param {_Node} head\n * @return {_Node}\n */\nvar flatten = function(head) {\n    \n};",
       "Go": "/**\n * Definition for a Node.\n * type Node struct {\n *     Val int\n *     Prev *Node\n *     Next *Node\n *     Child *Node\n * }\n */\n\nfunc flatten(root *Node) *Node {\n    \n}"
@@ -14455,7 +14455,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minMutation(string startGene, string endGene, vector<string>& bank) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minMutation(self, startGene: str, endGene: str, bank: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minMutation(self, startGene: str, endGene: str, bank: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int minMutation(String startGene, String endGene, String[] bank) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} startGene\n * @param {string} endGene\n * @param {string[]} bank\n * @return {number}\n */\nvar minMutation = function(startGene, endGene, bank) {\n    \n};",
       "Go": "func minMutation(startGene string, endGene string, bank []string) int {\n    \n}"
@@ -14528,7 +14528,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int eraseOverlapIntervals(vector<vector<int>>& intervals) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def eraseOverlapIntervals(self, intervals: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def eraseOverlapIntervals(self, intervals: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int eraseOverlapIntervals(int[][] intervals) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} intervals\n * @return {number}\n */\nvar eraseOverlapIntervals = function(intervals) {\n    \n};",
       "Go": "func eraseOverlapIntervals(intervals [][]int) int {\n    \n}"
@@ -14584,7 +14584,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int pathSum(TreeNode* root, int targetSum) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def pathSum(self, root: Optional[TreeNode], targetSum: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def pathSum(self, root: Optional[TreeNode], targetSum: int) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int pathSum(TreeNode root, int targetSum) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} targetSum\n * @return {number}\n */\nvar pathSum = function(root, targetSum) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc pathSum(root *TreeNode, targetSum int) int {\n    \n}"
@@ -14617,7 +14617,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findAnagrams(string s, string p) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findAnagrams(self, s: str, p: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findAnagrams(self, s: str, p: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> findAnagrams(String s, String p) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {string} p\n * @return {number[]}\n */\nvar findAnagrams = function(s, p) {\n    \n};",
       "Go": "func findAnagrams(s string, p string) []int {\n    \n}"
@@ -14741,7 +14741,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findDuplicates(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findDuplicates(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findDuplicates(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> findDuplicates(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar findDuplicates = function(nums) {\n    \n};",
       "Go": "func findDuplicates(nums []int) []int {\n    \n}"
@@ -14780,7 +14780,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int compress(vector<char>& chars) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def compress(self, chars: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def compress(self, chars: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int compress(char[] chars) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[]} chars\n * @return {number}\n */\nvar compress = function(chars) {\n    \n};",
       "Go": "func compress(chars []byte) int {\n    \n}"
@@ -14839,7 +14839,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def addTwoNumbers(self, l1: Optional[ListNode], l2: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def addTwoNumbers(self, l1: Optional[ListNode], l2: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode addTwoNumbers(ListNode l1, ListNode l2) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} l1\n * @param {ListNode} l2\n * @return {ListNode}\n */\nvar addTwoNumbers = function(l1, l2) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc addTwoNumbers(l1 *ListNode, l2 *ListNode) *ListNode {\n    \n}"
@@ -14873,7 +14873,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numberOfArithmeticSlices(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numberOfArithmeticSlices(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numberOfArithmeticSlices(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numberOfArithmeticSlices(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar numberOfArithmeticSlices = function(nums) {\n    \n};",
       "Go": "func numberOfArithmeticSlices(nums []int) int {\n    \n}"
@@ -14911,7 +14911,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numberOfBoomerangs(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numberOfBoomerangs(self, points: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numberOfBoomerangs(self, points: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int numberOfBoomerangs(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {number}\n */\nvar numberOfBoomerangs = function(points) {\n    \n};",
       "Go": "func numberOfBoomerangs(points [][]int) int {\n    \n}"
@@ -14943,7 +14943,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findDisappearedNumbers(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findDisappearedNumbers(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findDisappearedNumbers(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> findDisappearedNumbers(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar findDisappearedNumbers = function(nums) {\n    \n};",
       "Go": "func findDisappearedNumbers(nums []int) []int {\n    \n}"
@@ -14980,7 +14980,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode(int x) : val(x), left(NULL), right(NULL) {}\n * };\n */\nclass Codec {\npublic:\n\n    // Encodes a tree to a single string.\n    string serialize(TreeNode* root) {\n        \n    }\n\n    // Decodes your encoded data to tree.\n    TreeNode* deserialize(string data) {\n        \n    }\n};\n\n// Your Codec object will be instantiated and called as such:\n// Codec* ser = new Codec();\n// Codec* deser = new Codec();\n// string tree = ser->serialize(root);\n// TreeNode* ans = deser->deserialize(tree);\n// return ans;",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.left = None\n#         self.right = None\n\nclass Codec:\n\n    def serialize(self, root: Optional[TreeNode]) -> str:\n        \"\"\"Encodes a tree to a single string.\n        \"\"\"\n        \n\n    def deserialize(self, data: str) -> Optional[TreeNode]:\n        \"\"\"Decodes your encoded data to tree.\n        \"\"\"\n        \n\n# Your Codec object will be instantiated and called as such:\n# Your Codec object will be instantiated and called as such:\n# ser = Codec()\n# deser = Codec()\n# tree = ser.serialize(root)\n# ans = deser.deserialize(tree)\n# return ans",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.left = None\n#         self.right = None\n\nclass Codec:\n\n    def serialize(self, root: Optional[TreeNode]) -> str:\n        \"\"\"Encodes a tree to a single string.\n        \"\"\"\n        \n\n    def deserialize(self, data: str) -> Optional[TreeNode]:\n        \"\"\"Decodes your encoded data to tree.\n        \"\"\"\n        \n\n# Your Codec object will be instantiated and called as such:\n# Your Codec object will be instantiated and called as such:\n# ser = Codec()\n# deser = Codec()\n# tree = ser.serialize(root)\n# ans = deser.deserialize(tree)\n# return ans",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode(int x) { val = x; }\n * }\n */\npublic class Codec {\n\n    // Encodes a tree to a single string.\n    public String serialize(TreeNode root) {\n        \n    }\n\n    // Decodes your encoded data to tree.\n    public TreeNode deserialize(String data) {\n        \n    }\n}\n\n// Your Codec object will be instantiated and called as such:\n// Codec ser = new Codec();\n// Codec deser = new Codec();\n// String tree = ser.serialize(root);\n// TreeNode ans = deser.deserialize(tree);\n// return ans;",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val) {\n *     this.val = val;\n *     this.left = this.right = null;\n * }\n */\n\n/**\n * Encodes a tree to a single string.\n *\n * @param {TreeNode} root\n * @return {string}\n */\nvar serialize = function(root) {\n    \n};\n\n/**\n * Decodes your encoded data to tree.\n *\n * @param {string} data\n * @return {TreeNode}\n */\nvar deserialize = function(data) {\n    \n};\n\n/**\n * Your functions will be called as such:\n * deserialize(serialize(root));\n */",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\n\ntype Codec struct {\n    \n}\n\nfunc Constructor() Codec {\n    \n}\n\n// Serializes a tree to a single string.\nfunc (this *Codec) serialize(root *TreeNode) string {\n    \n}\n\n// Deserializes your encoded data to tree.\nfunc (this *Codec) deserialize(data string) *TreeNode {    \n    \n}\n\n\n/**\n * Your Codec object will be instantiated and called as such:\n * ser := Constructor()\n * deser := Constructor()\n * tree := ser.serialize(root)\n * ans := deser.deserialize(tree)\n * return ans\n */"
@@ -15019,7 +15019,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* deleteNode(TreeNode* root, int key) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def deleteNode(self, root: Optional[TreeNode], key: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def deleteNode(self, root: Optional[TreeNode], key: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode deleteNode(TreeNode root, int key) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} key\n * @return {TreeNode}\n */\nvar deleteNode = function(root, key) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc deleteNode(root *TreeNode, key int) *TreeNode {\n    \n}"
@@ -15102,7 +15102,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMinArrowShots(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMinArrowShots(self, points: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMinArrowShots(self, points: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMinArrowShots(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {number}\n */\nvar findMinArrowShots = function(points) {\n    \n};",
       "Go": "func findMinArrowShots(points [][]int) int {\n    \n}"
@@ -15135,7 +15135,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minMoves(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minMoves(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minMoves(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minMoves(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar minMoves = function(nums) {\n    \n};",
       "Go": "func minMoves(nums []int) int {\n    \n}"
@@ -15167,7 +15167,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int fourSumCount(vector<int>& nums1, vector<int>& nums2, vector<int>& nums3, vector<int>& nums4) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def fourSumCount(self, nums1: List[int], nums2: List[int], nums3: List[int], nums4: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def fourSumCount(self, nums1: List[int], nums2: List[int], nums3: List[int], nums4: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int fourSumCount(int[] nums1, int[] nums2, int[] nums3, int[] nums4) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @param {number[]} nums3\n * @param {number[]} nums4\n * @return {number}\n */\nvar fourSumCount = function(nums1, nums2, nums3, nums4) {\n    \n};",
       "Go": "func fourSumCount(nums1 []int, nums2 []int, nums3 []int, nums4 []int) int {\n    \n}"
@@ -15203,7 +15203,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findContentChildren(vector<int>& g, vector<int>& s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findContentChildren(self, g: List[int], s: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findContentChildren(self, g: List[int], s: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findContentChildren(int[] g, int[] s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} g\n * @param {number[]} s\n * @return {number}\n */\nvar findContentChildren = function(g, s) {\n    \n};",
       "Go": "func findContentChildren(g []int, s []int) int {\n    \n}"
@@ -15245,7 +15245,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool find132pattern(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def find132pattern(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def find132pattern(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean find132pattern(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar find132pattern = function(nums) {\n    \n};",
       "Go": "func find132pattern(nums []int) bool {\n    \n}"
@@ -15285,7 +15285,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool circularArrayLoop(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def circularArrayLoop(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def circularArrayLoop(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean circularArrayLoop(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar circularArrayLoop = function(nums) {\n    \n};",
       "Go": "func circularArrayLoop(nums []int) bool {\n    \n}"
@@ -15452,7 +15452,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minMoves2(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minMoves2(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minMoves2(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minMoves2(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar minMoves2 = function(nums) {\n    \n};",
       "Go": "func minMoves2(nums []int) int {\n    \n}"
@@ -15491,7 +15491,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int islandPerimeter(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def islandPerimeter(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def islandPerimeter(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int islandPerimeter(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar islandPerimeter = function(grid) {\n    \n};",
       "Go": "func islandPerimeter(grid [][]int) int {\n    \n}"
@@ -15781,7 +15781,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findAllConcatenatedWordsInADict(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findAllConcatenatedWordsInADict(self, words: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findAllConcatenatedWordsInADict(self, words: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> findAllConcatenatedWordsInADict(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {string[]}\n */\nvar findAllConcatenatedWordsInADict = function(words) {\n    \n};",
       "Go": "func findAllConcatenatedWordsInADict(words []string) []string {\n    \n}"
@@ -15818,7 +15818,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool makesquare(vector<int>& matchsticks) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def makesquare(self, matchsticks: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def makesquare(self, matchsticks: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean makesquare(int[] matchsticks) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} matchsticks\n * @return {boolean}\n */\nvar makesquare = function(matchsticks) {\n    \n};",
       "Go": "func makesquare(matchsticks []int) bool {\n    \n}"
@@ -15853,7 +15853,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMaxForm(vector<string>& strs, int m, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMaxForm(self, strs: List[str], m: int, n: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMaxForm(self, strs: List[str], m: int, n: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findMaxForm(String[] strs, int m, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @param {number} m\n * @param {number} n\n * @return {number}\n */\nvar findMaxForm = function(strs, m, n) {\n    \n};",
       "Go": "func findMaxForm(strs []string, m int, n int) int {\n    \n}"
@@ -15893,7 +15893,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findRadius(vector<int>& houses, vector<int>& heaters) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findRadius(self, houses: List[int], heaters: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findRadius(self, houses: List[int], heaters: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findRadius(int[] houses, int[] heaters) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} houses\n * @param {number[]} heaters\n * @return {number}\n */\nvar findRadius = function(houses, heaters) {\n    \n};",
       "Go": "func findRadius(houses []int, heaters []int) int {\n    \n}"
@@ -15960,7 +15960,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int totalHammingDistance(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def totalHammingDistance(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def totalHammingDistance(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int totalHammingDistance(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar totalHammingDistance = function(nums) {\n    \n};",
       "Go": "func totalHammingDistance(nums []int) int {\n    \n}"
@@ -15990,7 +15990,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    Solution(double radius, double x_center, double y_center) {\n        \n    }\n    \n    vector<double> randPoint() {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(radius, x_center, y_center);\n * vector<double> param_1 = obj->randPoint();\n */",
-      "Python": "class Solution:\n\n    def __init__(self, radius: float, x_center: float, y_center: float):\n        \n\n    def randPoint(self) -> List[float]:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(radius, x_center, y_center)\n# param_1 = obj.randPoint()",
+      "Python": "from typing import List, Optional\nclass Solution:\n\n    def __init__(self, radius: float, x_center: float, y_center: float):\n        \n\n    def randPoint(self) -> List[float]:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(radius, x_center, y_center)\n# param_1 = obj.randPoint()",
       "Java": "class Solution {\n\n    public Solution(double radius, double x_center, double y_center) {\n        \n    }\n    \n    public double[] randPoint() {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(radius, x_center, y_center);\n * double[] param_1 = obj.randPoint();\n */",
       "JavaScript": "/**\n * @param {number} radius\n * @param {number} x_center\n * @param {number} y_center\n */\nvar Solution = function(radius, x_center, y_center) {\n    \n};\n\n/**\n * @return {number[]}\n */\nSolution.prototype.randPoint = function() {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(radius, x_center, y_center)\n * var param_1 = obj.randPoint()\n */",
       "Go": "type Solution struct {\n    \n}\n\n\nfunc Constructor(radius float64, x_center float64, y_center float64) Solution {\n    \n}\n\n\nfunc (this *Solution) RandPoint() []float64 {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(radius, x_center, y_center);\n * param_1 := obj.RandPoint();\n */"
@@ -16057,7 +16057,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<double> medianSlidingWindow(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def medianSlidingWindow(self, nums: List[int], k: int) -> List[float]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def medianSlidingWindow(self, nums: List[int], k: int) -> List[float]:\n        ",
       "Java": "class Solution {\n    public double[] medianSlidingWindow(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar medianSlidingWindow = function(nums, k) {\n    \n};",
       "Go": "func medianSlidingWindow(nums []int, k int) []float64 {\n    \n}"
@@ -16216,7 +16216,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMaxConsecutiveOnes(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMaxConsecutiveOnes(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMaxConsecutiveOnes(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMaxConsecutiveOnes(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findMaxConsecutiveOnes = function(nums) {\n    \n};",
       "Go": "func findMaxConsecutiveOnes(nums []int) int {\n    \n}"
@@ -16253,7 +16253,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool predictTheWinner(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def predictTheWinner(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def predictTheWinner(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean predictTheWinner(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar predictTheWinner = function(nums) {\n    \n};",
       "Go": "func predictTheWinner(nums []int) bool {\n    \n}"
@@ -16395,7 +16395,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> findSubsequences(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findSubsequences(self, nums: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findSubsequences(self, nums: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> findSubsequences(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[][]}\n */\nvar findSubsequences = function(nums) {\n    \n};",
       "Go": "func findSubsequences(nums []int) [][]int {\n    \n}"
@@ -16431,7 +16431,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> constructRectangle(int area) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def constructRectangle(self, area: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def constructRectangle(self, area: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] constructRectangle(int area) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} area\n * @return {number[]}\n */\nvar constructRectangle = function(area) {\n    \n};",
       "Go": "func constructRectangle(area int) []int {\n    \n}"
@@ -16470,7 +16470,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int reversePairs(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def reversePairs(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def reversePairs(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int reversePairs(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar reversePairs = function(nums) {\n    \n};",
       "Go": "func reversePairs(nums []int) int {\n    \n}"
@@ -16504,7 +16504,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findTargetSumWays(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findTargetSumWays(self, nums: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findTargetSumWays(self, nums: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findTargetSumWays(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar findTargetSumWays = function(nums, target) {\n    \n};",
       "Go": "func findTargetSumWays(nums []int, target int) int {\n    \n}"
@@ -16538,7 +16538,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findPoisonedDuration(vector<int>& timeSeries, int duration) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findPoisonedDuration(self, timeSeries: List[int], duration: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findPoisonedDuration(self, timeSeries: List[int], duration: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findPoisonedDuration(int[] timeSeries, int duration) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} timeSeries\n * @param {number} duration\n * @return {number}\n */\nvar findPoisonedDuration = function(timeSeries, duration) {\n    \n};",
       "Go": "func findPoisonedDuration(timeSeries []int, duration int) int {\n    \n}"
@@ -16574,7 +16574,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def nextGreaterElement(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def nextGreaterElement(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] nextGreaterElement(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number[]}\n */\nvar nextGreaterElement = function(nums1, nums2) {\n    \n};",
       "Go": "func nextGreaterElement(nums1 []int, nums2 []int) []int {\n    \n}"
@@ -16607,7 +16607,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    Solution(vector<vector<int>>& rects) {\n        \n    }\n    \n    vector<int> pick() {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(rects);\n * vector<int> param_1 = obj->pick();\n */",
-      "Python": "class Solution:\n\n    def __init__(self, rects: List[List[int]]):\n        \n\n    def pick(self) -> List[int]:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(rects)\n# param_1 = obj.pick()",
+      "Python": "from typing import List, Optional\nclass Solution:\n\n    def __init__(self, rects: List[List[int]]):\n        \n\n    def pick(self) -> List[int]:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(rects)\n# param_1 = obj.pick()",
       "Java": "class Solution {\n\n    public Solution(int[][] rects) {\n        \n    }\n    \n    public int[] pick() {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(rects);\n * int[] param_1 = obj.pick();\n */",
       "JavaScript": "/**\n * @param {number[][]} rects\n */\nvar Solution = function(rects) {\n    \n};\n\n/**\n * @return {number[]}\n */\nSolution.prototype.pick = function() {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(rects)\n * var param_1 = obj.pick()\n */",
       "Go": "type Solution struct {\n    \n}\n\n\nfunc Constructor(rects [][]int) Solution {\n    \n}\n\n\nfunc (this *Solution) Pick() []int {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(rects);\n * param_1 := obj.Pick();\n */"
@@ -16640,7 +16640,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findDiagonalOrder(vector<vector<int>>& mat) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findDiagonalOrder(self, mat: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findDiagonalOrder(self, mat: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] findDiagonalOrder(int[][] mat) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @return {number[]}\n */\nvar findDiagonalOrder = function(mat) {\n    \n};",
       "Go": "func findDiagonalOrder(mat [][]int) []int {\n    \n}"
@@ -16699,7 +16699,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findWords(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findWords(self, words: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findWords(self, words: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public String[] findWords(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {string[]}\n */\nvar findWords = function(words) {\n    \n};",
       "Go": "func findWords(words []string) []string {\n    \n}"
@@ -16733,7 +16733,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> findMode(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findMode(self, root: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findMode(self, root: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int[] findMode(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar findMode = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc findMode(root *TreeNode) []int {\n    \n}"
@@ -16768,7 +16768,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMaximizedCapital(int k, int w, vector<int>& profits, vector<int>& capital) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMaximizedCapital(self, k: int, w: int, profits: List[int], capital: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMaximizedCapital(self, k: int, w: int, profits: List[int], capital: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMaximizedCapital(int k, int w, int[] profits, int[] capital) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} k\n * @param {number} w\n * @param {number[]} profits\n * @param {number[]} capital\n * @return {number}\n */\nvar findMaximizedCapital = function(k, w, profits, capital) {\n    \n};",
       "Go": "func findMaximizedCapital(k int, w int, profits []int, capital []int) int {\n    \n}"
@@ -16802,7 +16802,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> nextGreaterElements(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def nextGreaterElements(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def nextGreaterElements(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] nextGreaterElements(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar nextGreaterElements = function(nums) {\n    \n};",
       "Go": "func nextGreaterElements(nums []int) []int {\n    \n}"
@@ -16891,7 +16891,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findRelativeRanks(vector<int>& score) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findRelativeRanks(self, score: List[int]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findRelativeRanks(self, score: List[int]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public String[] findRelativeRanks(int[] score) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} score\n * @return {string[]}\n */\nvar findRelativeRanks = function(score) {\n    \n};",
       "Go": "func findRelativeRanks(score []int) []string {\n    \n}"
@@ -16957,7 +16957,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> findFrequentTreeSum(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findFrequentTreeSum(self, root: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findFrequentTreeSum(self, root: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int[] findFrequentTreeSum(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar findFrequentTreeSum = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc findFrequentTreeSum(root *TreeNode) []int {\n    \n}"
@@ -17111,7 +17111,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int findBottomLeftValue(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findBottomLeftValue(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findBottomLeftValue(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int findBottomLeftValue(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar findBottomLeftValue = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc findBottomLeftValue(root *TreeNode) int {\n    \n}"
@@ -17179,7 +17179,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> largestValues(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def largestValues(self, root: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def largestValues(self, root: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Integer> largestValues(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar largestValues = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc largestValues(root *TreeNode) []int {\n    \n}"
@@ -17249,7 +17249,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMinMoves(vector<int>& machines) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMinMoves(self, machines: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMinMoves(self, machines: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMinMoves(int[] machines) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} machines\n * @return {number}\n */\nvar findMinMoves = function(machines) {\n    \n};",
       "Go": "func findMinMoves(machines []int) int {\n    \n}"
@@ -17287,7 +17287,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int change(int amount, vector<int>& coins) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def change(self, amount: int, coins: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def change(self, amount: int, coins: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int change(int amount, int[] coins) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} amount\n * @param {number[]} coins\n * @return {number}\n */\nvar change = function(amount, coins) {\n    \n};",
       "Go": "func change(amount int, coins []int) int {\n    \n}"
@@ -17317,7 +17317,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    Solution(int m, int n) {\n        \n    }\n    \n    vector<int> flip() {\n        \n    }\n    \n    void reset() {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(m, n);\n * vector<int> param_1 = obj->flip();\n * obj->reset();\n */",
-      "Python": "class Solution:\n\n    def __init__(self, m: int, n: int):\n        \n\n    def flip(self) -> List[int]:\n        \n\n    def reset(self) -> None:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(m, n)\n# param_1 = obj.flip()\n# obj.reset()",
+      "Python": "from typing import List, Optional\nclass Solution:\n\n    def __init__(self, m: int, n: int):\n        \n\n    def flip(self) -> List[int]:\n        \n\n    def reset(self) -> None:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(m, n)\n# param_1 = obj.flip()\n# obj.reset()",
       "Java": "class Solution {\n\n    public Solution(int m, int n) {\n        \n    }\n    \n    public int[] flip() {\n        \n    }\n    \n    public void reset() {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(m, n);\n * int[] param_1 = obj.flip();\n * obj.reset();\n */",
       "JavaScript": "/**\n * @param {number} m\n * @param {number} n\n */\nvar Solution = function(m, n) {\n    \n};\n\n/**\n * @return {number[]}\n */\nSolution.prototype.flip = function() {\n    \n};\n\n/**\n * @return {void}\n */\nSolution.prototype.reset = function() {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(m, n)\n * var param_1 = obj.flip()\n * obj.reset()\n */",
       "Go": "type Solution struct {\n    \n}\n\n\nfunc Constructor(m int, n int) Solution {\n    \n}\n\n\nfunc (this *Solution) Flip() []int {\n    \n}\n\n\nfunc (this *Solution) Reset()  {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(m, n);\n * param_1 := obj.Flip();\n * obj.Reset();\n */"
@@ -17421,7 +17421,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findLUSlength(vector<string>& strs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLUSlength(self, strs: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLUSlength(self, strs: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int findLUSlength(String[] strs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @return {number}\n */\nvar findLUSlength = function(strs) {\n    \n};",
       "Go": "func findLUSlength(strs []string) int {\n    \n}"
@@ -17461,7 +17461,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool checkSubarraySum(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def checkSubarraySum(self, nums: List[int], k: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def checkSubarraySum(self, nums: List[int], k: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean checkSubarraySum(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {boolean}\n */\nvar checkSubarraySum = function(nums, k) {\n    \n};",
       "Go": "func checkSubarraySum(nums []int, k int) bool {\n    \n}"
@@ -17495,7 +17495,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string findLongestWord(string s, vector<string>& dictionary) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLongestWord(self, s: str, dictionary: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLongestWord(self, s: str, dictionary: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String findLongestWord(String s, List<String> dictionary) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {string[]} dictionary\n * @return {string}\n */\nvar findLongestWord = function(s, dictionary) {\n    \n};",
       "Go": "func findLongestWord(s string, dictionary []string) string {\n    \n}"
@@ -17535,7 +17535,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMaxLength(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMaxLength(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMaxLength(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMaxLength(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findMaxLength = function(nums) {\n    \n};",
       "Go": "func findMaxLength(nums []int) int {\n    \n}"
@@ -17627,7 +17627,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    Solution(vector<int>& w) {\n        \n    }\n    \n    int pickIndex() {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(w);\n * int param_1 = obj->pickIndex();\n */",
-      "Python": "class Solution:\n\n    def __init__(self, w: List[int]):\n        \n\n    def pickIndex(self) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(w)\n# param_1 = obj.pickIndex()",
+      "Python": "from typing import List, Optional\nclass Solution:\n\n    def __init__(self, w: List[int]):\n        \n\n    def pickIndex(self) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(w)\n# param_1 = obj.pickIndex()",
       "Java": "class Solution {\n\n    public Solution(int[] w) {\n        \n    }\n    \n    public int pickIndex() {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(w);\n * int param_1 = obj.pickIndex();\n */",
       "JavaScript": "/**\n * @param {number[]} w\n */\nvar Solution = function(w) {\n    \n};\n\n/**\n * @return {number}\n */\nSolution.prototype.pickIndex = function() {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(w)\n * var param_1 = obj.pickIndex()\n */",
       "Go": "type Solution struct {\n    \n}\n\n\nfunc Constructor(w []int) Solution {\n    \n}\n\n\nfunc (this *Solution) PickIndex() int {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(w);\n * param_1 := obj.PickIndex();\n */"
@@ -17661,7 +17661,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<char>> updateBoard(vector<vector<char>>& board, vector<int>& click) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def updateBoard(self, board: List[List[str]], click: List[int]) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def updateBoard(self, board: List[List[str]], click: List[int]) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public char[][] updateBoard(char[][] board, int[] click) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @param {number[]} click\n * @return {character[][]}\n */\nvar updateBoard = function(board, click) {\n    \n};",
       "Go": "func updateBoard(board [][]byte, click []int) [][]byte {\n    \n}"
@@ -17696,7 +17696,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int getMinimumDifference(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def getMinimumDifference(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def getMinimumDifference(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int getMinimumDifference(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar getMinimumDifference = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc getMinimumDifference(root *TreeNode) int {\n    \n}"
@@ -17760,7 +17760,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findPairs(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findPairs(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findPairs(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findPairs(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar findPairs = function(nums, k) {\n    \n};",
       "Go": "func findPairs(nums []int, k int) int {\n    \n}"
@@ -17926,7 +17926,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* convertBST(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def convertBST(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def convertBST(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode convertBST(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar convertBST = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc convertBST(root *TreeNode) *TreeNode {\n    \n}"
@@ -17960,7 +17960,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findMinDifference(vector<string>& timePoints) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMinDifference(self, timePoints: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMinDifference(self, timePoints: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int findMinDifference(List<String> timePoints) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} timePoints\n * @return {number}\n */\nvar findMinDifference = function(timePoints) {\n    \n};",
       "Go": "func findMinDifference(timePoints []string) int {\n    \n}"
@@ -17992,7 +17992,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int singleNonDuplicate(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def singleNonDuplicate(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def singleNonDuplicate(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int singleNonDuplicate(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar singleNonDuplicate = function(nums) {\n    \n};",
       "Go": "func singleNonDuplicate(nums []int) int {\n    \n}"
@@ -18058,7 +18058,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> updateMatrix(vector<vector<int>>& mat) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def updateMatrix(self, mat: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def updateMatrix(self, mat: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] updateMatrix(int[][] mat) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @return {number[][]}\n */\nvar updateMatrix = function(mat) {\n    \n};",
       "Go": "func updateMatrix(mat [][]int) [][]int {\n    \n}"
@@ -18092,7 +18092,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int diameterOfBinaryTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def diameterOfBinaryTree(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def diameterOfBinaryTree(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int diameterOfBinaryTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar diameterOfBinaryTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc diameterOfBinaryTree(root *TreeNode) int {\n    \n}"
@@ -18173,7 +18173,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int removeBoxes(vector<int>& boxes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeBoxes(self, boxes: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeBoxes(self, boxes: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int removeBoxes(int[] boxes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} boxes\n * @return {number}\n */\nvar removeBoxes = function(boxes) {\n    \n};",
       "Go": "func removeBoxes(boxes []int) int {\n    \n}"
@@ -18207,7 +18207,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findCircleNum(vector<vector<int>>& isConnected) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findCircleNum(self, isConnected: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findCircleNum(self, isConnected: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int findCircleNum(int[][] isConnected) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} isConnected\n * @return {number}\n */\nvar findCircleNum = function(isConnected) {\n    \n};",
       "Go": "func findCircleNum(isConnected [][]int) int {\n    \n}"
@@ -18387,7 +18387,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string optimalDivision(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def optimalDivision(self, nums: List[int]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def optimalDivision(self, nums: List[int]) -> str:\n        ",
       "Java": "class Solution {\n    public String optimalDivision(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {string}\n */\nvar optimalDivision = function(nums) {\n    \n};",
       "Go": "func optimalDivision(nums []int) string {\n    \n}"
@@ -18419,7 +18419,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int leastBricks(vector<vector<int>>& wall) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def leastBricks(self, wall: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def leastBricks(self, wall: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int leastBricks(List<List<Integer>> wall) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} wall\n * @return {number}\n */\nvar leastBricks = function(wall) {\n    \n};",
       "Go": "func leastBricks(wall [][]int) int {\n    \n}"
@@ -18577,7 +18577,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a Node.\nclass Node {\npublic:\n    int val;\n    vector<Node*> children;\n\n    Node() {}\n\n    Node(int _val) {\n        val = _val;\n    }\n\n    Node(int _val, vector<Node*> _children) {\n        val = _val;\n        children = _children;\n    }\n};\n*/\n\nclass Solution {\npublic:\n    int maxDepth(Node* root) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def maxDepth(self, root: 'Node') -> int:\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def maxDepth(self, root: 'Node') -> int:\n        ",
       "Java": "/*\n// Definition for a Node.\nclass Node {\n    public int val;\n    public List<Node> children;\n\n    public Node() {}\n\n    public Node(int _val) {\n        val = _val;\n    }\n\n    public Node(int _val, List<Node> _children) {\n        val = _val;\n        children = _children;\n    }\n};\n*/\n\nclass Solution {\n    public int maxDepth(Node root) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a _Node.\n * function _Node(val,children) {\n *    this.val = val === undefined ? null : val;\n *    this.children = children === undefined ? null : children;\n * };\n */\n\n/**\n * @param {_Node|null} root\n * @return {number}\n */\nvar maxDepth = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a Node.\n * type Node struct {\n *     Val int\n *     Children []*Node\n * }\n */\n\nfunc maxDepth(root *Node) int {\n    \n}"
@@ -18610,7 +18610,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int subarraySum(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def subarraySum(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def subarraySum(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int subarraySum(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar subarraySum = function(nums, k) {\n    \n};",
       "Go": "func subarraySum(nums []int, k int) int {\n    \n}"
@@ -18646,7 +18646,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int arrayPairSum(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def arrayPairSum(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def arrayPairSum(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int arrayPairSum(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar arrayPairSum = function(nums) {\n    \n};",
       "Go": "func arrayPairSum(nums []int) int {\n    \n}"
@@ -18705,7 +18705,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int findTilt(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findTilt(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findTilt(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int findTilt(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar findTilt = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc findTilt(root *TreeNode) int {\n    \n}"
@@ -18770,7 +18770,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int arrayNesting(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def arrayNesting(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def arrayNesting(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int arrayNesting(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar arrayNesting = function(nums) {\n    \n};",
       "Go": "func arrayNesting(nums []int) int {\n    \n}"
@@ -18803,7 +18803,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> matrixReshape(vector<vector<int>>& mat, int r, int c) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def matrixReshape(self, mat: List[List[int]], r: int, c: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def matrixReshape(self, mat: List[List[int]], r: int, c: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] matrixReshape(int[][] mat, int r, int c) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @param {number} r\n * @param {number} c\n * @return {number[][]}\n */\nvar matrixReshape = function(mat, r, c) {\n    \n};",
       "Go": "func matrixReshape(mat [][]int, r int, c int) [][]int {\n    \n}"
@@ -18970,7 +18970,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isSubtree(TreeNode* root, TreeNode* subRoot) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSubtree(self, root: Optional[TreeNode], subRoot: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSubtree(self, root: Optional[TreeNode], subRoot: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isSubtree(TreeNode root, TreeNode subRoot) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {TreeNode} subRoot\n * @return {boolean}\n */\nvar isSubtree = function(root, subRoot) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isSubtree(root *TreeNode, subRoot *TreeNode) bool {\n    \n}"
@@ -19053,7 +19053,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int distributeCandies(vector<int>& candyType) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def distributeCandies(self, candyType: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def distributeCandies(self, candyType: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int distributeCandies(int[] candyType) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} candyType\n * @return {number}\n */\nvar distributeCandies = function(candyType) {\n    \n};",
       "Go": "func distributeCandies(candyType []int) int {\n    \n}"
@@ -19226,7 +19226,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findUnsortedSubarray(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findUnsortedSubarray(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findUnsortedSubarray(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findUnsortedSubarray(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findUnsortedSubarray = function(nums) {\n    \n};",
       "Go": "func findUnsortedSubarray(nums []int) int {\n    \n}"
@@ -19409,7 +19409,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> outerTrees(vector<vector<int>>& trees) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def outerTrees(self, trees: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def outerTrees(self, trees: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] outerTrees(int[][] trees) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} trees\n * @return {number[][]}\n */\nvar outerTrees = function(trees) {\n    \n};",
       "Go": "func outerTrees(trees [][]int) [][]int {\n    \n}"
@@ -19464,7 +19464,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a Node.\nclass Node {\npublic:\n    int val;\n    vector<Node*> children;\n\n    Node() {}\n\n    Node(int _val) {\n        val = _val;\n    }\n\n    Node(int _val, vector<Node*> _children) {\n        val = _val;\n        children = _children;\n    }\n};\n*/\n\nclass Solution {\npublic:\n    vector<int> preorder(Node* root) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def preorder(self, root: 'Node') -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def preorder(self, root: 'Node') -> List[int]:\n        ",
       "Java": "/*\n// Definition for a Node.\nclass Node {\n    public int val;\n    public List<Node> children;\n\n    public Node() {}\n\n    public Node(int _val) {\n        val = _val;\n    }\n\n    public Node(int _val, List<Node> _children) {\n        val = _val;\n        children = _children;\n    }\n};\n*/\n\nclass Solution {\n    public List<Integer> preorder(Node root) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a _Node.\n * function _Node(val, children) {\n *    this.val = val;\n *    this.children = children;\n * };\n */\n\n/**\n * @param {_Node|null} root\n * @return {number[]}\n */\nvar preorder = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a Node.\n * type Node struct {\n *     Val int\n *     Children []*Node\n * }\n */\n\nfunc preorder(root *Node) []int {\n    \n}"
@@ -19497,7 +19497,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for a Node.\nclass Node {\npublic:\n    int val;\n    vector<Node*> children;\n\n    Node() {}\n\n    Node(int _val) {\n        val = _val;\n    }\n\n    Node(int _val, vector<Node*> _children) {\n        val = _val;\n        children = _children;\n    }\n};\n*/\n\nclass Solution {\npublic:\n    vector<int> postorder(Node* root) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def postorder(self, root: 'Node') -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for a Node.\nclass Node:\n    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):\n        self.val = val\n        self.children = children\n\"\"\"\n\nclass Solution:\n    def postorder(self, root: 'Node') -> List[int]:\n        ",
       "Java": "/*\n// Definition for a Node.\nclass Node {\n    public int val;\n    public List<Node> children;\n\n    public Node() {}\n\n    public Node(int _val) {\n        val = _val;\n    }\n\n    public Node(int _val, List<Node> _children) {\n        val = _val;\n        children = _children;\n    }\n}\n*/\n\nclass Solution {\n    public List<Integer> postorder(Node root) {\n        \n    }\n}",
       "JavaScript": "/**\n * // Definition for a _Node.\n * function _Node(val,children) {\n *    this.val = val;\n *    this.children = children;\n * };\n */\n\n/**\n * @param {_Node|null} root\n * @return {number[]}\n */\nvar postorder = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a Node.\n * type Node struct {\n *     Val int\n *     Children []*Node\n * }\n */\n\nfunc postorder(root *Node) []int {\n    \n}"
@@ -19607,7 +19607,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool validSquare(vector<int>& p1, vector<int>& p2, vector<int>& p3, vector<int>& p4) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def validSquare(self, p1: List[int], p2: List[int], p3: List[int], p4: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def validSquare(self, p1: List[int], p2: List[int], p3: List[int], p4: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean validSquare(int[] p1, int[] p2, int[] p3, int[] p4) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} p1\n * @param {number[]} p2\n * @param {number[]} p3\n * @param {number[]} p4\n * @return {boolean}\n */\nvar validSquare = function(p1, p2, p3, p4) {\n    \n};",
       "Go": "func validSquare(p1 []int, p2 []int, p3 []int, p4 []int) bool {\n    \n}"
@@ -19646,7 +19646,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findLHS(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLHS(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLHS(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findLHS(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findLHS = function(nums) {\n    \n};",
       "Go": "func findLHS(nums []int) int {\n    \n}"
@@ -19767,7 +19767,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxCount(int m, int n, vector<vector<int>>& ops) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxCount(self, m: int, n: int, ops: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxCount(self, m: int, n: int, ops: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxCount(int m, int n, int[][] ops) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} m\n * @param {number} n\n * @param {number[][]} ops\n * @return {number}\n */\nvar maxCount = function(m, n, ops) {\n    \n};",
       "Go": "func maxCount(m int, n int, ops [][]int) int {\n    \n}"
@@ -19807,7 +19807,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findRestaurant(vector<string>& list1, vector<string>& list2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findRestaurant(self, list1: List[str], list2: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findRestaurant(self, list1: List[str], list2: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public String[] findRestaurant(String[] list1, String[] list2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} list1\n * @param {string[]} list2\n * @return {string[]}\n */\nvar findRestaurant = function(list1, list2) {\n    \n};",
       "Go": "func findRestaurant(list1 []string, list2 []string) []string {\n    \n}"
@@ -19980,7 +19980,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canPlaceFlowers(vector<int>& flowerbed, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canPlaceFlowers(self, flowerbed: List[int], n: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canPlaceFlowers(self, flowerbed: List[int], n: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canPlaceFlowers(int[] flowerbed, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} flowerbed\n * @param {number} n\n * @return {boolean}\n */\nvar canPlaceFlowers = function(flowerbed, n) {\n    \n};",
       "Go": "func canPlaceFlowers(flowerbed []int, n int) bool {\n    \n}"
@@ -20016,7 +20016,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    string tree2str(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def tree2str(self, root: Optional[TreeNode]) -> str:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def tree2str(self, root: Optional[TreeNode]) -> str:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public String tree2str(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {string}\n */\nvar tree2str = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc tree2str(root *TreeNode) string {\n    \n}"
@@ -20124,7 +20124,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<string>> findDuplicate(vector<string>& paths) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findDuplicate(self, paths: List[str]) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findDuplicate(self, paths: List[str]) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public List<List<String>> findDuplicate(String[] paths) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} paths\n * @return {string[][]}\n */\nvar findDuplicate = function(paths) {\n    \n};",
       "Go": "func findDuplicate(paths []string) [][]string {\n    \n}"
@@ -20191,7 +20191,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int triangleNumber(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def triangleNumber(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def triangleNumber(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int triangleNumber(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar triangleNumber = function(nums) {\n    \n};",
       "Go": "func triangleNumber(nums []int) int {\n    \n}"
@@ -20335,7 +20335,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* mergeTrees(TreeNode* root1, TreeNode* root2) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def mergeTrees(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def mergeTrees(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode mergeTrees(TreeNode root1, TreeNode root2) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root1\n * @param {TreeNode} root2\n * @return {TreeNode}\n */\nvar mergeTrees = function(root1, root2) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc mergeTrees(root1 *TreeNode, root2 *TreeNode) *TreeNode {\n    \n}"
@@ -20468,7 +20468,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int leastInterval(vector<char>& tasks, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def leastInterval(self, tasks: List[str], n: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def leastInterval(self, tasks: List[str], n: int) -> int:\n        ",
       "Java": "class Solution {\n    public int leastInterval(char[] tasks, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[]} tasks\n * @param {number} n\n * @return {number}\n */\nvar leastInterval = function(tasks, n) {\n    \n};",
       "Go": "func leastInterval(tasks []byte, n int) int {\n    \n}"
@@ -20532,7 +20532,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* addOneRow(TreeNode* root, int val, int depth) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def addOneRow(self, root: Optional[TreeNode], val: int, depth: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def addOneRow(self, root: Optional[TreeNode], val: int, depth: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode addOneRow(TreeNode root, int val, int depth) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} val\n * @param {number} depth\n * @return {TreeNode}\n */\nvar addOneRow = function(root, val, depth) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc addOneRow(root *TreeNode, val int, depth int) *TreeNode {\n    \n}"
@@ -20565,7 +20565,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxDistance(vector<vector<int>>& arrays) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxDistance(self, arrays: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxDistance(self, arrays: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxDistance(List<List<Integer>> arrays) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} arrays\n * @return {number}\n */\nvar maxDistance = function(arrays) {\n    \n};",
       "Go": "func maxDistance(arrays [][]int) int {\n    \n}"
@@ -20686,7 +20686,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maximumProduct(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maximumProduct(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maximumProduct(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maximumProduct(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maximumProduct = function(nums) {\n    \n};",
       "Go": "func maximumProduct(nums []int) int {\n    \n}"
@@ -20757,7 +20757,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int scheduleCourse(vector<vector<int>>& courses) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def scheduleCourse(self, courses: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def scheduleCourse(self, courses: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int scheduleCourse(int[][] courses) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} courses\n * @return {number}\n */\nvar scheduleCourse = function(courses) {\n    \n};",
       "Go": "func scheduleCourse(courses [][]int) int {\n    \n}"
@@ -20815,7 +20815,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> smallestRange(vector<vector<int>>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallestRange(self, nums: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallestRange(self, nums: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] smallestRange(List<List<Integer>> nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} nums\n * @return {number[]}\n */\nvar smallestRange = function(nums) {\n    \n};",
       "Go": "func smallestRange(nums [][]int) []int {\n    \n}"
@@ -20929,7 +20929,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> exclusiveTime(int n, vector<string>& logs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def exclusiveTime(self, n: int, logs: List[str]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def exclusiveTime(self, n: int, logs: List[str]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] exclusiveTime(int n, List<String> logs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {string[]} logs\n * @return {number[]}\n */\nvar exclusiveTime = function(n, logs) {\n    \n};",
       "Go": "func exclusiveTime(n int, logs []string) []int {\n    \n}"
@@ -20964,7 +20964,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<double> averageOfLevels(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def averageOfLevels(self, root: Optional[TreeNode]) -> List[float]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def averageOfLevels(self, root: Optional[TreeNode]) -> List[float]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Double> averageOfLevels(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[]}\n */\nvar averageOfLevels = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc averageOfLevels(root *TreeNode) []float64 {\n    \n}"
@@ -21002,7 +21002,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shoppingOffers(vector<int>& price, vector<vector<int>>& special, vector<int>& needs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shoppingOffers(self, price: List[int], special: List[List[int]], needs: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shoppingOffers(self, price: List[int], special: List[List[int]], needs: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int shoppingOffers(List<Integer> price, List<List<Integer>> special, List<Integer> needs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} price\n * @param {number[][]} special\n * @param {number[]} needs\n * @return {number}\n */\nvar shoppingOffers = function(price, special, needs) {\n    \n};",
       "Go": "func shoppingOffers(price []int, special [][]int, needs []int) int {\n    \n}"
@@ -21167,7 +21167,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    double findMaxAverage(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findMaxAverage(self, nums: List[int], k: int) -> float:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findMaxAverage(self, nums: List[int], k: int) -> float:\n        ",
       "Java": "class Solution {\n    public double findMaxAverage(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar findMaxAverage = function(nums, k) {\n    \n};",
       "Go": "func findMaxAverage(nums []int, k int) float64 {\n    \n}"
@@ -21223,7 +21223,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findErrorNums(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findErrorNums(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findErrorNums(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] findErrorNums(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar findErrorNums = function(nums) {\n    \n};",
       "Go": "func findErrorNums(nums []int) []int {\n    \n}"
@@ -21259,7 +21259,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findLongestChain(vector<vector<int>>& pairs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLongestChain(self, pairs: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLongestChain(self, pairs: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int findLongestChain(int[][] pairs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} pairs\n * @return {number}\n */\nvar findLongestChain = function(pairs) {\n    \n};",
       "Go": "func findLongestChain(pairs [][]int) int {\n    \n}"
@@ -21328,7 +21328,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string replaceWords(vector<string>& dictionary, string sentence) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def replaceWords(self, dictionary: List[str], sentence: str) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def replaceWords(self, dictionary: List[str], sentence: str) -> str:\n        ",
       "Java": "class Solution {\n    public String replaceWords(List<String> dictionary, String sentence) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} dictionary\n * @param {string} sentence\n * @return {string}\n */\nvar replaceWords = function(dictionary, sentence) {\n    \n};",
       "Go": "func replaceWords(dictionary []string, sentence string) string {\n    \n}"
@@ -21454,7 +21454,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<TreeNode*> findDuplicateSubtrees(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findDuplicateSubtrees(self, root: Optional[TreeNode]) -> List[Optional[TreeNode]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findDuplicateSubtrees(self, root: Optional[TreeNode]) -> List[Optional[TreeNode]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<TreeNode> findDuplicateSubtrees(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode[]}\n */\nvar findDuplicateSubtrees = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc findDuplicateSubtrees(root *TreeNode) []*TreeNode {\n    \n}"
@@ -21491,7 +21491,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool findTarget(TreeNode* root, int k) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findTarget(self, root: Optional[TreeNode], k: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findTarget(self, root: Optional[TreeNode], k: int) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean findTarget(TreeNode root, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} k\n * @return {boolean}\n */\nvar findTarget = function(root, k) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc findTarget(root *TreeNode, k int) bool {\n    \n}"
@@ -21528,7 +21528,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* constructMaximumBinaryTree(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def constructMaximumBinaryTree(self, nums: List[int]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def constructMaximumBinaryTree(self, nums: List[int]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode constructMaximumBinaryTree(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number[]} nums\n * @return {TreeNode}\n */\nvar constructMaximumBinaryTree = function(nums) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc constructMaximumBinaryTree(nums []int) *TreeNode {\n    \n}"
@@ -21562,7 +21562,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<string>> printTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def printTree(self, root: Optional[TreeNode]) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def printTree(self, root: Optional[TreeNode]) -> List[List[str]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<List<String>> printTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {string[][]}\n */\nvar printTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc printTree(root *TreeNode) [][]string {\n    \n}"
@@ -21654,7 +21654,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findClosestElements(vector<int>& arr, int k, int x) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findClosestElements(self, arr: List[int], k: int, x: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findClosestElements(self, arr: List[int], k: int, x: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> findClosestElements(int[] arr, int k, int x) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} k\n * @param {number} x\n * @return {number[]}\n */\nvar findClosestElements = function(arr, k, x) {\n    \n};",
       "Go": "func findClosestElements(arr []int, k int, x int) []int {\n    \n}"
@@ -21695,7 +21695,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isPossible(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isPossible(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isPossible(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isPossible(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar isPossible = function(nums) {\n    \n};",
       "Go": "func isPossible(nums []int) bool {\n    \n}"
@@ -21749,7 +21749,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> imageSmoother(vector<vector<int>>& img) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def imageSmoother(self, img: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def imageSmoother(self, img: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] imageSmoother(int[][] img) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} img\n * @return {number[][]}\n */\nvar imageSmoother = function(img) {\n    \n};",
       "Go": "func imageSmoother(img [][]int) [][]int {\n    \n}"
@@ -21790,7 +21790,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int widthOfBinaryTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def widthOfBinaryTree(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def widthOfBinaryTree(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int widthOfBinaryTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar widthOfBinaryTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc widthOfBinaryTree(root *TreeNode) int {\n    \n}"
@@ -21879,7 +21879,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool checkPossibility(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def checkPossibility(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def checkPossibility(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean checkPossibility(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar checkPossibility = function(nums) {\n    \n};",
       "Go": "func checkPossibility(nums []int) bool {\n    \n}"
@@ -21936,7 +21936,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> constructArray(int n, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def constructArray(self, n: int, k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def constructArray(self, n: int, k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] constructArray(int n, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number} k\n * @return {number[]}\n */\nvar constructArray = function(n, k) {\n    \n};",
       "Go": "func constructArray(n int, k int) []int {\n    \n}"
@@ -22004,7 +22004,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* trimBST(TreeNode* root, int low, int high) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def trimBST(self, root: Optional[TreeNode], low: int, high: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def trimBST(self, root: Optional[TreeNode], low: int, high: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode trimBST(TreeNode root, int low, int high) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} low\n * @param {number} high\n * @return {TreeNode}\n */\nvar trimBST = function(root, low, high) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc trimBST(root *TreeNode, low int, high int) *TreeNode {\n    \n}"
@@ -22073,7 +22073,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int findSecondMinimumValue(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findSecondMinimumValue(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def findSecondMinimumValue(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int findSecondMinimumValue(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar findSecondMinimumValue = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc findSecondMinimumValue(root *TreeNode) int {\n    \n}"
@@ -22150,7 +22150,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findNumberOfLIS(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findNumberOfLIS(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findNumberOfLIS(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findNumberOfLIS(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findNumberOfLIS = function(nums) {\n    \n};",
       "Go": "func findNumberOfLIS(nums []int) int {\n    \n}"
@@ -22183,7 +22183,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findLengthOfLCIS(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLengthOfLCIS(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLengthOfLCIS(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findLengthOfLCIS(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findLengthOfLCIS = function(nums) {\n    \n};",
       "Go": "func findLengthOfLCIS(nums []int) int {\n    \n}"
@@ -22224,7 +22224,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int cutOffTree(vector<vector<int>>& forest) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def cutOffTree(self, forest: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def cutOffTree(self, forest: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int cutOffTree(List<List<Integer>> forest) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} forest\n * @return {number}\n */\nvar cutOffTree = function(forest) {\n    \n};",
       "Go": "func cutOffTree(forest [][]int) int {\n    \n}"
@@ -22255,7 +22255,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class MagicDictionary {\npublic:\n    MagicDictionary() {\n        \n    }\n    \n    void buildDict(vector<string> dictionary) {\n        \n    }\n    \n    bool search(string searchWord) {\n        \n    }\n};\n\n/**\n * Your MagicDictionary object will be instantiated and called as such:\n * MagicDictionary* obj = new MagicDictionary();\n * obj->buildDict(dictionary);\n * bool param_2 = obj->search(searchWord);\n */",
-      "Python": "class MagicDictionary:\n\n    def __init__(self):\n        \n\n    def buildDict(self, dictionary: List[str]) -> None:\n        \n\n    def search(self, searchWord: str) -> bool:\n        \n\n\n# Your MagicDictionary object will be instantiated and called as such:\n# obj = MagicDictionary()\n# obj.buildDict(dictionary)\n# param_2 = obj.search(searchWord)",
+      "Python": "from typing import List, Optional\nclass MagicDictionary:\n\n    def __init__(self):\n        \n\n    def buildDict(self, dictionary: List[str]) -> None:\n        \n\n    def search(self, searchWord: str) -> bool:\n        \n\n\n# Your MagicDictionary object will be instantiated and called as such:\n# obj = MagicDictionary()\n# obj.buildDict(dictionary)\n# param_2 = obj.search(searchWord)",
       "Java": "class MagicDictionary {\n\n    public MagicDictionary() {\n        \n    }\n    \n    public void buildDict(String[] dictionary) {\n        \n    }\n    \n    public boolean search(String searchWord) {\n        \n    }\n}\n\n/**\n * Your MagicDictionary object will be instantiated and called as such:\n * MagicDictionary obj = new MagicDictionary();\n * obj.buildDict(dictionary);\n * boolean param_2 = obj.search(searchWord);\n */",
       "JavaScript": "\nvar MagicDictionary = function() {\n    \n};\n\n/** \n * @param {string[]} dictionary\n * @return {void}\n */\nMagicDictionary.prototype.buildDict = function(dictionary) {\n    \n};\n\n/** \n * @param {string} searchWord\n * @return {boolean}\n */\nMagicDictionary.prototype.search = function(searchWord) {\n    \n};\n\n/** \n * Your MagicDictionary object will be instantiated and called as such:\n * var obj = new MagicDictionary()\n * obj.buildDict(dictionary)\n * var param_2 = obj.search(searchWord)\n */",
       "Go": "type MagicDictionary struct {\n    \n}\n\n\nfunc Constructor() MagicDictionary {\n    \n}\n\n\nfunc (this *MagicDictionary) BuildDict(dictionary []string)  {\n    \n}\n\n\nfunc (this *MagicDictionary) Search(searchWord string) bool {\n    \n}\n\n\n/**\n * Your MagicDictionary object will be instantiated and called as such:\n * obj := Constructor();\n * obj.BuildDict(dictionary);\n * param_2 := obj.Search(searchWord);\n */"
@@ -22357,7 +22357,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool judgePoint24(vector<int>& cards) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def judgePoint24(self, cards: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def judgePoint24(self, cards: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean judgePoint24(int[] cards) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} cards\n * @return {boolean}\n */\nvar judgePoint24 = function(cards) {\n    \n};",
       "Go": "func judgePoint24(cards []int) bool {\n    \n}"
@@ -22454,7 +22454,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int calPoints(vector<string>& operations) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def calPoints(self, operations: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def calPoints(self, operations: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int calPoints(String[] operations) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} operations\n * @return {number}\n */\nvar calPoints = function(operations) {\n    \n};",
       "Go": "func calPoints(operations []string) int {\n    \n}"
@@ -22510,7 +22510,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findRedundantConnection(vector<vector<int>>& edges) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findRedundantConnection(self, edges: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findRedundantConnection(self, edges: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] findRedundantConnection(int[][] edges) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} edges\n * @return {number[]}\n */\nvar findRedundantConnection = function(edges) {\n    \n};",
       "Go": "func findRedundantConnection(edges [][]int) []int {\n    \n}"
@@ -22544,7 +22544,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findRedundantDirectedConnection(vector<vector<int>>& edges) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findRedundantDirectedConnection(self, edges: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findRedundantDirectedConnection(self, edges: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] findRedundantDirectedConnection(int[][] edges) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} edges\n * @return {number[]}\n */\nvar findRedundantDirectedConnection = function(edges) {\n    \n};",
       "Go": "func findRedundantDirectedConnection(edges [][]int) []int {\n    \n}"
@@ -22612,7 +22612,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int longestUnivaluePath(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def longestUnivaluePath(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def longestUnivaluePath(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int longestUnivaluePath(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar longestUnivaluePath = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc longestUnivaluePath(root *TreeNode) int {\n    \n}"
@@ -22679,7 +22679,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> maxSumOfThreeSubarrays(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSumOfThreeSubarrays(self, nums: List[int], k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSumOfThreeSubarrays(self, nums: List[int], k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] maxSumOfThreeSubarrays(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar maxSumOfThreeSubarrays = function(nums, k) {\n    \n};",
       "Go": "func maxSumOfThreeSubarrays(nums []int, k int) []int {\n    \n}"
@@ -22716,7 +22716,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n// Definition for Employee.\nclass Employee {\npublic:\n    int id;\n    int importance;\n    vector<int> subordinates;\n};\n*/\n\nclass Solution {\npublic:\n    int getImportance(vector<Employee*> employees, int id) {\n        \n    }\n};",
-      "Python": "\"\"\"\n# Definition for Employee.\nclass Employee:\n    def __init__(self, id: int, importance: int, subordinates: List[int]):\n        self.id = id\n        self.importance = importance\n        self.subordinates = subordinates\n\"\"\"\n\nclass Solution:\n    def getImportance(self, employees: List['Employee'], id: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n# Definition for Employee.\nclass Employee:\n    def __init__(self, id: int, importance: int, subordinates: List[int]):\n        self.id = id\n        self.importance = importance\n        self.subordinates = subordinates\n\"\"\"\n\nclass Solution:\n    def getImportance(self, employees: List['Employee'], id: int) -> int:\n        ",
       "Java": "/*\n// Definition for Employee.\nclass Employee {\n    public int id;\n    public int importance;\n    public List<Integer> subordinates;\n};\n*/\n\nclass Solution {\n    public int getImportance(List<Employee> employees, int id) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for Employee.\n * function Employee(id, importance, subordinates) {\n *     this.id = id;\n *     this.importance = importance;\n *     this.subordinates = subordinates;\n * }\n */\n\n/**\n * @param {Employee[]} employees\n * @param {number} id\n * @return {number}\n */\nvar GetImportance = function(employees, id) {\n    \n};",
       "Go": "/**\n * Definition for Employee.\n * type Employee struct {\n *     Id int\n *     Importance int\n *     Subordinates []int\n * }\n */\n\nfunc getImportance(employees []*Employee, id int) int {\n    \n}"
@@ -22754,7 +22754,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minStickers(vector<string>& stickers, string target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minStickers(self, stickers: List[str], target: str) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minStickers(self, stickers: List[str], target: str) -> int:\n        ",
       "Java": "class Solution {\n    public int minStickers(String[] stickers, String target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} stickers\n * @param {string} target\n * @return {number}\n */\nvar minStickers = function(stickers, target) {\n    \n};",
       "Go": "func minStickers(stickers []string, target string) int {\n    \n}"
@@ -22794,7 +22794,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> topKFrequent(vector<string>& words, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def topKFrequent(self, words: List[str], k: int) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def topKFrequent(self, words: List[str], k: int) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> topKFrequent(String[] words, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {number} k\n * @return {string[]}\n */\nvar topKFrequent = function(words, k) {\n    \n};",
       "Go": "func topKFrequent(words []string, k int) []string {\n    \n}"
@@ -22890,7 +22890,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxAreaOfIsland(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxAreaOfIsland(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxAreaOfIsland(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxAreaOfIsland(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar maxAreaOfIsland = function(grid) {\n    \n};",
       "Go": "func maxAreaOfIsland(grid [][]int) int {\n    \n}"
@@ -22956,7 +22956,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findShortestSubArray(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findShortestSubArray(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findShortestSubArray(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findShortestSubArray(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findShortestSubArray = function(nums) {\n    \n};",
       "Go": "func findShortestSubArray(nums []int) int {\n    \n}"
@@ -22993,7 +22993,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canPartitionKSubsets(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canPartitionKSubsets(self, nums: List[int], k: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canPartitionKSubsets(self, nums: List[int], k: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canPartitionKSubsets(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {boolean}\n */\nvar canPartitionKSubsets = function(nums, k) {\n    \n};",
       "Go": "func canPartitionKSubsets(nums []int, k int) bool {\n    \n}"
@@ -23026,7 +23026,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> fallingSquares(vector<vector<int>>& positions) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def fallingSquares(self, positions: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def fallingSquares(self, positions: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> fallingSquares(int[][] positions) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} positions\n * @return {number[]}\n */\nvar fallingSquares = function(positions) {\n    \n};",
       "Go": "func fallingSquares(positions [][]int) []int {\n    \n}"
@@ -23059,7 +23059,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* searchBST(TreeNode* root, int val) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode searchBST(TreeNode root, int val) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} val\n * @return {TreeNode}\n */\nvar searchBST = function(root, val) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc searchBST(root *TreeNode, val int) *TreeNode {\n    \n}"
@@ -23097,7 +23097,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* insertIntoBST(TreeNode* root, int val) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def insertIntoBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def insertIntoBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode insertIntoBST(TreeNode root, int val) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} val\n * @return {TreeNode}\n */\nvar insertIntoBST = function(root, val) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc insertIntoBST(root *TreeNode, val int) *TreeNode {\n    \n}"
@@ -23156,7 +23156,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class KthLargest {\npublic:\n    KthLargest(int k, vector<int>& nums) {\n        \n    }\n    \n    int add(int val) {\n        \n    }\n};\n\n/**\n * Your KthLargest object will be instantiated and called as such:\n * KthLargest* obj = new KthLargest(k, nums);\n * int param_1 = obj->add(val);\n */",
-      "Python": "class KthLargest:\n\n    def __init__(self, k: int, nums: List[int]):\n        \n\n    def add(self, val: int) -> int:\n        \n\n\n# Your KthLargest object will be instantiated and called as such:\n# obj = KthLargest(k, nums)\n# param_1 = obj.add(val)",
+      "Python": "from typing import List, Optional\nclass KthLargest:\n\n    def __init__(self, k: int, nums: List[int]):\n        \n\n    def add(self, val: int) -> int:\n        \n\n\n# Your KthLargest object will be instantiated and called as such:\n# obj = KthLargest(k, nums)\n# param_1 = obj.add(val)",
       "Java": "class KthLargest {\n\n    public KthLargest(int k, int[] nums) {\n        \n    }\n    \n    public int add(int val) {\n        \n    }\n}\n\n/**\n * Your KthLargest object will be instantiated and called as such:\n * KthLargest obj = new KthLargest(k, nums);\n * int param_1 = obj.add(val);\n */",
       "JavaScript": "/**\n * @param {number} k\n * @param {number[]} nums\n */\nvar KthLargest = function(k, nums) {\n    \n};\n\n/** \n * @param {number} val\n * @return {number}\n */\nKthLargest.prototype.add = function(val) {\n    \n};\n\n/** \n * Your KthLargest object will be instantiated and called as such:\n * var obj = new KthLargest(k, nums)\n * var param_1 = obj.add(val)\n */",
       "Go": "type KthLargest struct {\n    \n}\n\n\nfunc Constructor(k int, nums []int) KthLargest {\n    \n}\n\n\nfunc (this *KthLargest) Add(val int) int {\n    \n}\n\n\n/**\n * Your KthLargest object will be instantiated and called as such:\n * obj := Constructor(k, nums);\n * param_1 := obj.Add(val);\n */"
@@ -23190,7 +23190,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int search(vector<int>& nums, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def search(self, nums: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def search(self, nums: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int search(int[] nums, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nvar search = function(nums, target) {\n    \n};",
       "Go": "func search(nums []int, target int) int {\n    \n}"
@@ -23369,7 +23369,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    Solution(int n, vector<int>& blacklist) {\n        \n    }\n    \n    int pick() {\n        \n    }\n};\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution* obj = new Solution(n, blacklist);\n * int param_1 = obj->pick();\n */",
-      "Python": "class Solution:\n\n    def __init__(self, n: int, blacklist: List[int]):\n        \n\n    def pick(self) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(n, blacklist)\n# param_1 = obj.pick()",
+      "Python": "from typing import List, Optional\nclass Solution:\n\n    def __init__(self, n: int, blacklist: List[int]):\n        \n\n    def pick(self) -> int:\n        \n\n\n# Your Solution object will be instantiated and called as such:\n# obj = Solution(n, blacklist)\n# param_1 = obj.pick()",
       "Java": "class Solution {\n\n    public Solution(int n, int[] blacklist) {\n        \n    }\n    \n    public int pick() {\n        \n    }\n}\n\n/**\n * Your Solution object will be instantiated and called as such:\n * Solution obj = new Solution(n, blacklist);\n * int param_1 = obj.pick();\n */",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[]} blacklist\n */\nvar Solution = function(n, blacklist) {\n    \n};\n\n/**\n * @return {number}\n */\nSolution.prototype.pick = function() {\n    \n};\n\n/** \n * Your Solution object will be instantiated and called as such:\n * var obj = new Solution(n, blacklist)\n * var param_1 = obj.pick()\n */",
       "Go": "type Solution struct {\n    \n}\n\n\nfunc Constructor(n int, blacklist []int) Solution {\n    \n}\n\n\nfunc (this *Solution) Pick() int {\n    \n}\n\n\n/**\n * Your Solution object will be instantiated and called as such:\n * obj := Constructor(n, blacklist);\n * param_1 := obj.Pick();\n */"
@@ -23460,7 +23460,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numSubarrayProductLessThanK(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSubarrayProductLessThanK(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSubarrayProductLessThanK(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numSubarrayProductLessThanK(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar numSubarrayProductLessThanK = function(nums, k) {\n    \n};",
       "Go": "func numSubarrayProductLessThanK(nums []int, k int) int {\n    \n}"
@@ -23494,7 +23494,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProfit(vector<int>& prices, int fee) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProfit(self, prices: List[int], fee: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProfit(self, prices: List[int], fee: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProfit(int[] prices, int fee) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} prices\n * @param {number} fee\n * @return {number}\n */\nvar maxProfit = function(prices, fee) {\n    \n};",
       "Go": "func maxProfit(prices []int, fee int) int {\n    \n}"
@@ -23578,7 +23578,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isOneBitCharacter(vector<int>& bits) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isOneBitCharacter(self, bits: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isOneBitCharacter(self, bits: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isOneBitCharacter(int[] bits) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} bits\n * @return {boolean}\n */\nvar isOneBitCharacter = function(bits) {\n    \n};",
       "Go": "func isOneBitCharacter(bits []int) bool {\n    \n}"
@@ -23616,7 +23616,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findLength(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLength(self, nums1: List[int], nums2: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLength(self, nums1: List[int], nums2: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findLength(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number}\n */\nvar findLength = function(nums1, nums2) {\n    \n};",
       "Go": "func findLength(nums1 []int, nums2 []int) int {\n    \n}"
@@ -23655,7 +23655,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int smallestDistancePair(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallestDistancePair(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallestDistancePair(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int smallestDistancePair(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar smallestDistancePair = function(nums, k) {\n    \n};",
       "Go": "func smallestDistancePair(nums []int, k int) int {\n    \n}"
@@ -23692,7 +23692,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string longestWord(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestWord(self, words: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestWord(self, words: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String longestWord(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {string}\n */\nvar longestWord = function(words) {\n    \n};",
       "Go": "func longestWord(words []string) string {\n    \n}"
@@ -23729,7 +23729,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def accountsMerge(self, accounts: List[List[str]]) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def accountsMerge(self, accounts: List[List[str]]) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public List<List<String>> accountsMerge(List<List<String>> accounts) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[][]} accounts\n * @return {string[][]}\n */\nvar accountsMerge = function(accounts) {\n    \n};",
       "Go": "func accountsMerge(accounts [][]string) [][]string {\n    \n}"
@@ -23763,7 +23763,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> removeComments(vector<string>& source) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeComments(self, source: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeComments(self, source: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> removeComments(String[] source) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} source\n * @return {string[]}\n */\nvar removeComments = function(source) {\n    \n};",
       "Go": "func removeComments(source []string) []string {\n    \n}"
@@ -23821,7 +23821,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int pivotIndex(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def pivotIndex(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def pivotIndex(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int pivotIndex(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar pivotIndex = function(nums) {\n    \n};",
       "Go": "func pivotIndex(nums []int) int {\n    \n}"
@@ -23852,7 +23852,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    vector<ListNode*> splitListToParts(ListNode* head, int k) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def splitListToParts(self, head: Optional[ListNode], k: int) -> List[Optional[ListNode]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def splitListToParts(self, head: Optional[ListNode], k: int) -> List[Optional[ListNode]]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode[] splitListToParts(ListNode head, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number} k\n * @return {ListNode[]}\n */\nvar splitListToParts = function(head, k) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc splitListToParts(head *ListNode, k int) []*ListNode {\n    \n}"
@@ -23946,7 +23946,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> selfDividingNumbers(int left, int right) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def selfDividingNumbers(self, left: int, right: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def selfDividingNumbers(self, left: int, right: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> selfDividingNumbers(int left, int right) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} left\n * @param {number} right\n * @return {number[]}\n */\nvar selfDividingNumbers = function(left, right) {\n    \n};",
       "Go": "func selfDividingNumbers(left int, right int) []int {\n    \n}"
@@ -24108,7 +24108,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def floodFill(self, image: List[List[int]], sr: int, sc: int, color: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def floodFill(self, image: List[List[int]], sr: int, sc: int, color: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] floodFill(int[][] image, int sr, int sc, int color) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} image\n * @param {number} sr\n * @param {number} sc\n * @param {number} color\n * @return {number[][]}\n */\nvar floodFill = function(image, sr, sc, color) {\n    \n};",
       "Go": "func floodFill(image [][]int, sr int, sc int, color int) [][]int {\n    \n}"
@@ -24170,7 +24170,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> asteroidCollision(vector<int>& asteroids) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def asteroidCollision(self, asteroids: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def asteroidCollision(self, asteroids: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] asteroidCollision(int[] asteroids) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} asteroids\n * @return {number[]}\n */\nvar asteroidCollision = function(asteroids) {\n    \n};",
       "Go": "func asteroidCollision(asteroids []int) []int {\n    \n}"
@@ -24306,7 +24306,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> dailyTemperatures(vector<int>& temperatures) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def dailyTemperatures(self, temperatures: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def dailyTemperatures(self, temperatures: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] dailyTemperatures(int[] temperatures) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} temperatures\n * @return {number[]}\n */\nvar dailyTemperatures = function(temperatures) {\n    \n};",
       "Go": "func dailyTemperatures(temperatures []int) []int {\n    \n}"
@@ -24341,7 +24341,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int deleteAndEarn(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def deleteAndEarn(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def deleteAndEarn(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int deleteAndEarn(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar deleteAndEarn = function(nums) {\n    \n};",
       "Go": "func deleteAndEarn(nums []int) int {\n    \n}"
@@ -24375,7 +24375,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int cherryPickup(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def cherryPickup(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def cherryPickup(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int cherryPickup(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar cherryPickup = function(grid) {\n    \n};",
       "Go": "func cherryPickup(grid [][]int) int {\n    \n}"
@@ -24436,7 +24436,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int networkDelayTime(vector<vector<int>>& times, int n, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def networkDelayTime(self, times: List[List[int]], n: int, k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def networkDelayTime(self, times: List[List[int]], n: int, k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int networkDelayTime(int[][] times, int n, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} times\n * @param {number} n\n * @param {number} k\n * @return {number}\n */\nvar networkDelayTime = function(times, n, k) {\n    \n};",
       "Go": "func networkDelayTime(times [][]int, n int, k int) int {\n    \n}"
@@ -24475,7 +24475,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    char nextGreatestLetter(vector<char>& letters, char target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def nextGreatestLetter(self, letters: List[str], target: str) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def nextGreatestLetter(self, letters: List[str], target: str) -> str:\n        ",
       "Java": "class Solution {\n    public char nextGreatestLetter(char[] letters, char target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[]} letters\n * @param {character} target\n * @return {character}\n */\nvar nextGreatestLetter = function(letters, target) {\n    \n};",
       "Go": "func nextGreatestLetter(letters []byte, target byte) byte {\n    \n}"
@@ -24506,7 +24506,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class WordFilter {\npublic:\n    WordFilter(vector<string>& words) {\n        \n    }\n    \n    int f(string pref, string suff) {\n        \n    }\n};\n\n/**\n * Your WordFilter object will be instantiated and called as such:\n * WordFilter* obj = new WordFilter(words);\n * int param_1 = obj->f(pref,suff);\n */",
-      "Python": "class WordFilter:\n\n    def __init__(self, words: List[str]):\n        \n\n    def f(self, pref: str, suff: str) -> int:\n        \n\n\n# Your WordFilter object will be instantiated and called as such:\n# obj = WordFilter(words)\n# param_1 = obj.f(pref,suff)",
+      "Python": "from typing import List, Optional\nclass WordFilter:\n\n    def __init__(self, words: List[str]):\n        \n\n    def f(self, pref: str, suff: str) -> int:\n        \n\n\n# Your WordFilter object will be instantiated and called as such:\n# obj = WordFilter(words)\n# param_1 = obj.f(pref,suff)",
       "Java": "class WordFilter {\n\n    public WordFilter(String[] words) {\n        \n    }\n    \n    public int f(String pref, String suff) {\n        \n    }\n}\n\n/**\n * Your WordFilter object will be instantiated and called as such:\n * WordFilter obj = new WordFilter(words);\n * int param_1 = obj.f(pref,suff);\n */",
       "JavaScript": "/**\n * @param {string[]} words\n */\nvar WordFilter = function(words) {\n    \n};\n\n/** \n * @param {string} pref \n * @param {string} suff\n * @return {number}\n */\nWordFilter.prototype.f = function(pref, suff) {\n    \n};\n\n/** \n * Your WordFilter object will be instantiated and called as such:\n * var obj = new WordFilter(words)\n * var param_1 = obj.f(pref,suff)\n */",
       "Go": "type WordFilter struct {\n    \n}\n\n\nfunc Constructor(words []string) WordFilter {\n    \n}\n\n\nfunc (this *WordFilter) F(pref string, suff string) int {\n    \n}\n\n\n/**\n * Your WordFilter object will be instantiated and called as such:\n * obj := Constructor(words);\n * param_1 := obj.F(pref,suff);\n */"
@@ -24540,7 +24540,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minCostClimbingStairs(vector<int>& cost) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minCostClimbingStairs(self, cost: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minCostClimbingStairs(self, cost: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minCostClimbingStairs(int[] cost) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} cost\n * @return {number}\n */\nvar minCostClimbingStairs = function(cost) {\n    \n};",
       "Go": "func minCostClimbingStairs(cost []int) int {\n    \n}"
@@ -24574,7 +24574,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int dominantIndex(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def dominantIndex(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def dominantIndex(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int dominantIndex(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar dominantIndex = function(nums) {\n    \n};",
       "Go": "func dominantIndex(nums []int) int {\n    \n}"
@@ -24609,7 +24609,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string shortestCompletingWord(string licensePlate, vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestCompletingWord(self, licensePlate: str, words: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestCompletingWord(self, licensePlate: str, words: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String shortestCompletingWord(String licensePlate, String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} licensePlate\n * @param {string[]} words\n * @return {string}\n */\nvar shortestCompletingWord = function(licensePlate, words) {\n    \n};",
       "Go": "func shortestCompletingWord(licensePlate string, words []string) string {\n    \n}"
@@ -24651,7 +24651,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int containVirus(vector<vector<int>>& isInfected) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def containVirus(self, isInfected: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def containVirus(self, isInfected: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int containVirus(int[][] isInfected) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} isInfected\n * @return {number}\n */\nvar containVirus = function(isInfected) {\n    \n};",
       "Go": "func containVirus(isInfected [][]int) int {\n    \n}"
@@ -24735,7 +24735,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int openLock(vector<string>& deadends, string target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def openLock(self, deadends: List[str], target: str) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def openLock(self, deadends: List[str], target: str) -> int:\n        ",
       "Java": "class Solution {\n    public int openLock(String[] deadends, String target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} deadends\n * @param {string} target\n * @return {number}\n */\nvar openLock = function(deadends, target) {\n    \n};",
       "Go": "func openLock(deadends []string, target string) int {\n    \n}"
@@ -24859,7 +24859,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool pyramidTransition(string bottom, vector<string>& allowed) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def pyramidTransition(self, bottom: str, allowed: List[str]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def pyramidTransition(self, bottom: str, allowed: List[str]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean pyramidTransition(String bottom, List<String> allowed) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} bottom\n * @param {string[]} allowed\n * @return {boolean}\n */\nvar pyramidTransition = function(bottom, allowed) {\n    \n};",
       "Go": "func pyramidTransition(bottom string, allowed []string) bool {\n    \n}"
@@ -24899,7 +24899,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int intersectionSizeTwo(vector<vector<int>>& intervals) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def intersectionSizeTwo(self, intervals: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def intersectionSizeTwo(self, intervals: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int intersectionSizeTwo(int[][] intervals) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} intervals\n * @return {number}\n */\nvar intersectionSizeTwo = function(intervals) {\n    \n};",
       "Go": "func intersectionSizeTwo(intervals [][]int) int {\n    \n}"
@@ -25065,7 +25065,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> partitionLabels(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def partitionLabels(self, s: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def partitionLabels(self, s: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> partitionLabels(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {number[]}\n */\nvar partitionLabels = function(s) {\n    \n};",
       "Go": "func partitionLabels(s string) []int {\n    \n}"
@@ -25099,7 +25099,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int orderOfLargestPlusSign(int n, vector<vector<int>>& mines) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def orderOfLargestPlusSign(self, n: int, mines: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def orderOfLargestPlusSign(self, n: int, mines: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int orderOfLargestPlusSign(int n, int[][] mines) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} mines\n * @return {number}\n */\nvar orderOfLargestPlusSign = function(n, mines) {\n    \n};",
       "Go": "func orderOfLargestPlusSign(n int, mines [][]int) int {\n    \n}"
@@ -25136,7 +25136,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minSwapsCouples(vector<int>& row) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minSwapsCouples(self, row: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minSwapsCouples(self, row: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minSwapsCouples(int[] row) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} row\n * @return {number}\n */\nvar minSwapsCouples = function(row) {\n    \n};",
       "Go": "func minSwapsCouples(row []int) int {\n    \n}"
@@ -25168,7 +25168,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isToeplitzMatrix(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isToeplitzMatrix(self, matrix: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isToeplitzMatrix(self, matrix: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isToeplitzMatrix(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {boolean}\n */\nvar isToeplitzMatrix = function(matrix) {\n    \n};",
       "Go": "func isToeplitzMatrix(matrix [][]int) bool {\n    \n}"
@@ -25239,7 +25239,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxChunksToSorted(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxChunksToSorted(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxChunksToSorted(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxChunksToSorted(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar maxChunksToSorted = function(arr) {\n    \n};",
       "Go": "func maxChunksToSorted(arr []int) int {\n    \n}"
@@ -25274,7 +25274,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxChunksToSorted(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxChunksToSorted(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxChunksToSorted(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxChunksToSorted(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar maxChunksToSorted = function(arr) {\n    \n};",
       "Go": "func maxChunksToSorted(arr []int) int {\n    \n}"
@@ -25313,7 +25313,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> basicCalculatorIV(string expression, vector<string>& evalvars, vector<int>& evalints) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def basicCalculatorIV(self, expression: str, evalvars: List[str], evalints: List[int]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def basicCalculatorIV(self, expression: str, evalvars: List[str], evalints: List[int]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> basicCalculatorIV(String expression, String[] evalvars, int[] evalints) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} expression\n * @param {string[]} evalvars\n * @param {number[]} evalints\n * @return {string[]}\n */\nvar basicCalculatorIV = function(expression, evalvars, evalints) {\n    \n};",
       "Go": "func basicCalculatorIV(expression string, evalvars []string, evalints []int) []string {\n    \n}"
@@ -25410,7 +25410,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int slidingPuzzle(vector<vector<int>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def slidingPuzzle(self, board: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def slidingPuzzle(self, board: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int slidingPuzzle(int[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} board\n * @return {number}\n */\nvar slidingPuzzle = function(board) {\n    \n};",
       "Go": "func slidingPuzzle(board [][]int) int {\n    \n}"
@@ -25466,7 +25466,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isIdealPermutation(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isIdealPermutation(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isIdealPermutation(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isIdealPermutation(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar isIdealPermutation = function(nums) {\n    \n};",
       "Go": "func isIdealPermutation(nums []int) bool {\n    \n}"
@@ -25559,7 +25559,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int swimInWater(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def swimInWater(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def swimInWater(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int swimInWater(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar swimInWater = function(grid) {\n    \n};",
       "Go": "func swimInWater(grid [][]int) int {\n    \n}"
@@ -25666,7 +25666,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numRabbits(vector<int>& answers) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numRabbits(self, answers: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numRabbits(self, answers: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numRabbits(int[] answers) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} answers\n * @return {number}\n */\nvar numRabbits = function(answers) {\n    \n};",
       "Go": "func numRabbits(answers []int) int {\n    \n}"
@@ -25707,7 +25707,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int movesToChessboard(vector<vector<int>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def movesToChessboard(self, board: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def movesToChessboard(self, board: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int movesToChessboard(int[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} board\n * @return {number}\n */\nvar movesToChessboard = function(board) {\n    \n};",
       "Go": "func movesToChessboard(board [][]int) int {\n    \n}"
@@ -25742,7 +25742,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int minDiffInBST(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def minDiffInBST(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def minDiffInBST(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int minDiffInBST(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar minDiffInBST = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc minDiffInBST(root *TreeNode) int {\n    \n}"
@@ -25775,7 +25775,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> letterCasePermutation(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def letterCasePermutation(self, s: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def letterCasePermutation(self, s: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> letterCasePermutation(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {string[]}\n */\nvar letterCasePermutation = function(s) {\n    \n};",
       "Go": "func letterCasePermutation(s string) []string {\n    \n}"
@@ -25811,7 +25811,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isBipartite(vector<vector<int>>& graph) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isBipartite(self, graph: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isBipartite(self, graph: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isBipartite(int[][] graph) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} graph\n * @return {boolean}\n */\nvar isBipartite = function(graph) {\n    \n};",
       "Go": "func isBipartite(graph [][]int) bool {\n    \n}"
@@ -25847,7 +25847,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> kthSmallestPrimeFraction(vector<int>& arr, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def kthSmallestPrimeFraction(self, arr: List[int], k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def kthSmallestPrimeFraction(self, arr: List[int], k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] kthSmallestPrimeFraction(int[] arr, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} k\n * @return {number[]}\n */\nvar kthSmallestPrimeFraction = function(arr, k) {\n    \n};",
       "Go": "func kthSmallestPrimeFraction(arr []int, k int) []int {\n    \n}"
@@ -25887,7 +25887,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findCheapestPrice(self, n: int, flights: List[List[int]], src: int, dst: int, k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findCheapestPrice(self, n: int, flights: List[List[int]], src: int, dst: int, k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findCheapestPrice(int n, int[][] flights, int src, int dst, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} flights\n * @param {number} src\n * @param {number} dst\n * @param {number} k\n * @return {number}\n */\nvar findCheapestPrice = function(n, flights, src, dst, k) {\n    \n};",
       "Go": "func findCheapestPrice(n int, flights [][]int, src int, dst int, k int) int {\n    \n}"
@@ -25963,7 +25963,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool escapeGhosts(vector<vector<int>>& ghosts, vector<int>& target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def escapeGhosts(self, ghosts: List[List[int]], target: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def escapeGhosts(self, ghosts: List[List[int]], target: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean escapeGhosts(int[][] ghosts, int[] target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} ghosts\n * @param {number[]} target\n * @return {boolean}\n */\nvar escapeGhosts = function(ghosts, target) {\n    \n};",
       "Go": "func escapeGhosts(ghosts [][]int, target []int) bool {\n    \n}"
@@ -26068,7 +26068,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numMatchingSubseq(string s, vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numMatchingSubseq(self, s: str, words: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numMatchingSubseq(self, s: str, words: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int numMatchingSubseq(String s, String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {string[]} words\n * @return {number}\n */\nvar numMatchingSubseq = function(s, words) {\n    \n};",
       "Go": "func numMatchingSubseq(s string, words []string) int {\n    \n}"
@@ -26144,7 +26144,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool validTicTacToe(vector<string>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def validTicTacToe(self, board: List[str]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def validTicTacToe(self, board: List[str]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean validTicTacToe(String[] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} board\n * @return {boolean}\n */\nvar validTicTacToe = function(board) {\n    \n};",
       "Go": "func validTicTacToe(board []string) bool {\n    \n}"
@@ -26177,7 +26177,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numSubarrayBoundedMax(vector<int>& nums, int left, int right) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSubarrayBoundedMax(self, nums: List[int], left: int, right: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSubarrayBoundedMax(self, nums: List[int], left: int, right: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numSubarrayBoundedMax(int[] nums, int left, int right) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} left\n * @param {number} right\n * @return {number}\n */\nvar numSubarrayBoundedMax = function(nums, left, right) {\n    \n};",
       "Go": "func numSubarrayBoundedMax(nums []int, left int, right int) int {\n    \n}"
@@ -26244,7 +26244,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> allPathsSourceTarget(vector<vector<int>>& graph) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def allPathsSourceTarget(self, graph: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def allPathsSourceTarget(self, graph: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> allPathsSourceTarget(int[][] graph) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} graph\n * @return {number[][]}\n */\nvar allPathsSourceTarget = function(graph) {\n    \n};",
       "Go": "func allPathsSourceTarget(graph [][]int) [][]int {\n    \n}"
@@ -26278,7 +26278,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int bestRotation(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def bestRotation(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def bestRotation(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int bestRotation(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar bestRotation = function(nums) {\n    \n};",
       "Go": "func bestRotation(nums []int) int {\n    \n}"
@@ -26369,7 +26369,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minSwap(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minSwap(self, nums1: List[int], nums2: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minSwap(self, nums1: List[int], nums2: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minSwap(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number}\n */\nvar minSwap = function(nums1, nums2) {\n    \n};",
       "Go": "func minSwap(nums1 []int, nums2 []int) int {\n    \n}"
@@ -26404,7 +26404,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> eventualSafeNodes(vector<vector<int>>& graph) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def eventualSafeNodes(self, graph: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def eventualSafeNodes(self, graph: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> eventualSafeNodes(int[][] graph) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} graph\n * @return {number[]}\n */\nvar eventualSafeNodes = function(graph) {\n    \n};",
       "Go": "func eventualSafeNodes(graph [][]int) []int {\n    \n}"
@@ -26439,7 +26439,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> hitBricks(vector<vector<int>>& grid, vector<vector<int>>& hits) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def hitBricks(self, grid: List[List[int]], hits: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def hitBricks(self, grid: List[List[int]], hits: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] hitBricks(int[][] grid, int[][] hits) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @param {number[][]} hits\n * @return {number[]}\n */\nvar hitBricks = function(grid, hits) {\n    \n};",
       "Go": "func hitBricks(grid [][]int, hits [][]int) []int {\n    \n}"
@@ -26477,7 +26477,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int uniqueMorseRepresentations(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def uniqueMorseRepresentations(self, words: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def uniqueMorseRepresentations(self, words: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int uniqueMorseRepresentations(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {number}\n */\nvar uniqueMorseRepresentations = function(words) {\n    \n};",
       "Go": "func uniqueMorseRepresentations(words []string) int {\n    \n}"
@@ -26513,7 +26513,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool splitArraySameAverage(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def splitArraySameAverage(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def splitArraySameAverage(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean splitArraySameAverage(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar splitArraySameAverage = function(nums) {\n    \n};",
       "Go": "func splitArraySameAverage(nums []int) bool {\n    \n}"
@@ -26547,7 +26547,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> numberOfLines(vector<int>& widths, string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numberOfLines(self, widths: List[int], s: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numberOfLines(self, widths: List[int], s: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] numberOfLines(int[] widths, String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} widths\n * @param {string} s\n * @return {number[]}\n */\nvar numberOfLines = function(widths, s) {\n    \n};",
       "Go": "func numberOfLines(widths []int, s string) []int {\n    \n}"
@@ -26582,7 +26582,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxIncreaseKeepingSkyline(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxIncreaseKeepingSkyline(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxIncreaseKeepingSkyline(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxIncreaseKeepingSkyline(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar maxIncreaseKeepingSkyline = function(grid) {\n    \n};",
       "Go": "func maxIncreaseKeepingSkyline(grid [][]int) int {\n    \n}"
@@ -26648,7 +26648,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int expressiveWords(string s, vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def expressiveWords(self, s: str, words: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def expressiveWords(self, s: str, words: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int expressiveWords(String s, String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {string[]} words\n * @return {number}\n */\nvar expressiveWords = function(s, words) {\n    \n};",
       "Go": "func expressiveWords(s string, words []string) int {\n    \n}"
@@ -26687,7 +26687,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool xorGame(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def xorGame(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def xorGame(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean xorGame(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar xorGame = function(nums) {\n    \n};",
       "Go": "func xorGame(nums []int) bool {\n    \n}"
@@ -26723,7 +26723,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> subdomainVisits(vector<string>& cpdomains) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def subdomainVisits(self, cpdomains: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def subdomainVisits(self, cpdomains: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> subdomainVisits(String[] cpdomains) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} cpdomains\n * @return {string[]}\n */\nvar subdomainVisits = function(cpdomains) {\n    \n};",
       "Go": "func subdomainVisits(cpdomains []string) []string {\n    \n}"
@@ -26757,7 +26757,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    double largestTriangleArea(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestTriangleArea(self, points: List[List[int]]) -> float:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestTriangleArea(self, points: List[List[int]]) -> float:\n        ",
       "Java": "class Solution {\n    public double largestTriangleArea(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {number}\n */\nvar largestTriangleArea = function(points) {\n    \n};",
       "Go": "func largestTriangleArea(points [][]int) float64 {\n    \n}"
@@ -26790,7 +26790,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    double largestSumOfAverages(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestSumOfAverages(self, nums: List[int], k: int) -> float:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestSumOfAverages(self, nums: List[int], k: int) -> float:\n        ",
       "Java": "class Solution {\n    public double largestSumOfAverages(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar largestSumOfAverages = function(nums, k) {\n    \n};",
       "Go": "func largestSumOfAverages(nums []int, k int) float64 {\n    \n}"
@@ -26827,7 +26827,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* pruneTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def pruneTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def pruneTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode pruneTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar pruneTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc pruneTree(root *TreeNode) *TreeNode {\n    \n}"
@@ -26861,7 +26861,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numBusesToDestination(vector<vector<int>>& routes, int source, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numBusesToDestination(self, routes: List[List[int]], source: int, target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numBusesToDestination(self, routes: List[List[int]], source: int, target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numBusesToDestination(int[][] routes, int source, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} routes\n * @param {number} source\n * @param {number} target\n * @return {number}\n */\nvar numBusesToDestination = function(routes, source, target) {\n    \n};",
       "Go": "func numBusesToDestination(routes [][]int, source int, target int) int {\n    \n}"
@@ -26899,7 +26899,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> ambiguousCoordinates(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def ambiguousCoordinates(self, s: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def ambiguousCoordinates(self, s: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> ambiguousCoordinates(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {string[]}\n */\nvar ambiguousCoordinates = function(s) {\n    \n};",
       "Go": "func ambiguousCoordinates(s string) []string {\n    \n}"
@@ -26934,7 +26934,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    int numComponents(ListNode* head, vector<int>& nums) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def numComponents(self, head: Optional[ListNode], nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def numComponents(self, head: Optional[ListNode], nums: List[int]) -> int:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public int numComponents(ListNode head, int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {number[]} nums\n * @return {number}\n */\nvar numComponents = function(head, nums) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc numComponents(head *ListNode, nums []int) int {\n    \n}"
@@ -26999,7 +26999,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string mostCommonWord(string paragraph, vector<string>& banned) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def mostCommonWord(self, paragraph: str, banned: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def mostCommonWord(self, paragraph: str, banned: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String mostCommonWord(String paragraph, String[] banned) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} paragraph\n * @param {string[]} banned\n * @return {string}\n */\nvar mostCommonWord = function(paragraph, banned) {\n    \n};",
       "Go": "func mostCommonWord(paragraph string, banned []string) string {\n    \n}"
@@ -27035,7 +27035,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minimumLengthEncoding(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minimumLengthEncoding(self, words: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minimumLengthEncoding(self, words: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int minimumLengthEncoding(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {number}\n */\nvar minimumLengthEncoding = function(words) {\n    \n};",
       "Go": "func minimumLengthEncoding(words []string) int {\n    \n}"
@@ -27069,7 +27069,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> shortestToChar(string s, char c) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestToChar(self, s: str, c: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestToChar(self, s: str, c: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] shortestToChar(String s, char c) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {character} c\n * @return {number[]}\n */\nvar shortestToChar = function(s, c) {\n    \n};",
       "Go": "func shortestToChar(s string, c byte) []int {\n    \n}"
@@ -27101,7 +27101,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int flipgame(vector<int>& fronts, vector<int>& backs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def flipgame(self, fronts: List[int], backs: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def flipgame(self, fronts: List[int], backs: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int flipgame(int[] fronts, int[] backs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} fronts\n * @param {number[]} backs\n * @return {number}\n */\nvar flipgame = function(fronts, backs) {\n    \n};",
       "Go": "func flipgame(fronts []int, backs []int) int {\n    \n}"
@@ -27137,7 +27137,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numFactoredBinaryTrees(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numFactoredBinaryTrees(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numFactoredBinaryTrees(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numFactoredBinaryTrees(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar numFactoredBinaryTrees = function(arr) {\n    \n};",
       "Go": "func numFactoredBinaryTrees(arr []int) int {\n    \n}"
@@ -27209,7 +27209,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numFriendRequests(vector<int>& ages) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numFriendRequests(self, ages: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numFriendRequests(self, ages: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numFriendRequests(int[] ages) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} ages\n * @return {number}\n */\nvar numFriendRequests = function(ages) {\n    \n};",
       "Go": "func numFriendRequests(ages []int) int {\n    \n}"
@@ -27245,7 +27245,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxProfitAssignment(vector<int>& difficulty, vector<int>& profit, vector<int>& worker) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxProfitAssignment(self, difficulty: List[int], profit: List[int], worker: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxProfitAssignment(self, difficulty: List[int], profit: List[int], worker: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxProfitAssignment(int[] difficulty, int[] profit, int[] worker) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} difficulty\n * @param {number[]} profit\n * @param {number[]} worker\n * @return {number}\n */\nvar maxProfitAssignment = function(difficulty, profit, worker) {\n    \n};",
       "Go": "func maxProfitAssignment(difficulty []int, profit []int, worker []int) int {\n    \n}"
@@ -27287,7 +27287,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largestIsland(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestIsland(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestIsland(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int largestIsland(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar largestIsland = function(grid) {\n    \n};",
       "Go": "func largestIsland(grid [][]int) int {\n    \n}"
@@ -27403,7 +27403,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> largeGroupPositions(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largeGroupPositions(self, s: str) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largeGroupPositions(self, s: str) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> largeGroupPositions(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {number[][]}\n */\nvar largeGroupPositions = function(s) {\n    \n};",
       "Go": "func largeGroupPositions(s string) [][]int {\n    \n}"
@@ -27478,7 +27478,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> flipAndInvertImage(vector<vector<int>>& image) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def flipAndInvertImage(self, image: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def flipAndInvertImage(self, image: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] flipAndInvertImage(int[][] image) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} image\n * @return {number[][]}\n */\nvar flipAndInvertImage = function(image) {\n    \n};",
       "Go": "func flipAndInvertImage(image [][]int) [][]int {\n    \n}"
@@ -27512,7 +27512,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string findReplaceString(string s, vector<int>& indices, vector<string>& sources, vector<string>& targets) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findReplaceString(self, s: str, indices: List[int], sources: List[str], targets: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findReplaceString(self, s: str, indices: List[int], sources: List[str], targets: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String findReplaceString(String s, int[] indices, String[] sources, String[] targets) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {number[]} indices\n * @param {string[]} sources\n * @param {string[]} targets\n * @return {string}\n */\nvar findReplaceString = function(s, indices, sources, targets) {\n    \n};",
       "Go": "func findReplaceString(s string, indices []int, sources []string, targets []string) string {\n    \n}"
@@ -27551,7 +27551,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sumOfDistancesInTree(int n, vector<vector<int>>& edges) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sumOfDistancesInTree(self, n: int, edges: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sumOfDistancesInTree(self, n: int, edges: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sumOfDistancesInTree(int n, int[][] edges) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} edges\n * @return {number[]}\n */\nvar sumOfDistancesInTree = function(n, edges) {\n    \n};",
       "Go": "func sumOfDistancesInTree(n int, edges [][]int) []int {\n    \n}"
@@ -27588,7 +27588,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largestOverlap(vector<vector<int>>& img1, vector<vector<int>>& img2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestOverlap(self, img1: List[List[int]], img2: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestOverlap(self, img1: List[List[int]], img2: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int largestOverlap(int[][] img1, int[][] img2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} img1\n * @param {number[][]} img2\n * @return {number}\n */\nvar largestOverlap = function(img1, img2) {\n    \n};",
       "Go": "func largestOverlap(img1 [][]int, img2 [][]int) int {\n    \n}"
@@ -27624,7 +27624,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isRectangleOverlap(vector<int>& rec1, vector<int>& rec2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isRectangleOverlap(self, rec1: List[int], rec2: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isRectangleOverlap(self, rec1: List[int], rec2: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isRectangleOverlap(int[] rec1, int[] rec2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} rec1\n * @param {number[]} rec2\n * @return {boolean}\n */\nvar isRectangleOverlap = function(rec1, rec2) {\n    \n};",
       "Go": "func isRectangleOverlap(rec1 []int, rec2 []int) bool {\n    \n}"
@@ -27734,7 +27734,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numSimilarGroups(vector<string>& strs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSimilarGroups(self, strs: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSimilarGroups(self, strs: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int numSimilarGroups(String[] strs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @return {number}\n */\nvar numSimilarGroups = function(strs) {\n    \n};",
       "Go": "func numSimilarGroups(strs []string) int {\n    \n}"
@@ -27768,7 +27768,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numMagicSquaresInside(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numMagicSquaresInside(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numMagicSquaresInside(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int numMagicSquaresInside(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar numMagicSquaresInside = function(grid) {\n    \n};",
       "Go": "func numMagicSquaresInside(grid [][]int) int {\n    \n}"
@@ -27802,7 +27802,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canVisitAllRooms(vector<vector<int>>& rooms) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canVisitAllRooms(self, rooms: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canVisitAllRooms(self, rooms: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canVisitAllRooms(List<List<Integer>> rooms) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} rooms\n * @return {boolean}\n */\nvar canVisitAllRooms = function(rooms) {\n    \n};",
       "Go": "func canVisitAllRooms(rooms [][]int) bool {\n    \n}"
@@ -27841,7 +27841,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> splitIntoFibonacci(string num) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def splitIntoFibonacci(self, num: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def splitIntoFibonacci(self, num: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> splitIntoFibonacci(String num) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} num\n * @return {number[]}\n */\nvar splitIntoFibonacci = function(num) {\n    \n};",
       "Go": "func splitIntoFibonacci(num string) []int {\n    \n}"
@@ -27877,7 +27877,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * // This is the Master's API interface.\n * // You should not implement it, or speculate about its implementation\n * class Master {\n *   public:\n *     int guess(string word);\n * };\n */\nclass Solution {\npublic:\n    void findSecretWord(vector<string>& words, Master& master) {\n        \n    }\n};",
-      "Python": "# \"\"\"\n# This is Master's API interface.\n# You should not implement it, or speculate about its implementation\n# \"\"\"\n# class Master:\n#     def guess(self, word: str) -> int:\n\nclass Solution:\n    def findSecretWord(self, words: List[str], master: 'Master') -> None:\n        ",
+      "Python": "from typing import List, Optional\n# \"\"\"\n# This is Master's API interface.\n# You should not implement it, or speculate about its implementation\n# \"\"\"\n# class Master:\n#     def guess(self, word: str) -> int:\n\nclass Solution:\n    def findSecretWord(self, words: List[str], master: 'Master') -> None:\n        ",
       "Java": "/**\n * // This is the Master's API interface.\n * // You should not implement it, or speculate about its implementation\n * interface Master {\n *     public int guess(String word) {}\n * }\n */\nclass Solution {\n    public void findSecretWord(String[] words, Master master) {\n        \n    }\n}",
       "JavaScript": "/**\n * // This is the master's API interface.\n * // You should not implement it, or speculate about its implementation\n * function Master() {\n *\n *     @param {string} word\n *     @return {integer}\n *     this.guess = function(word) {\n *         ...\n *     };\n * };\n */\n/**\n * @param {string[]} words\n * @param {Master} master\n * @return {void}\n */\nvar findSecretWord = function(words, master) {\n    \n};",
       "Go": "/**\n * // This is the Master's API interface.\n * // You should not implement it, or speculate about its implementation\n * type Master struct {\n * }\n *\n * func (this *Master) Guess(word string) int {}\n */\nfunc findSecretWord(words []string, master *Master) {\n    \n}"
@@ -27954,7 +27954,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestMountain(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestMountain(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestMountain(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int longestMountain(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar longestMountain = function(arr) {\n    \n};",
       "Go": "func longestMountain(arr []int) int {\n    \n}"
@@ -27990,7 +27990,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isNStraightHand(vector<int>& hand, int groupSize) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isNStraightHand(self, hand: List[int], groupSize: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isNStraightHand(self, hand: List[int], groupSize: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isNStraightHand(int[] hand, int groupSize) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} hand\n * @param {number} groupSize\n * @return {boolean}\n */\nvar isNStraightHand = function(hand, groupSize) {\n    \n};",
       "Go": "func isNStraightHand(hand []int, groupSize int) bool {\n    \n}"
@@ -28027,7 +28027,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shortestPathLength(vector<vector<int>>& graph) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestPathLength(self, graph: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestPathLength(self, graph: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int shortestPathLength(int[][] graph) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} graph\n * @return {number}\n */\nvar shortestPathLength = function(graph) {\n    \n};",
       "Go": "func shortestPathLength(graph [][]int) int {\n    \n}"
@@ -28061,7 +28061,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string shiftingLetters(string s, vector<int>& shifts) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shiftingLetters(self, s: str, shifts: List[int]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shiftingLetters(self, s: str, shifts: List[int]) -> str:\n        ",
       "Java": "class Solution {\n    public String shiftingLetters(String s, int[] shifts) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {number[]} shifts\n * @return {string}\n */\nvar shiftingLetters = function(s, shifts) {\n    \n};",
       "Go": "func shiftingLetters(s string, shifts []int) string {\n    \n}"
@@ -28096,7 +28096,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxDistToClosest(vector<int>& seats) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxDistToClosest(self, seats: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxDistToClosest(self, seats: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxDistToClosest(int[] seats) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} seats\n * @return {number}\n */\nvar maxDistToClosest = function(seats) {\n    \n};",
       "Go": "func maxDistToClosest(seats []int) int {\n    \n}"
@@ -28132,7 +28132,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int rectangleArea(vector<vector<int>>& rectangles) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def rectangleArea(self, rectangles: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def rectangleArea(self, rectangles: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int rectangleArea(int[][] rectangles) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} rectangles\n * @return {number}\n */\nvar rectangleArea = function(rectangles) {\n    \n};",
       "Go": "func rectangleArea(rectangles [][]int) int {\n    \n}"
@@ -28166,7 +28166,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> loudAndRich(vector<vector<int>>& richer, vector<int>& quiet) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def loudAndRich(self, richer: List[List[int]], quiet: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def loudAndRich(self, richer: List[List[int]], quiet: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] loudAndRich(int[][] richer, int[] quiet) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} richer\n * @param {number[]} quiet\n * @return {number[]}\n */\nvar loudAndRich = function(richer, quiet) {\n    \n};",
       "Go": "func loudAndRich(richer [][]int, quiet []int) []int {\n    \n}"
@@ -28202,7 +28202,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int peakIndexInMountainArray(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def peakIndexInMountainArray(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def peakIndexInMountainArray(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int peakIndexInMountainArray(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar peakIndexInMountainArray = function(arr) {\n    \n};",
       "Go": "func peakIndexInMountainArray(arr []int) int {\n    \n}"
@@ -28240,7 +28240,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int carFleet(int target, vector<int>& position, vector<int>& speed) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def carFleet(self, target: int, position: List[int], speed: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def carFleet(self, target: int, position: List[int], speed: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int carFleet(int target, int[] position, int[] speed) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} target\n * @param {number[]} position\n * @param {number[]} speed\n * @return {number}\n */\nvar carFleet = function(target, position, speed) {\n    \n};",
       "Go": "func carFleet(target int, position []int, speed []int) int {\n    \n}"
@@ -28376,7 +28376,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    double mincostToHireWorkers(vector<int>& quality, vector<int>& wage, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def mincostToHireWorkers(self, quality: List[int], wage: List[int], k: int) -> float:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def mincostToHireWorkers(self, quality: List[int], wage: List[int], k: int) -> float:\n        ",
       "Java": "class Solution {\n    public double mincostToHireWorkers(int[] quality, int[] wage, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} quality\n * @param {number[]} wage\n * @param {number} k\n * @return {number}\n */\nvar mincostToHireWorkers = function(quality, wage, k) {\n    \n};",
       "Go": "func mincostToHireWorkers(quality []int, wage []int, k int) float64 {\n    \n}"
@@ -28481,7 +28481,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool lemonadeChange(vector<int>& bills) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def lemonadeChange(self, bills: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def lemonadeChange(self, bills: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean lemonadeChange(int[] bills) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} bills\n * @return {boolean}\n */\nvar lemonadeChange = function(bills) {\n    \n};",
       "Go": "func lemonadeChange(bills []int) bool {\n    \n}"
@@ -28516,7 +28516,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int matrixScore(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def matrixScore(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def matrixScore(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int matrixScore(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar matrixScore = function(grid) {\n    \n};",
       "Go": "func matrixScore(grid [][]int) int {\n    \n}"
@@ -28557,7 +28557,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shortestSubarray(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestSubarray(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestSubarray(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int shortestSubarray(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar shortestSubarray = function(nums, k) {\n    \n};",
       "Go": "func shortestSubarray(nums []int, k int) int {\n    \n}"
@@ -28593,7 +28593,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode(int x) : val(x), left(NULL), right(NULL) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> distanceK(TreeNode* root, TreeNode* target, int k) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.left = None\n#         self.right = None\n\nclass Solution:\n    def distanceK(self, root: TreeNode, target: TreeNode, k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, x):\n#         self.val = x\n#         self.left = None\n#         self.right = None\n\nclass Solution:\n    def distanceK(self, root: TreeNode, target: TreeNode, k: int) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode(int x) { val = x; }\n * }\n */\nclass Solution {\n    public List<Integer> distanceK(TreeNode root, TreeNode target, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val) {\n *     this.val = val;\n *     this.left = this.right = null;\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {TreeNode} target\n * @param {number} k\n * @return {number[]}\n */\nvar distanceK = function(root, target, k) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc distanceK(root *TreeNode, target *TreeNode, k int) []int {\n    \n}"
@@ -28632,7 +28632,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shortestPathAllKeys(vector<string>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestPathAllKeys(self, grid: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestPathAllKeys(self, grid: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int shortestPathAllKeys(String[] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} grid\n * @return {number}\n */\nvar shortestPathAllKeys = function(grid) {\n    \n};",
       "Go": "func shortestPathAllKeys(grid []string) int {\n    \n}"
@@ -28674,7 +28674,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* subtreeWithAllDeepest(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def subtreeWithAllDeepest(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def subtreeWithAllDeepest(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode subtreeWithAllDeepest(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar subtreeWithAllDeepest = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc subtreeWithAllDeepest(root *TreeNode) *TreeNode {\n    \n}"
@@ -28743,7 +28743,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> transpose(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def transpose(self, matrix: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def transpose(self, matrix: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] transpose(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {number[][]}\n */\nvar transpose = function(matrix) {\n    \n};",
       "Go": "func transpose(matrix [][]int) [][]int {\n    \n}"
@@ -28850,7 +28850,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> advantageCount(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def advantageCount(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def advantageCount(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] advantageCount(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number[]}\n */\nvar advantageCount = function(nums1, nums2) {\n    \n};",
       "Go": "func advantageCount(nums1 []int, nums2 []int) []int {\n    \n}"
@@ -28891,7 +28891,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minRefuelStops(int target, int startFuel, vector<vector<int>>& stations) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minRefuelStops(self, target: int, startFuel: int, stations: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minRefuelStops(self, target: int, startFuel: int, stations: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minRefuelStops(int target, int startFuel, int[][] stations) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} target\n * @param {number} startFuel\n * @param {number[][]} stations\n * @return {number}\n */\nvar minRefuelStops = function(target, startFuel, stations) {\n    \n};",
       "Go": "func minRefuelStops(target int, startFuel int, stations [][]int) int {\n    \n}"
@@ -28924,7 +28924,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool leafSimilar(TreeNode* root1, TreeNode* root2) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def leafSimilar(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def leafSimilar(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean leafSimilar(TreeNode root1, TreeNode root2) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root1\n * @param {TreeNode} root2\n * @return {boolean}\n */\nvar leafSimilar = function(root1, root2) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc leafSimilar(root1 *TreeNode, root2 *TreeNode) bool {\n    \n}"
@@ -28959,7 +28959,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int lenLongestFibSubseq(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def lenLongestFibSubseq(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def lenLongestFibSubseq(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int lenLongestFibSubseq(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar lenLongestFibSubseq = function(arr) {\n    \n};",
       "Go": "func lenLongestFibSubseq(arr []int) int {\n    \n}"
@@ -28996,7 +28996,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int robotSim(vector<int>& commands, vector<vector<int>>& obstacles) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def robotSim(self, commands: List[int], obstacles: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def robotSim(self, commands: List[int], obstacles: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int robotSim(int[] commands, int[][] obstacles) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} commands\n * @param {number[][]} obstacles\n * @return {number}\n */\nvar robotSim = function(commands, obstacles) {\n    \n};",
       "Go": "func robotSim(commands []int, obstacles [][]int) int {\n    \n}"
@@ -29032,7 +29032,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minEatingSpeed(vector<int>& piles, int h) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minEatingSpeed(self, piles: List[int], h: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minEatingSpeed(self, piles: List[int], h: int) -> int:\n        ",
       "Java": "class Solution {\n    public int minEatingSpeed(int[] piles, int h) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} piles\n * @param {number} h\n * @return {number}\n */\nvar minEatingSpeed = function(piles, h) {\n    \n};",
       "Go": "func minEatingSpeed(piles []int, h int) int {\n    \n}"
@@ -29066,7 +29066,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* middleNode(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def middleNode(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def middleNode(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode middleNode(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar middleNode = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc middleNode(head *ListNode) *ListNode {\n    \n}"
@@ -29100,7 +29100,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool stoneGame(vector<int>& piles) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def stoneGame(self, piles: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def stoneGame(self, piles: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean stoneGame(int[] piles) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} piles\n * @return {boolean}\n */\nvar stoneGame = function(piles) {\n    \n};",
       "Go": "func stoneGame(piles []int) bool {\n    \n}"
@@ -29166,7 +29166,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int profitableSchemes(int n, int minProfit, vector<int>& group, vector<int>& profit) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def profitableSchemes(self, n: int, minProfit: int, group: List[int], profit: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def profitableSchemes(self, n: int, minProfit: int, group: List[int], profit: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int profitableSchemes(int n, int minProfit, int[] group, int[] profit) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number} minProfit\n * @param {number[]} group\n * @param {number[]} profit\n * @return {number}\n */\nvar profitableSchemes = function(n, minProfit, group, profit) {\n    \n};",
       "Go": "func profitableSchemes(n int, minProfit int, group []int, profit []int) int {\n    \n}"
@@ -29246,7 +29246,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numRescueBoats(vector<int>& people, int limit) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numRescueBoats(self, people: List[int], limit: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numRescueBoats(self, people: List[int], limit: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numRescueBoats(int[] people, int limit) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} people\n * @param {number} limit\n * @return {number}\n */\nvar numRescueBoats = function(people, limit) {\n    \n};",
       "Go": "func numRescueBoats(people []int, limit int) int {\n    \n}"
@@ -29285,7 +29285,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int reachableNodes(vector<vector<int>>& edges, int maxMoves, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def reachableNodes(self, edges: List[List[int]], maxMoves: int, n: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def reachableNodes(self, edges: List[List[int]], maxMoves: int, n: int) -> int:\n        ",
       "Java": "class Solution {\n    public int reachableNodes(int[][] edges, int maxMoves, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} edges\n * @param {number} maxMoves\n * @param {number} n\n * @return {number}\n */\nvar reachableNodes = function(edges, maxMoves, n) {\n    \n};",
       "Go": "func reachableNodes(edges [][]int, maxMoves int, n int) int {\n    \n}"
@@ -29324,7 +29324,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int projectionArea(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def projectionArea(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def projectionArea(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int projectionArea(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar projectionArea = function(grid) {\n    \n};",
       "Go": "func projectionArea(grid [][]int) int {\n    \n}"
@@ -29357,7 +29357,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> uncommonFromSentences(string s1, string s2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def uncommonFromSentences(self, s1: str, s2: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def uncommonFromSentences(self, s1: str, s2: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public String[] uncommonFromSentences(String s1, String s2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s1\n * @param {string} s2\n * @return {string[]}\n */\nvar uncommonFromSentences = function(s1, s2) {\n    \n};",
       "Go": "func uncommonFromSentences(s1 string, s2 string) []string {\n    \n}"
@@ -29390,7 +29390,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> spiralMatrixIII(int rows, int cols, int rStart, int cStart) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def spiralMatrixIII(self, rows: int, cols: int, rStart: int, cStart: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def spiralMatrixIII(self, rows: int, cols: int, rStart: int, cStart: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] spiralMatrixIII(int rows, int cols, int rStart, int cStart) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} rows\n * @param {number} cols\n * @param {number} rStart\n * @param {number} cStart\n * @return {number[][]}\n */\nvar spiralMatrixIII = function(rows, cols, rStart, cStart) {\n    \n};",
       "Go": "func spiralMatrixIII(rows int, cols int, rStart int, cStart int) [][]int {\n    \n}"
@@ -29426,7 +29426,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool possibleBipartition(int n, vector<vector<int>>& dislikes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def possibleBipartition(self, n: int, dislikes: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def possibleBipartition(self, n: int, dislikes: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean possibleBipartition(int n, int[][] dislikes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} dislikes\n * @return {boolean}\n */\nvar possibleBipartition = function(n, dislikes) {\n    \n};",
       "Go": "func possibleBipartition(n int, dislikes [][]int) bool {\n    \n}"
@@ -29501,7 +29501,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> fairCandySwap(vector<int>& aliceSizes, vector<int>& bobSizes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def fairCandySwap(self, aliceSizes: List[int], bobSizes: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def fairCandySwap(self, aliceSizes: List[int], bobSizes: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] fairCandySwap(int[] aliceSizes, int[] bobSizes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} aliceSizes\n * @param {number[]} bobSizes\n * @return {number[]}\n */\nvar fairCandySwap = function(aliceSizes, bobSizes) {\n    \n};",
       "Go": "func fairCandySwap(aliceSizes []int, bobSizes []int) []int {\n    \n}"
@@ -29536,7 +29536,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* constructFromPrePost(vector<int>& preorder, vector<int>& postorder) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def constructFromPrePost(self, preorder: List[int], postorder: List[int]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def constructFromPrePost(self, preorder: List[int], postorder: List[int]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode constructFromPrePost(int[] preorder, int[] postorder) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number[]} preorder\n * @param {number[]} postorder\n * @return {TreeNode}\n */\nvar constructFromPrePost = function(preorder, postorder) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc constructFromPrePost(preorder []int, postorder []int) *TreeNode {\n    \n}"
@@ -29570,7 +29570,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findAndReplacePattern(vector<string>& words, string pattern) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findAndReplacePattern(self, words: List[str], pattern: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findAndReplacePattern(self, words: List[str], pattern: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> findAndReplacePattern(String[] words, String pattern) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {string} pattern\n * @return {string[]}\n */\nvar findAndReplacePattern = function(words, pattern) {\n    \n};",
       "Go": "func findAndReplacePattern(words []string, pattern string) []string {\n    \n}"
@@ -29604,7 +29604,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int sumSubseqWidths(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sumSubseqWidths(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sumSubseqWidths(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int sumSubseqWidths(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar sumSubseqWidths = function(nums) {\n    \n};",
       "Go": "func sumSubseqWidths(nums []int) int {\n    \n}"
@@ -29642,7 +29642,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int surfaceArea(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def surfaceArea(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def surfaceArea(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int surfaceArea(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar surfaceArea = function(grid) {\n    \n};",
       "Go": "func surfaceArea(grid [][]int) int {\n    \n}"
@@ -29676,7 +29676,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numSpecialEquivGroups(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSpecialEquivGroups(self, words: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSpecialEquivGroups(self, words: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int numSpecialEquivGroups(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {number}\n */\nvar numSpecialEquivGroups = function(words) {\n    \n};",
       "Go": "func numSpecialEquivGroups(words []string) int {\n    \n}"
@@ -29711,7 +29711,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<TreeNode*> allPossibleFBT(int n) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def allPossibleFBT(self, n: int) -> List[Optional[TreeNode]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def allPossibleFBT(self, n: int) -> List[Optional[TreeNode]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<TreeNode> allPossibleFBT(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number} n\n * @return {TreeNode[]}\n */\nvar allPossibleFBT = function(n) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc allPossibleFBT(n int) []*TreeNode {\n    \n}"
@@ -29776,7 +29776,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isMonotonic(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isMonotonic(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isMonotonic(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isMonotonic(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar isMonotonic = function(nums) {\n    \n};",
       "Go": "func isMonotonic(nums []int) bool {\n    \n}"
@@ -29811,7 +29811,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* increasingBST(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def increasingBST(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def increasingBST(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode increasingBST(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar increasingBST = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc increasingBST(root *TreeNode) *TreeNode {\n    \n}"
@@ -29851,7 +29851,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int subarrayBitwiseORs(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def subarrayBitwiseORs(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def subarrayBitwiseORs(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int subarrayBitwiseORs(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar subarrayBitwiseORs = function(arr) {\n    \n};",
       "Go": "func subarrayBitwiseORs(arr []int) int {\n    \n}"
@@ -29914,7 +29914,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class RLEIterator {\npublic:\n    RLEIterator(vector<int>& encoding) {\n        \n    }\n    \n    int next(int n) {\n        \n    }\n};\n\n/**\n * Your RLEIterator object will be instantiated and called as such:\n * RLEIterator* obj = new RLEIterator(encoding);\n * int param_1 = obj->next(n);\n */",
-      "Python": "class RLEIterator:\n\n    def __init__(self, encoding: List[int]):\n        \n\n    def next(self, n: int) -> int:\n        \n\n\n# Your RLEIterator object will be instantiated and called as such:\n# obj = RLEIterator(encoding)\n# param_1 = obj.next(n)",
+      "Python": "from typing import List, Optional\nclass RLEIterator:\n\n    def __init__(self, encoding: List[int]):\n        \n\n    def next(self, n: int) -> int:\n        \n\n\n# Your RLEIterator object will be instantiated and called as such:\n# obj = RLEIterator(encoding)\n# param_1 = obj.next(n)",
       "Java": "class RLEIterator {\n\n    public RLEIterator(int[] encoding) {\n        \n    }\n    \n    public int next(int n) {\n        \n    }\n}\n\n/**\n * Your RLEIterator object will be instantiated and called as such:\n * RLEIterator obj = new RLEIterator(encoding);\n * int param_1 = obj.next(n);\n */",
       "JavaScript": "/**\n * @param {number[]} encoding\n */\nvar RLEIterator = function(encoding) {\n    \n};\n\n/** \n * @param {number} n\n * @return {number}\n */\nRLEIterator.prototype.next = function(n) {\n    \n};\n\n/** \n * Your RLEIterator object will be instantiated and called as such:\n * var obj = new RLEIterator(encoding)\n * var param_1 = obj.next(n)\n */",
       "Go": "type RLEIterator struct {\n    \n}\n\n\nfunc Constructor(encoding []int) RLEIterator {\n    \n}\n\n\nfunc (this *RLEIterator) Next(n int) int {\n    \n}\n\n\n/**\n * Your RLEIterator object will be instantiated and called as such:\n * obj := Constructor(encoding);\n * param_1 := obj.Next(n);\n */"
@@ -29983,7 +29983,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int atMostNGivenDigitSet(vector<string>& digits, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def atMostNGivenDigitSet(self, digits: List[str], n: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def atMostNGivenDigitSet(self, digits: List[str], n: int) -> int:\n        ",
       "Java": "class Solution {\n    public int atMostNGivenDigitSet(String[] digits, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} digits\n * @param {number} n\n * @return {number}\n */\nvar atMostNGivenDigitSet = function(digits, n) {\n    \n};",
       "Go": "func atMostNGivenDigitSet(digits []string, n int) int {\n    \n}"
@@ -30057,7 +30057,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int totalFruit(vector<int>& fruits) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def totalFruit(self, fruits: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def totalFruit(self, fruits: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int totalFruit(int[] fruits) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} fruits\n * @return {number}\n */\nvar totalFruit = function(fruits) {\n    \n};",
       "Go": "func totalFruit(fruits []int) int {\n    \n}"
@@ -30091,7 +30091,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sortArrayByParity(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sortArrayByParity(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sortArrayByParity(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sortArrayByParity(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar sortArrayByParity = function(nums) {\n    \n};",
       "Go": "func sortArrayByParity(nums []int) []int {\n    \n}"
@@ -30159,7 +30159,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int sumSubarrayMins(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sumSubarrayMins(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sumSubarrayMins(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int sumSubarrayMins(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar sumSubarrayMins = function(arr) {\n    \n};",
       "Go": "func sumSubarrayMins(arr []int) int {\n    \n}"
@@ -30198,7 +30198,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int smallestRangeI(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallestRangeI(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallestRangeI(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int smallestRangeI(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar smallestRangeI = function(nums, k) {\n    \n};",
       "Go": "func smallestRangeI(nums []int, k int) int {\n    \n}"
@@ -30231,7 +30231,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int snakesAndLadders(vector<vector<int>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def snakesAndLadders(self, board: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def snakesAndLadders(self, board: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int snakesAndLadders(int[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} board\n * @return {number}\n */\nvar snakesAndLadders = function(board) {\n    \n};",
       "Go": "func snakesAndLadders(board [][]int) int {\n    \n}"
@@ -30272,7 +30272,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int smallestRangeII(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallestRangeII(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallestRangeII(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int smallestRangeII(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar smallestRangeII = function(nums, k) {\n    \n};",
       "Go": "func smallestRangeII(nums []int, k int) int {\n    \n}"
@@ -30302,7 +30302,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class TopVotedCandidate {\npublic:\n    TopVotedCandidate(vector<int>& persons, vector<int>& times) {\n        \n    }\n    \n    int q(int t) {\n        \n    }\n};\n\n/**\n * Your TopVotedCandidate object will be instantiated and called as such:\n * TopVotedCandidate* obj = new TopVotedCandidate(persons, times);\n * int param_1 = obj->q(t);\n */",
-      "Python": "class TopVotedCandidate:\n\n    def __init__(self, persons: List[int], times: List[int]):\n        \n\n    def q(self, t: int) -> int:\n        \n\n\n# Your TopVotedCandidate object will be instantiated and called as such:\n# obj = TopVotedCandidate(persons, times)\n# param_1 = obj.q(t)",
+      "Python": "from typing import List, Optional\nclass TopVotedCandidate:\n\n    def __init__(self, persons: List[int], times: List[int]):\n        \n\n    def q(self, t: int) -> int:\n        \n\n\n# Your TopVotedCandidate object will be instantiated and called as such:\n# obj = TopVotedCandidate(persons, times)\n# param_1 = obj.q(t)",
       "Java": "class TopVotedCandidate {\n\n    public TopVotedCandidate(int[] persons, int[] times) {\n        \n    }\n    \n    public int q(int t) {\n        \n    }\n}\n\n/**\n * Your TopVotedCandidate object will be instantiated and called as such:\n * TopVotedCandidate obj = new TopVotedCandidate(persons, times);\n * int param_1 = obj.q(t);\n */",
       "JavaScript": "/**\n * @param {number[]} persons\n * @param {number[]} times\n */\nvar TopVotedCandidate = function(persons, times) {\n    \n};\n\n/** \n * @param {number} t\n * @return {number}\n */\nTopVotedCandidate.prototype.q = function(t) {\n    \n};\n\n/** \n * Your TopVotedCandidate object will be instantiated and called as such:\n * var obj = new TopVotedCandidate(persons, times)\n * var param_1 = obj.q(t)\n */",
       "Go": "type TopVotedCandidate struct {\n    \n}\n\n\nfunc Constructor(persons []int, times []int) TopVotedCandidate {\n    \n}\n\n\nfunc (this *TopVotedCandidate) Q(t int) int {\n    \n}\n\n\n/**\n * Your TopVotedCandidate object will be instantiated and called as such:\n * obj := Constructor(persons, times);\n * param_1 := obj.Q(t);\n */"
@@ -30342,7 +30342,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sortArray(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sortArray(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sortArray(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sortArray(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar sortArray = function(nums) {\n    \n};",
       "Go": "func sortArray(nums []int) []int {\n    \n}"
@@ -30378,7 +30378,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int catMouseGame(vector<vector<int>>& graph) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def catMouseGame(self, graph: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def catMouseGame(self, graph: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int catMouseGame(int[][] graph) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} graph\n * @return {number}\n */\nvar catMouseGame = function(graph) {\n    \n};",
       "Go": "func catMouseGame(graph [][]int) int {\n    \n}"
@@ -30415,7 +30415,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool hasGroupsSizeX(vector<int>& deck) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def hasGroupsSizeX(self, deck: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def hasGroupsSizeX(self, deck: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean hasGroupsSizeX(int[] deck) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} deck\n * @return {boolean}\n */\nvar hasGroupsSizeX = function(deck) {\n    \n};",
       "Go": "func hasGroupsSizeX(deck []int) bool {\n    \n}"
@@ -30448,7 +30448,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int partitionDisjoint(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def partitionDisjoint(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def partitionDisjoint(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int partitionDisjoint(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar partitionDisjoint = function(nums) {\n    \n};",
       "Go": "func partitionDisjoint(nums []int) int {\n    \n}"
@@ -30485,7 +30485,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> wordSubsets(vector<string>& words1, vector<string>& words2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def wordSubsets(self, words1: List[str], words2: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def wordSubsets(self, words1: List[str], words2: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> wordSubsets(String[] words1, String[] words2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words1\n * @param {string[]} words2\n * @return {string[]}\n */\nvar wordSubsets = function(words1, words2) {\n    \n};",
       "Go": "func wordSubsets(words1 []string, words2 []string) []string {\n    \n}"
@@ -30563,7 +30563,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSubarraySumCircular(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSubarraySumCircular(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSubarraySumCircular(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSubarraySumCircular(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxSubarraySumCircular = function(nums) {\n    \n};",
       "Go": "func maxSubarraySumCircular(nums []int) int {\n    \n}"
@@ -30593,7 +30593,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass CBTInserter {\npublic:\n    CBTInserter(TreeNode* root) {\n        \n    }\n    \n    int insert(int val) {\n        \n    }\n    \n    TreeNode* get_root() {\n        \n    }\n};\n\n/**\n * Your CBTInserter object will be instantiated and called as such:\n * CBTInserter* obj = new CBTInserter(root);\n * int param_1 = obj->insert(val);\n * TreeNode* param_2 = obj->get_root();\n */",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass CBTInserter:\n\n    def __init__(self, root: Optional[TreeNode]):\n        \n\n    def insert(self, val: int) -> int:\n        \n\n    def get_root(self) -> Optional[TreeNode]:\n        \n\n\n# Your CBTInserter object will be instantiated and called as such:\n# obj = CBTInserter(root)\n# param_1 = obj.insert(val)\n# param_2 = obj.get_root()",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass CBTInserter:\n\n    def __init__(self, root: Optional[TreeNode]):\n        \n\n    def insert(self, val: int) -> int:\n        \n\n    def get_root(self) -> Optional[TreeNode]:\n        \n\n\n# Your CBTInserter object will be instantiated and called as such:\n# obj = CBTInserter(root)\n# param_1 = obj.insert(val)\n# param_2 = obj.get_root()",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass CBTInserter {\n\n    public CBTInserter(TreeNode root) {\n        \n    }\n    \n    public int insert(int val) {\n        \n    }\n    \n    public TreeNode get_root() {\n        \n    }\n}\n\n/**\n * Your CBTInserter object will be instantiated and called as such:\n * CBTInserter obj = new CBTInserter(root);\n * int param_1 = obj.insert(val);\n * TreeNode param_2 = obj.get_root();\n */",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n */\nvar CBTInserter = function(root) {\n    \n};\n\n/** \n * @param {number} val\n * @return {number}\n */\nCBTInserter.prototype.insert = function(val) {\n    \n};\n\n/**\n * @return {TreeNode}\n */\nCBTInserter.prototype.get_root = function() {\n    \n};\n\n/** \n * Your CBTInserter object will be instantiated and called as such:\n * var obj = new CBTInserter(root)\n * var param_1 = obj.insert(val)\n * var param_2 = obj.get_root()\n */",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\ntype CBTInserter struct {\n    \n}\n\n\nfunc Constructor(root *TreeNode) CBTInserter {\n    \n}\n\n\nfunc (this *CBTInserter) Insert(val int) int {\n    \n}\n\n\nfunc (this *CBTInserter) Get_root() *TreeNode {\n    \n}\n\n\n/**\n * Your CBTInserter object will be instantiated and called as such:\n * obj := Constructor(root);\n * param_1 := obj.Insert(val);\n * param_2 := obj.Get_root();\n */"
@@ -30700,7 +30700,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sortArrayByParityII(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sortArrayByParityII(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sortArrayByParityII(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sortArrayByParityII(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar sortArrayByParityII = function(nums) {\n    \n};",
       "Go": "func sortArrayByParityII(nums []int) []int {\n    \n}"
@@ -30740,7 +30740,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int threeSumMulti(vector<int>& arr, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def threeSumMulti(self, arr: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def threeSumMulti(self, arr: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int threeSumMulti(int[] arr, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} target\n * @return {number}\n */\nvar threeSumMulti = function(arr, target) {\n    \n};",
       "Go": "func threeSumMulti(arr []int, target int) int {\n    \n}"
@@ -30780,7 +30780,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minMalwareSpread(vector<vector<int>>& graph, vector<int>& initial) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minMalwareSpread(self, graph: List[List[int]], initial: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minMalwareSpread(self, graph: List[List[int]], initial: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minMalwareSpread(int[][] graph, int[] initial) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} graph\n * @param {number[]} initial\n * @return {number}\n */\nvar minMalwareSpread = function(graph, initial) {\n    \n};",
       "Go": "func minMalwareSpread(graph [][]int, initial []int) int {\n    \n}"
@@ -30889,7 +30889,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> threeEqualParts(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def threeEqualParts(self, arr: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def threeEqualParts(self, arr: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] threeEqualParts(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number[]}\n */\nvar threeEqualParts = function(arr) {\n    \n};",
       "Go": "func threeEqualParts(arr []int) []int {\n    \n}"
@@ -30929,7 +30929,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minMalwareSpread(vector<vector<int>>& graph, vector<int>& initial) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minMalwareSpread(self, graph: List[List[int]], initial: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minMalwareSpread(self, graph: List[List[int]], initial: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minMalwareSpread(int[][] graph, int[] initial) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} graph\n * @param {number[]} initial\n * @return {number}\n */\nvar minMalwareSpread = function(graph, initial) {\n    \n};",
       "Go": "func minMalwareSpread(graph [][]int, initial []int) int {\n    \n}"
@@ -30963,7 +30963,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numUniqueEmails(vector<string>& emails) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numUniqueEmails(self, emails: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numUniqueEmails(self, emails: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int numUniqueEmails(String[] emails) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} emails\n * @return {number}\n */\nvar numUniqueEmails = function(emails) {\n    \n};",
       "Go": "func numUniqueEmails(emails []string) int {\n    \n}"
@@ -30998,7 +30998,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numSubarraysWithSum(vector<int>& nums, int goal) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSubarraysWithSum(self, nums: List[int], goal: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSubarraysWithSum(self, nums: List[int], goal: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numSubarraysWithSum(int[] nums, int goal) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} goal\n * @return {number}\n */\nvar numSubarraysWithSum = function(nums, goal) {\n    \n};",
       "Go": "func numSubarraysWithSum(nums []int, goal int) int {\n    \n}"
@@ -31033,7 +31033,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minFallingPathSum(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minFallingPathSum(self, matrix: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minFallingPathSum(self, matrix: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minFallingPathSum(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {number}\n */\nvar minFallingPathSum = function(matrix) {\n    \n};",
       "Go": "func minFallingPathSum(matrix [][]int) int {\n    \n}"
@@ -31066,7 +31066,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> beautifulArray(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def beautifulArray(self, n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def beautifulArray(self, n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] beautifulArray(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {number[]}\n */\nvar beautifulArray = function(n) {\n    \n};",
       "Go": "func beautifulArray(n int) []int {\n    \n}"
@@ -31133,7 +31133,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shortestBridge(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestBridge(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestBridge(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int shortestBridge(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar shortestBridge = function(grid) {\n    \n};",
       "Go": "func shortestBridge(grid [][]int) int {\n    \n}"
@@ -31207,7 +31207,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> movesToStamp(string stamp, string target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def movesToStamp(self, stamp: str, target: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def movesToStamp(self, stamp: str, target: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] movesToStamp(String stamp, String target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} stamp\n * @param {string} target\n * @return {number[]}\n */\nvar movesToStamp = function(stamp, target) {\n    \n};",
       "Go": "func movesToStamp(stamp string, target string) []int {\n    \n}"
@@ -31240,7 +31240,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> reorderLogFiles(vector<string>& logs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def reorderLogFiles(self, logs: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def reorderLogFiles(self, logs: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public String[] reorderLogFiles(String[] logs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} logs\n * @return {string[]}\n */\nvar reorderLogFiles = function(logs) {\n    \n};",
       "Go": "func reorderLogFiles(logs []string) []string {\n    \n}"
@@ -31276,7 +31276,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int rangeSumBST(TreeNode* root, int low, int high) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def rangeSumBST(self, root: Optional[TreeNode], low: int, high: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def rangeSumBST(self, root: Optional[TreeNode], low: int, high: int) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int rangeSumBST(TreeNode root, int low, int high) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} low\n * @param {number} high\n * @return {number}\n */\nvar rangeSumBST = function(root, low, high) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc rangeSumBST(root *TreeNode, low int, high int) int {\n    \n}"
@@ -31311,7 +31311,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minAreaRect(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minAreaRect(self, points: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minAreaRect(self, points: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minAreaRect(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {number}\n */\nvar minAreaRect = function(points) {\n    \n};",
       "Go": "func minAreaRect(points [][]int) int {\n    \n}"
@@ -31385,7 +31385,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool validMountainArray(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def validMountainArray(self, arr: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def validMountainArray(self, arr: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean validMountainArray(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {boolean}\n */\nvar validMountainArray = function(arr) {\n    \n};",
       "Go": "func validMountainArray(arr []int) bool {\n    \n}"
@@ -31423,7 +31423,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> diStringMatch(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def diStringMatch(self, s: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def diStringMatch(self, s: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] diStringMatch(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {number[]}\n */\nvar diStringMatch = function(s) {\n    \n};",
       "Go": "func diStringMatch(s string) []int {\n    \n}"
@@ -31459,7 +31459,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string shortestSuperstring(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestSuperstring(self, words: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestSuperstring(self, words: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String shortestSuperstring(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {string}\n */\nvar shortestSuperstring = function(words) {\n    \n};",
       "Go": "func shortestSuperstring(words []string) string {\n    \n}"
@@ -31502,7 +31502,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minDeletionSize(vector<string>& strs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minDeletionSize(self, strs: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minDeletionSize(self, strs: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int minDeletionSize(String[] strs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @return {number}\n */\nvar minDeletionSize = function(strs) {\n    \n};",
       "Go": "func minDeletionSize(strs []string) int {\n    \n}"
@@ -31538,7 +31538,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minIncrementForUnique(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minIncrementForUnique(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minIncrementForUnique(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minIncrementForUnique(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar minIncrementForUnique = function(nums) {\n    \n};",
       "Go": "func minIncrementForUnique(nums []int) int {\n    \n}"
@@ -31573,7 +31573,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool validateStackSequences(vector<int>& pushed, vector<int>& popped) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def validateStackSequences(self, pushed: List[int], popped: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def validateStackSequences(self, pushed: List[int], popped: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean validateStackSequences(int[] pushed, int[] popped) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} pushed\n * @param {number[]} popped\n * @return {boolean}\n */\nvar validateStackSequences = function(pushed, popped) {\n    \n};",
       "Go": "func validateStackSequences(pushed []int, popped []int) bool {\n    \n}"
@@ -31614,7 +31614,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int removeStones(vector<vector<int>>& stones) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeStones(self, stones: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeStones(self, stones: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int removeStones(int[][] stones) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} stones\n * @return {number}\n */\nvar removeStones = function(stones) {\n    \n};",
       "Go": "func removeStones(stones [][]int) int {\n    \n}"
@@ -31654,7 +31654,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int bagOfTokensScore(vector<int>& tokens, int power) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def bagOfTokensScore(self, tokens: List[int], power: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def bagOfTokensScore(self, tokens: List[int], power: int) -> int:\n        ",
       "Java": "class Solution {\n    public int bagOfTokensScore(int[] tokens, int power) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} tokens\n * @param {number} power\n * @return {number}\n */\nvar bagOfTokensScore = function(tokens, power) {\n    \n};",
       "Go": "func bagOfTokensScore(tokens []int, power int) int {\n    \n}"
@@ -31690,7 +31690,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string largestTimeFromDigits(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestTimeFromDigits(self, arr: List[int]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestTimeFromDigits(self, arr: List[int]) -> str:\n        ",
       "Java": "class Solution {\n    public String largestTimeFromDigits(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {string}\n */\nvar largestTimeFromDigits = function(arr) {\n    \n};",
       "Go": "func largestTimeFromDigits(arr []int) string {\n    \n}"
@@ -31724,7 +31724,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> deckRevealedIncreasing(vector<int>& deck) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def deckRevealedIncreasing(self, deck: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def deckRevealedIncreasing(self, deck: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] deckRevealedIncreasing(int[] deck) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} deck\n * @return {number[]}\n */\nvar deckRevealedIncreasing = function(deck) {\n    \n};",
       "Go": "func deckRevealedIncreasing(deck []int) []int {\n    \n}"
@@ -31762,7 +31762,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool flipEquiv(TreeNode* root1, TreeNode* root2) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def flipEquiv(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def flipEquiv(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean flipEquiv(TreeNode root1, TreeNode root2) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root1\n * @param {TreeNode} root2\n * @return {boolean}\n */\nvar flipEquiv = function(root1, root2) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc flipEquiv(root1 *TreeNode, root2 *TreeNode) bool {\n    \n}"
@@ -31801,7 +31801,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largestComponentSize(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestComponentSize(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestComponentSize(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int largestComponentSize(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar largestComponentSize = function(nums) {\n    \n};",
       "Go": "func largestComponentSize(nums []int) int {\n    \n}"
@@ -31841,7 +31841,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isAlienSorted(vector<string>& words, string order) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isAlienSorted(self, words: List[str], order: str) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isAlienSorted(self, words: List[str], order: str) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isAlienSorted(String[] words, String order) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {string} order\n * @return {boolean}\n */\nvar isAlienSorted = function(words, order) {\n    \n};",
       "Go": "func isAlienSorted(words []string, order string) bool {\n    \n}"
@@ -31880,7 +31880,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canReorderDoubled(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canReorderDoubled(self, arr: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canReorderDoubled(self, arr: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canReorderDoubled(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {boolean}\n */\nvar canReorderDoubled = function(arr) {\n    \n};",
       "Go": "func canReorderDoubled(arr []int) bool {\n    \n}"
@@ -31918,7 +31918,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minDeletionSize(vector<string>& strs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minDeletionSize(self, strs: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minDeletionSize(self, strs: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int minDeletionSize(String[] strs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @return {number}\n */\nvar minDeletionSize = function(strs) {\n    \n};",
       "Go": "func minDeletionSize(strs []string) int {\n    \n}"
@@ -31957,7 +31957,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int tallestBillboard(vector<int>& rods) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def tallestBillboard(self, rods: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def tallestBillboard(self, rods: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int tallestBillboard(int[] rods) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} rods\n * @return {number}\n */\nvar tallestBillboard = function(rods) {\n    \n};",
       "Go": "func tallestBillboard(rods []int) int {\n    \n}"
@@ -31992,7 +31992,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> prisonAfterNDays(vector<int>& cells, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def prisonAfterNDays(self, cells: List[int], n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def prisonAfterNDays(self, cells: List[int], n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] prisonAfterNDays(int[] cells, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} cells\n * @param {number} n\n * @return {number[]}\n */\nvar prisonAfterNDays = function(cells, n) {\n    \n};",
       "Go": "func prisonAfterNDays(cells []int, n int) []int {\n    \n}"
@@ -32027,7 +32027,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isCompleteTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isCompleteTree(self, root: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isCompleteTree(self, root: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isCompleteTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {boolean}\n */\nvar isCompleteTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isCompleteTree(root *TreeNode) bool {\n    \n}"
@@ -32068,7 +32068,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int regionsBySlashes(vector<string>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def regionsBySlashes(self, grid: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def regionsBySlashes(self, grid: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int regionsBySlashes(String[] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} grid\n * @return {number}\n */\nvar regionsBySlashes = function(grid) {\n    \n};",
       "Go": "func regionsBySlashes(grid []string) int {\n    \n}"
@@ -32108,7 +32108,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minDeletionSize(vector<string>& strs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minDeletionSize(self, strs: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minDeletionSize(self, strs: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int minDeletionSize(String[] strs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} strs\n * @return {number}\n */\nvar minDeletionSize = function(strs) {\n    \n};",
       "Go": "func minDeletionSize(strs []string) int {\n    \n}"
@@ -32144,7 +32144,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int repeatedNTimes(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def repeatedNTimes(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def repeatedNTimes(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int repeatedNTimes(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar repeatedNTimes = function(nums) {\n    \n};",
       "Go": "func repeatedNTimes(nums []int) int {\n    \n}"
@@ -32180,7 +32180,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxWidthRamp(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxWidthRamp(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxWidthRamp(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxWidthRamp(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxWidthRamp = function(nums) {\n    \n};",
       "Go": "func maxWidthRamp(nums []int) int {\n    \n}"
@@ -32221,7 +32221,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    double minAreaFreeRect(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minAreaFreeRect(self, points: List[List[int]]) -> float:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minAreaFreeRect(self, points: List[List[int]]) -> float:\n        ",
       "Java": "class Solution {\n    public double minAreaFreeRect(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {number}\n */\nvar minAreaFreeRect = function(points) {\n    \n};",
       "Go": "func minAreaFreeRect(points [][]int) float64 {\n    \n}"
@@ -32295,7 +32295,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isUnivalTree(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isUnivalTree(self, root: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isUnivalTree(self, root: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isUnivalTree(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {boolean}\n */\nvar isUnivalTree = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isUnivalTree(root *TreeNode) bool {\n    \n}"
@@ -32328,7 +32328,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> spellchecker(vector<string>& wordlist, vector<string>& queries) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def spellchecker(self, wordlist: List[str], queries: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def spellchecker(self, wordlist: List[str], queries: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public String[] spellchecker(String[] wordlist, String[] queries) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} wordlist\n * @param {string[]} queries\n * @return {string[]}\n */\nvar spellchecker = function(wordlist, queries) {\n    \n};",
       "Go": "func spellchecker(wordlist []string, queries []string) []string {\n    \n}"
@@ -32361,7 +32361,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> numsSameConsecDiff(int n, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numsSameConsecDiff(self, n: int, k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numsSameConsecDiff(self, n: int, k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] numsSameConsecDiff(int n, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number} k\n * @return {number[]}\n */\nvar numsSameConsecDiff = function(n, k) {\n    \n};",
       "Go": "func numsSameConsecDiff(n int, k int) []int {\n    \n}"
@@ -32397,7 +32397,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int minCameraCover(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def minCameraCover(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def minCameraCover(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int minCameraCover(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar minCameraCover = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc minCameraCover(root *TreeNode) int {\n    \n}"
@@ -32432,7 +32432,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> pancakeSort(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def pancakeSort(self, arr: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def pancakeSort(self, arr: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> pancakeSort(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number[]}\n */\nvar pancakeSort = function(arr) {\n    \n};",
       "Go": "func pancakeSort(arr []int) []int {\n    \n}"
@@ -32465,7 +32465,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> powerfulIntegers(int x, int y, int bound) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def powerfulIntegers(self, x: int, y: int, bound: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def powerfulIntegers(self, x: int, y: int, bound: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> powerfulIntegers(int x, int y, int bound) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} x\n * @param {number} y\n * @param {number} bound\n * @return {number[]}\n */\nvar powerfulIntegers = function(x, y, bound) {\n    \n};",
       "Go": "func powerfulIntegers(x int, y int, bound int) []int {\n    \n}"
@@ -32505,7 +32505,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> flipMatchVoyage(TreeNode* root, vector<int>& voyage) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def flipMatchVoyage(self, root: Optional[TreeNode], voyage: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def flipMatchVoyage(self, root: Optional[TreeNode], voyage: List[int]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Integer> flipMatchVoyage(TreeNode root, int[] voyage) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number[]} voyage\n * @return {number[]}\n */\nvar flipMatchVoyage = function(root, voyage) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc flipMatchVoyage(root *TreeNode, voyage []int) []int {\n    \n}"
@@ -32581,7 +32581,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> kClosest(vector<vector<int>>& points, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def kClosest(self, points: List[List[int]], k: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def kClosest(self, points: List[List[int]], k: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] kClosest(int[][] points, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @param {number} k\n * @return {number[][]}\n */\nvar kClosest = function(points, k) {\n    \n};",
       "Go": "func kClosest(points [][]int, k int) [][]int {\n    \n}"
@@ -32615,7 +32615,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int subarraysDivByK(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def subarraysDivByK(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def subarraysDivByK(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int subarraysDivByK(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar subarraysDivByK = function(nums, k) {\n    \n};",
       "Go": "func subarraysDivByK(nums []int, k int) int {\n    \n}"
@@ -32656,7 +32656,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int oddEvenJumps(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def oddEvenJumps(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def oddEvenJumps(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int oddEvenJumps(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar oddEvenJumps = function(arr) {\n    \n};",
       "Go": "func oddEvenJumps(arr []int) int {\n    \n}"
@@ -32691,7 +32691,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largestPerimeter(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestPerimeter(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestPerimeter(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int largestPerimeter(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar largestPerimeter = function(nums) {\n    \n};",
       "Go": "func largestPerimeter(nums []int) int {\n    \n}"
@@ -32725,7 +32725,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sortedSquares(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sortedSquares(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sortedSquares(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sortedSquares(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar sortedSquares = function(nums) {\n    \n};",
       "Go": "func sortedSquares(nums []int) []int {\n    \n}"
@@ -32763,7 +32763,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxTurbulenceSize(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxTurbulenceSize(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxTurbulenceSize(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxTurbulenceSize(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar maxTurbulenceSize = function(arr) {\n    \n};",
       "Go": "func maxTurbulenceSize(arr []int) int {\n    \n}"
@@ -32798,7 +32798,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int distributeCoins(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def distributeCoins(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def distributeCoins(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int distributeCoins(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar distributeCoins = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc distributeCoins(root *TreeNode) int {\n    \n}"
@@ -32839,7 +32839,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int uniquePathsIII(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def uniquePathsIII(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def uniquePathsIII(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int uniquePathsIII(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar uniquePathsIII = function(grid) {\n    \n};",
       "Go": "func uniquePathsIII(grid [][]int) int {\n    \n}"
@@ -32903,7 +32903,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int countTriplets(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countTriplets(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countTriplets(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int countTriplets(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar countTriplets = function(nums) {\n    \n};",
       "Go": "func countTriplets(nums []int) int {\n    \n}"
@@ -32937,7 +32937,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int mincostTickets(vector<int>& days, vector<int>& costs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def mincostTickets(self, days: List[int], costs: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def mincostTickets(self, days: List[int], costs: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int mincostTickets(int[] days, int[] costs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} days\n * @param {number[]} costs\n * @return {number}\n */\nvar mincostTickets = function(days, costs) {\n    \n};",
       "Go": "func mincostTickets(days []int, costs []int) int {\n    \n}"
@@ -33003,7 +33003,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sumEvenAfterQueries(vector<int>& nums, vector<vector<int>>& queries) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sumEvenAfterQueries(self, nums: List[int], queries: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sumEvenAfterQueries(self, nums: List[int], queries: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sumEvenAfterQueries(int[] nums, int[][] queries) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number[][]} queries\n * @return {number[]}\n */\nvar sumEvenAfterQueries = function(nums, queries) {\n    \n};",
       "Go": "func sumEvenAfterQueries(nums []int, queries [][]int) []int {\n    \n}"
@@ -33036,7 +33036,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> intervalIntersection(vector<vector<int>>& firstList, vector<vector<int>>& secondList) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def intervalIntersection(self, firstList: List[List[int]], secondList: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def intervalIntersection(self, firstList: List[List[int]], secondList: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] intervalIntersection(int[][] firstList, int[][] secondList) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} firstList\n * @param {number[][]} secondList\n * @return {number[][]}\n */\nvar intervalIntersection = function(firstList, secondList) {\n    \n};",
       "Go": "func intervalIntersection(firstList [][]int, secondList [][]int) [][]int {\n    \n}"
@@ -33076,7 +33076,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> verticalTraversal(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def verticalTraversal(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def verticalTraversal(self, root: Optional[TreeNode]) -> List[List[int]]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<List<Integer>> verticalTraversal(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number[][]}\n */\nvar verticalTraversal = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc verticalTraversal(root *TreeNode) [][]int {\n    \n}"
@@ -33115,7 +33115,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    string smallestFromLeaf(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def smallestFromLeaf(self, root: Optional[TreeNode]) -> str:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def smallestFromLeaf(self, root: Optional[TreeNode]) -> str:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public String smallestFromLeaf(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {string}\n */\nvar smallestFromLeaf = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc smallestFromLeaf(root *TreeNode) string {\n    \n}"
@@ -33154,7 +33154,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> addToArrayForm(vector<int>& num, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def addToArrayForm(self, num: List[int], k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def addToArrayForm(self, num: List[int], k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> addToArrayForm(int[] num, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} num\n * @param {number} k\n * @return {number[]}\n */\nvar addToArrayForm = function(num, k) {\n    \n};",
       "Go": "func addToArrayForm(num []int, k int) []int {\n    \n}"
@@ -33190,7 +33190,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool equationsPossible(vector<string>& equations) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def equationsPossible(self, equations: List[str]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def equationsPossible(self, equations: List[str]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean equationsPossible(String[] equations) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} equations\n * @return {boolean}\n */\nvar equationsPossible = function(equations) {\n    \n};",
       "Go": "func equationsPossible(equations []string) bool {\n    \n}"
@@ -33265,7 +33265,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int subarraysWithKDistinct(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def subarraysWithKDistinct(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def subarraysWithKDistinct(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int subarraysWithKDistinct(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar subarraysWithKDistinct = function(nums, k) {\n    \n};",
       "Go": "func subarraysWithKDistinct(nums []int, k int) int {\n    \n}"
@@ -33303,7 +33303,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isCousins(TreeNode* root, int x, int y) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isCousins(self, root: Optional[TreeNode], x: int, y: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isCousins(self, root: Optional[TreeNode], x: int, y: int) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isCousins(TreeNode root, int x, int y) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} x\n * @param {number} y\n * @return {boolean}\n */\nvar isCousins = function(root, x, y) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isCousins(root *TreeNode, x int, y int) bool {\n    \n}"
@@ -33342,7 +33342,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int orangesRotting(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def orangesRotting(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def orangesRotting(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int orangesRotting(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar orangesRotting = function(grid) {\n    \n};",
       "Go": "func orangesRotting(grid [][]int) int {\n    \n}"
@@ -33383,7 +33383,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minKBitFlips(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minKBitFlips(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minKBitFlips(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int minKBitFlips(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar minKBitFlips = function(nums, k) {\n    \n};",
       "Go": "func minKBitFlips(nums []int, k int) int {\n    \n}"
@@ -33421,7 +33421,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numSquarefulPerms(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSquarefulPerms(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSquarefulPerms(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numSquarefulPerms(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar numSquarefulPerms = function(nums) {\n    \n};",
       "Go": "func numSquarefulPerms(nums []int) int {\n    \n}"
@@ -33458,7 +33458,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findJudge(int n, vector<vector<int>>& trust) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findJudge(self, n: int, trust: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findJudge(self, n: int, trust: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int findJudge(int n, int[][] trust) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} trust\n * @return {number}\n */\nvar findJudge = function(n, trust) {\n    \n};",
       "Go": "func findJudge(n int, trust [][]int) int {\n    \n}"
@@ -33497,7 +33497,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* insertIntoMaxTree(TreeNode* root, int val) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def insertIntoMaxTree(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def insertIntoMaxTree(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode insertIntoMaxTree(TreeNode root, int val) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} val\n * @return {TreeNode}\n */\nvar insertIntoMaxTree = function(root, val) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc insertIntoMaxTree(root *TreeNode, val int) *TreeNode {\n    \n}"
@@ -33534,7 +33534,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numRookCaptures(vector<vector<char>>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numRookCaptures(self, board: List[List[str]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numRookCaptures(self, board: List[List[str]]) -> int:\n        ",
       "Java": "class Solution {\n    public int numRookCaptures(char[][] board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} board\n * @return {number}\n */\nvar numRookCaptures = function(board) {\n    \n};",
       "Go": "func numRookCaptures(board [][]byte) int {\n    \n}"
@@ -33574,7 +33574,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int mergeStones(vector<int>& stones, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def mergeStones(self, stones: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def mergeStones(self, stones: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int mergeStones(int[] stones, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} stones\n * @param {number} k\n * @return {number}\n */\nvar mergeStones = function(stones, k) {\n    \n};",
       "Go": "func mergeStones(stones []int, k int) int {\n    \n}"
@@ -33611,7 +33611,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> gridIllumination(int n, vector<vector<int>>& lamps, vector<vector<int>>& queries) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def gridIllumination(self, n: int, lamps: List[List[int]], queries: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def gridIllumination(self, n: int, lamps: List[List[int]], queries: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] gridIllumination(int n, int[][] lamps, int[][] queries) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} lamps\n * @param {number[][]} queries\n * @return {number[]}\n */\nvar gridIllumination = function(n, lamps, queries) {\n    \n};",
       "Go": "func gridIllumination(n int, lamps [][]int, queries [][]int) []int {\n    \n}"
@@ -33644,7 +33644,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> commonChars(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def commonChars(self, words: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def commonChars(self, words: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> commonChars(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {string[]}\n */\nvar commonChars = function(words) {\n    \n};",
       "Go": "func commonChars(words []string) []string {\n    \n}"
@@ -33717,7 +33717,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestOnes(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestOnes(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestOnes(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int longestOnes(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar longestOnes = function(nums, k) {\n    \n};",
       "Go": "func longestOnes(nums []int, k int) int {\n    \n}"
@@ -33757,7 +33757,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largestSumAfterKNegations(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestSumAfterKNegations(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestSumAfterKNegations(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int largestSumAfterKNegations(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar largestSumAfterKNegations = function(nums, k) {\n    \n};",
       "Go": "func largestSumAfterKNegations(nums []int, k int) int {\n    \n}"
@@ -33824,7 +33824,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minDominoRotations(vector<int>& tops, vector<int>& bottoms) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minDominoRotations(self, tops: List[int], bottoms: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minDominoRotations(self, tops: List[int], bottoms: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minDominoRotations(int[] tops, int[] bottoms) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} tops\n * @param {number[]} bottoms\n * @return {number}\n */\nvar minDominoRotations = function(tops, bottoms) {\n    \n};",
       "Go": "func minDominoRotations(tops []int, bottoms []int) int {\n    \n}"
@@ -33860,7 +33860,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* bstFromPreorder(vector<int>& preorder) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def bstFromPreorder(self, preorder: List[int]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def bstFromPreorder(self, preorder: List[int]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode bstFromPreorder(int[] preorder) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {number[]} preorder\n * @return {TreeNode}\n */\nvar bstFromPreorder = function(preorder) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc bstFromPreorder(preorder []int) *TreeNode {\n    \n}"
@@ -33933,7 +33933,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numPairsDivisibleBy60(vector<int>& time) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numPairsDivisibleBy60(self, time: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numPairsDivisibleBy60(self, time: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numPairsDivisibleBy60(int[] time) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} time\n * @return {number}\n */\nvar numPairsDivisibleBy60 = function(time) {\n    \n};",
       "Go": "func numPairsDivisibleBy60(time []int) int {\n    \n}"
@@ -33971,7 +33971,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shipWithinDays(vector<int>& weights, int days) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shipWithinDays(self, weights: List[int], days: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shipWithinDays(self, weights: List[int], days: int) -> int:\n        ",
       "Java": "class Solution {\n    public int shipWithinDays(int[] weights, int days) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} weights\n * @param {number} days\n * @return {number}\n */\nvar shipWithinDays = function(weights, days) {\n    \n};",
       "Go": "func shipWithinDays(weights []int, days int) int {\n    \n}"
@@ -34047,7 +34047,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canThreePartsEqualSum(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canThreePartsEqualSum(self, arr: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canThreePartsEqualSum(self, arr: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canThreePartsEqualSum(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {boolean}\n */\nvar canThreePartsEqualSum = function(arr) {\n    \n};",
       "Go": "func canThreePartsEqualSum(arr []int) bool {\n    \n}"
@@ -34080,7 +34080,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxScoreSightseeingPair(vector<int>& values) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxScoreSightseeingPair(self, values: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxScoreSightseeingPair(self, values: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxScoreSightseeingPair(int[] values) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} values\n * @return {number}\n */\nvar maxScoreSightseeingPair = function(values) {\n    \n};",
       "Go": "func maxScoreSightseeingPair(values []int) int {\n    \n}"
@@ -34221,7 +34221,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<bool> prefixesDivBy5(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def prefixesDivBy5(self, nums: List[int]) -> List[bool]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def prefixesDivBy5(self, nums: List[int]) -> List[bool]:\n        ",
       "Java": "class Solution {\n    public List<Boolean> prefixesDivBy5(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean[]}\n */\nvar prefixesDivBy5 = function(nums) {\n    \n};",
       "Go": "func prefixesDivBy5(nums []int) []bool {\n    \n}"
@@ -34255,7 +34255,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> nextLargerNodes(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def nextLargerNodes(self, head: Optional[ListNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def nextLargerNodes(self, head: Optional[ListNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public int[] nextLargerNodes(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {number[]}\n */\nvar nextLargerNodes = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc nextLargerNodes(head *ListNode) []int {\n    \n}"
@@ -34292,7 +34292,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numEnclaves(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numEnclaves(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numEnclaves(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int numEnclaves(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar numEnclaves = function(grid) {\n    \n};",
       "Go": "func numEnclaves(grid [][]int) int {\n    \n}"
@@ -34362,7 +34362,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int sumRootToLeaf(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumRootToLeaf(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumRootToLeaf(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int sumRootToLeaf(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar sumRootToLeaf = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc sumRootToLeaf(root *TreeNode) int {\n    \n}"
@@ -34404,7 +34404,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<bool> camelMatch(vector<string>& queries, string pattern) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def camelMatch(self, queries: List[str], pattern: str) -> List[bool]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def camelMatch(self, queries: List[str], pattern: str) -> List[bool]:\n        ",
       "Java": "class Solution {\n    public List<Boolean> camelMatch(String[] queries, String pattern) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} queries\n * @param {string} pattern\n * @return {boolean[]}\n */\nvar camelMatch = function(queries, pattern) {\n    \n};",
       "Go": "func camelMatch(queries []string, pattern string) []bool {\n    \n}"
@@ -34444,7 +34444,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int videoStitching(vector<vector<int>>& clips, int time) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def videoStitching(self, clips: List[List[int]], time: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def videoStitching(self, clips: List[List[int]], time: int) -> int:\n        ",
       "Java": "class Solution {\n    public int videoStitching(int[][] clips, int time) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} clips\n * @param {number} time\n * @return {number}\n */\nvar videoStitching = function(clips, time) {\n    \n};",
       "Go": "func videoStitching(clips [][]int, time int) int {\n    \n}"
@@ -34514,7 +34514,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int maxAncestorDiff(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxAncestorDiff(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxAncestorDiff(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int maxAncestorDiff(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar maxAncestorDiff = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc maxAncestorDiff(root *TreeNode) int {\n    \n}"
@@ -34555,7 +34555,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestArithSeqLength(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestArithSeqLength(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestArithSeqLength(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int longestArithSeqLength(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar longestArithSeqLength = function(nums) {\n    \n};",
       "Go": "func longestArithSeqLength(nums []int) int {\n    \n}"
@@ -34593,7 +34593,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* recoverFromPreorder(string traversal) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def recoverFromPreorder(self, traversal: str) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def recoverFromPreorder(self, traversal: str) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode recoverFromPreorder(String traversal) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {string} traversal\n * @return {TreeNode}\n */\nvar recoverFromPreorder = function(traversal) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc recoverFromPreorder(traversal string) *TreeNode {\n    \n}"
@@ -34630,7 +34630,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int twoCitySchedCost(vector<vector<int>>& costs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def twoCitySchedCost(self, costs: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def twoCitySchedCost(self, costs: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int twoCitySchedCost(int[][] costs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} costs\n * @return {number}\n */\nvar twoCitySchedCost = function(costs) {\n    \n};",
       "Go": "func twoCitySchedCost(costs [][]int) int {\n    \n}"
@@ -34672,7 +34672,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> allCellsDistOrder(int rows, int cols, int rCenter, int cCenter) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def allCellsDistOrder(self, rows: int, cols: int, rCenter: int, cCenter: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def allCellsDistOrder(self, rows: int, cols: int, rCenter: int, cCenter: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] allCellsDistOrder(int rows, int cols, int rCenter, int cCenter) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} rows\n * @param {number} cols\n * @param {number} rCenter\n * @param {number} cCenter\n * @return {number[][]}\n */\nvar allCellsDistOrder = function(rows, cols, rCenter, cCenter) {\n    \n};",
       "Go": "func allCellsDistOrder(rows int, cols int, rCenter int, cCenter int) [][]int {\n    \n}"
@@ -34712,7 +34712,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSumTwoNoOverlap(vector<int>& nums, int firstLen, int secondLen) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSumTwoNoOverlap(self, nums: List[int], firstLen: int, secondLen: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSumTwoNoOverlap(self, nums: List[int], firstLen: int, secondLen: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSumTwoNoOverlap(int[] nums, int firstLen, int secondLen) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} firstLen\n * @param {number} secondLen\n * @return {number}\n */\nvar maxSumTwoNoOverlap = function(nums, firstLen, secondLen) {\n    \n};",
       "Go": "func maxSumTwoNoOverlap(nums []int, firstLen int, secondLen int) int {\n    \n}"
@@ -34743,7 +34743,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class StreamChecker {\npublic:\n    StreamChecker(vector<string>& words) {\n        \n    }\n    \n    bool query(char letter) {\n        \n    }\n};\n\n/**\n * Your StreamChecker object will be instantiated and called as such:\n * StreamChecker* obj = new StreamChecker(words);\n * bool param_1 = obj->query(letter);\n */",
-      "Python": "class StreamChecker:\n\n    def __init__(self, words: List[str]):\n        \n\n    def query(self, letter: str) -> bool:\n        \n\n\n# Your StreamChecker object will be instantiated and called as such:\n# obj = StreamChecker(words)\n# param_1 = obj.query(letter)",
+      "Python": "from typing import List, Optional\nclass StreamChecker:\n\n    def __init__(self, words: List[str]):\n        \n\n    def query(self, letter: str) -> bool:\n        \n\n\n# Your StreamChecker object will be instantiated and called as such:\n# obj = StreamChecker(words)\n# param_1 = obj.query(letter)",
       "Java": "class StreamChecker {\n\n    public StreamChecker(String[] words) {\n        \n    }\n    \n    public boolean query(char letter) {\n        \n    }\n}\n\n/**\n * Your StreamChecker object will be instantiated and called as such:\n * StreamChecker obj = new StreamChecker(words);\n * boolean param_1 = obj.query(letter);\n */",
       "JavaScript": "/**\n * @param {string[]} words\n */\nvar StreamChecker = function(words) {\n    \n};\n\n/** \n * @param {character} letter\n * @return {boolean}\n */\nStreamChecker.prototype.query = function(letter) {\n    \n};\n\n/** \n * Your StreamChecker object will be instantiated and called as such:\n * var obj = new StreamChecker(words)\n * var param_1 = obj.query(letter)\n */",
       "Go": "type StreamChecker struct {\n    \n}\n\n\nfunc Constructor(words []string) StreamChecker {\n    \n}\n\n\nfunc (this *StreamChecker) Query(letter byte) bool {\n    \n}\n\n\n/**\n * Your StreamChecker object will be instantiated and called as such:\n * obj := Constructor(words);\n * param_1 := obj.Query(letter);\n */"
@@ -34782,7 +34782,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> numMovesStones(int a, int b, int c) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numMovesStones(self, a: int, b: int, c: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numMovesStones(self, a: int, b: int, c: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] numMovesStones(int a, int b, int c) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} a\n * @param {number} b\n * @param {number} c\n * @return {number[]}\n */\nvar numMovesStones = function(a, b, c) {\n    \n};",
       "Go": "func numMovesStones(a int, b int, c int) []int {\n    \n}"
@@ -34820,7 +34820,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> colorBorder(vector<vector<int>>& grid, int row, int col, int color) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def colorBorder(self, grid: List[List[int]], row: int, col: int, color: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def colorBorder(self, grid: List[List[int]], row: int, col: int, color: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] colorBorder(int[][] grid, int row, int col, int color) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @param {number} row\n * @param {number} col\n * @param {number} color\n * @return {number[][]}\n */\nvar colorBorder = function(grid, row, col, color) {\n    \n};",
       "Go": "func colorBorder(grid [][]int, row int, col int, color int) [][]int {\n    \n}"
@@ -34857,7 +34857,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxUncrossedLines(vector<int>& nums1, vector<int>& nums2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxUncrossedLines(self, nums1: List[int], nums2: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxUncrossedLines(self, nums1: List[int], nums2: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxUncrossedLines(int[] nums1, int[] nums2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums1\n * @param {number[]} nums2\n * @return {number}\n */\nvar maxUncrossedLines = function(nums1, nums2) {\n    \n};",
       "Go": "func maxUncrossedLines(nums1 []int, nums2 []int) int {\n    \n}"
@@ -34893,7 +34893,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isEscapePossible(vector<vector<int>>& blocked, vector<int>& source, vector<int>& target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isEscapePossible(self, blocked: List[List[int]], source: List[int], target: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isEscapePossible(self, blocked: List[List[int]], source: List[int], target: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isEscapePossible(int[][] blocked, int[] source, int[] target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} blocked\n * @param {number[]} source\n * @param {number[]} target\n * @return {boolean}\n */\nvar isEscapePossible = function(blocked, source, target) {\n    \n};",
       "Go": "func isEscapePossible(blocked [][]int, source []int, target []int) bool {\n    \n}"
@@ -34926,7 +34926,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isBoomerang(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isBoomerang(self, points: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isBoomerang(self, points: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isBoomerang(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {boolean}\n */\nvar isBoomerang = function(points) {\n    \n};",
       "Go": "func isBoomerang(points [][]int) bool {\n    \n}"
@@ -34960,7 +34960,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* bstToGst(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def bstToGst(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def bstToGst(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode bstToGst(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar bstToGst = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc bstToGst(root *TreeNode) *TreeNode {\n    \n}"
@@ -34999,7 +34999,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minScoreTriangulation(vector<int>& values) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minScoreTriangulation(self, values: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minScoreTriangulation(self, values: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minScoreTriangulation(int[] values) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} values\n * @return {number}\n */\nvar minScoreTriangulation = function(values) {\n    \n};",
       "Go": "func minScoreTriangulation(values []int) int {\n    \n}"
@@ -35035,7 +35035,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> numMovesStonesII(vector<int>& stones) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numMovesStonesII(self, stones: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numMovesStonesII(self, stones: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] numMovesStonesII(int[] stones) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} stones\n * @return {number[]}\n */\nvar numMovesStonesII = function(stones) {\n    \n};",
       "Go": "func numMovesStonesII(stones []int) []int {\n    \n}"
@@ -35112,7 +35112,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> gardenNoAdj(int n, vector<vector<int>>& paths) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def gardenNoAdj(self, n: int, paths: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def gardenNoAdj(self, n: int, paths: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] gardenNoAdj(int n, int[][] paths) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} paths\n * @return {number[]}\n */\nvar gardenNoAdj = function(n, paths) {\n    \n};",
       "Go": "func gardenNoAdj(n int, paths [][]int) []int {\n    \n}"
@@ -35149,7 +35149,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSumAfterPartitioning(vector<int>& arr, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSumAfterPartitioning(self, arr: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSumAfterPartitioning(self, arr: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSumAfterPartitioning(int[] arr, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} k\n * @return {number}\n */\nvar maxSumAfterPartitioning = function(arr, k) {\n    \n};",
       "Go": "func maxSumAfterPartitioning(arr []int, k int) int {\n    \n}"
@@ -35252,7 +35252,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int lastStoneWeight(vector<int>& stones) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def lastStoneWeight(self, stones: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def lastStoneWeight(self, stones: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int lastStoneWeight(int[] stones) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} stones\n * @return {number}\n */\nvar lastStoneWeight = function(stones) {\n    \n};",
       "Go": "func lastStoneWeight(stones []int) int {\n    \n}"
@@ -35327,7 +35327,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestStrChain(vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestStrChain(self, words: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestStrChain(self, words: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int longestStrChain(String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @return {number}\n */\nvar longestStrChain = function(words) {\n    \n};",
       "Go": "func longestStrChain(words []string) int {\n    \n}"
@@ -35359,7 +35359,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int lastStoneWeightII(vector<int>& stones) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def lastStoneWeightII(self, stones: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def lastStoneWeightII(self, stones: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int lastStoneWeightII(int[] stones) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} stones\n * @return {number}\n */\nvar lastStoneWeightII = function(stones) {\n    \n};",
       "Go": "func lastStoneWeightII(stones []int) int {\n    \n}"
@@ -35428,7 +35428,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int heightChecker(vector<int>& heights) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def heightChecker(self, heights: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def heightChecker(self, heights: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int heightChecker(int[] heights) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} heights\n * @return {number}\n */\nvar heightChecker = function(heights) {\n    \n};",
       "Go": "func heightChecker(heights []int) int {\n    \n}"
@@ -35460,7 +35460,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSatisfied(vector<int>& customers, vector<int>& grumpy, int minutes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSatisfied(self, customers: List[int], grumpy: List[int], minutes: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSatisfied(self, customers: List[int], grumpy: List[int], minutes: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSatisfied(int[] customers, int[] grumpy, int minutes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} customers\n * @param {number[]} grumpy\n * @param {number} minutes\n * @return {number}\n */\nvar maxSatisfied = function(customers, grumpy, minutes) {\n    \n};",
       "Go": "func maxSatisfied(customers []int, grumpy []int, minutes int) int {\n    \n}"
@@ -35499,7 +35499,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> prevPermOpt1(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def prevPermOpt1(self, arr: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def prevPermOpt1(self, arr: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] prevPermOpt1(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number[]}\n */\nvar prevPermOpt1 = function(arr) {\n    \n};",
       "Go": "func prevPermOpt1(arr []int) []int {\n    \n}"
@@ -35535,7 +35535,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> rearrangeBarcodes(vector<int>& barcodes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def rearrangeBarcodes(self, barcodes: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def rearrangeBarcodes(self, barcodes: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] rearrangeBarcodes(int[] barcodes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} barcodes\n * @return {number[]}\n */\nvar rearrangeBarcodes = function(barcodes) {\n    \n};",
       "Go": "func rearrangeBarcodes(barcodes []int) []int {\n    \n}"
@@ -36005,7 +36005,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxEqualRowsAfterFlips(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxEqualRowsAfterFlips(self, matrix: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxEqualRowsAfterFlips(self, matrix: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxEqualRowsAfterFlips(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {number}\n */\nvar maxEqualRowsAfterFlips = function(matrix) {\n    \n};",
       "Go": "func maxEqualRowsAfterFlips(matrix [][]int) int {\n    \n}"
@@ -36042,7 +36042,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> addNegabinary(vector<int>& arr1, vector<int>& arr2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def addNegabinary(self, arr1: List[int], arr2: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def addNegabinary(self, arr1: List[int], arr2: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] addNegabinary(int[] arr1, int[] arr2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr1\n * @param {number[]} arr2\n * @return {number[]}\n */\nvar addNegabinary = function(arr1, arr2) {\n    \n};",
       "Go": "func addNegabinary(arr1 []int, arr2 []int) []int {\n    \n}"
@@ -36082,7 +36082,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numSubmatrixSumTarget(vector<vector<int>>& matrix, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSubmatrixSumTarget(self, matrix: List[List[int]], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSubmatrixSumTarget(self, matrix: List[List[int]], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numSubmatrixSumTarget(int[][] matrix, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @param {number} target\n * @return {number}\n */\nvar numSubmatrixSumTarget = function(matrix, target) {\n    \n};",
       "Go": "func numSubmatrixSumTarget(matrix [][]int, target int) int {\n    \n}"
@@ -36193,7 +36193,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> findOcurrences(string text, string first, string second) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findOcurrences(self, text: str, first: str, second: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findOcurrences(self, text: str, first: str, second: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public String[] findOcurrences(String text, String first, String second) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} text\n * @param {string} first\n * @param {string} second\n * @return {string[]}\n */\nvar findOcurrences = function(text, first, second) {\n    \n};",
       "Go": "func findOcurrences(text string, first string, second string) []string {\n    \n}"
@@ -36269,7 +36269,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* sufficientSubset(TreeNode* root, int limit) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sufficientSubset(self, root: Optional[TreeNode], limit: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sufficientSubset(self, root: Optional[TreeNode], limit: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode sufficientSubset(TreeNode root, int limit) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} limit\n * @return {TreeNode}\n */\nvar sufficientSubset = function(root, limit) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc sufficientSubset(root *TreeNode, limit int) *TreeNode {\n    \n}"
@@ -36504,7 +36504,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    void duplicateZeros(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def duplicateZeros(self, arr: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify arr in-place instead.\n        \"\"\"\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def duplicateZeros(self, arr: List[int]) -> None:\n        \"\"\"\n        Do not return anything, modify arr in-place instead.\n        \"\"\"\n        ",
       "Java": "class Solution {\n    public void duplicateZeros(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {void} Do not return anything, modify arr in-place instead.\n */\nvar duplicateZeros = function(arr) {\n    \n};",
       "Go": "func duplicateZeros(arr []int)  {\n    \n}"
@@ -36543,7 +36543,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largestValsFromLabels(vector<int>& values, vector<int>& labels, int numWanted, int useLimit) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestValsFromLabels(self, values: List[int], labels: List[int], numWanted: int, useLimit: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestValsFromLabels(self, values: List[int], labels: List[int], numWanted: int, useLimit: int) -> int:\n        ",
       "Java": "class Solution {\n    public int largestValsFromLabels(int[] values, int[] labels, int numWanted, int useLimit) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} values\n * @param {number[]} labels\n * @param {number} numWanted\n * @param {number} useLimit\n * @return {number}\n */\nvar largestValsFromLabels = function(values, labels, numWanted, useLimit) {\n    \n};",
       "Go": "func largestValsFromLabels(values []int, labels []int, numWanted int, useLimit int) int {\n    \n}"
@@ -36580,7 +36580,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shortestPathBinaryMatrix(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestPathBinaryMatrix(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestPathBinaryMatrix(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int shortestPathBinaryMatrix(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar shortestPathBinaryMatrix = function(grid) {\n    \n};",
       "Go": "func shortestPathBinaryMatrix(grid [][]int) int {\n    \n}"
@@ -36647,7 +36647,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<double> sampleStats(vector<int>& count) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sampleStats(self, count: List[int]) -> List[float]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sampleStats(self, count: List[int]) -> List[float]:\n        ",
       "Java": "class Solution {\n    public double[] sampleStats(int[] count) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} count\n * @return {number[]}\n */\nvar sampleStats = function(count) {\n    \n};",
       "Go": "func sampleStats(count []int) []float64 {\n    \n}"
@@ -36682,7 +36682,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool carPooling(vector<vector<int>>& trips, int capacity) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def carPooling(self, trips: List[List[int]], capacity: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def carPooling(self, trips: List[List[int]], capacity: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean carPooling(int[][] trips, int capacity) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} trips\n * @param {number} capacity\n * @return {boolean}\n */\nvar carPooling = function(trips, capacity) {\n    \n};",
       "Go": "func carPooling(trips [][]int, capacity int) bool {\n    \n}"
@@ -36752,7 +36752,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> braceExpansionII(string expression) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def braceExpansionII(self, expression: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def braceExpansionII(self, expression: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> braceExpansionII(String expression) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} expression\n * @return {string[]}\n */\nvar braceExpansionII = function(expression) {\n    \n};",
       "Go": "func braceExpansionII(expression string) []string {\n    \n}"
@@ -36917,7 +36917,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> distributeCandies(int candies, int num_people) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def distributeCandies(self, candies: int, num_people: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def distributeCandies(self, candies: int, num_people: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] distributeCandies(int candies, int num_people) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} candies\n * @param {number} num_people\n * @return {number[]}\n */\nvar distributeCandies = function(candies, num_people) {\n    \n};",
       "Go": "func distributeCandies(candies int, num_people int) []int {\n    \n}"
@@ -36950,7 +36950,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> pathInZigZagTree(int label) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def pathInZigZagTree(self, label: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def pathInZigZagTree(self, label: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> pathInZigZagTree(int label) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} label\n * @return {number[]}\n */\nvar pathInZigZagTree = function(label) {\n    \n};",
       "Go": "func pathInZigZagTree(label int) []int {\n    \n}"
@@ -36982,7 +36982,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minHeightShelves(vector<vector<int>>& books, int shelfWidth) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minHeightShelves(self, books: List[List[int]], shelfWidth: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minHeightShelves(self, books: List[List[int]], shelfWidth: int) -> int:\n        ",
       "Java": "class Solution {\n    public int minHeightShelves(int[][] books, int shelfWidth) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} books\n * @param {number} shelfWidth\n * @return {number}\n */\nvar minHeightShelves = function(books, shelfWidth) {\n    \n};",
       "Go": "func minHeightShelves(books [][]int, shelfWidth int) int {\n    \n}"
@@ -37105,7 +37105,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> corpFlightBookings(vector<vector<int>>& bookings, int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def corpFlightBookings(self, bookings: List[List[int]], n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def corpFlightBookings(self, bookings: List[List[int]], n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] corpFlightBookings(int[][] bookings, int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} bookings\n * @param {number} n\n * @return {number[]}\n */\nvar corpFlightBookings = function(bookings, n) {\n    \n};",
       "Go": "func corpFlightBookings(bookings [][]int, n int) []int {\n    \n}"
@@ -37140,7 +37140,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<TreeNode*> delNodes(TreeNode* root, vector<int>& to_delete) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def delNodes(self, root: Optional[TreeNode], to_delete: List[int]) -> List[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def delNodes(self, root: Optional[TreeNode], to_delete: List[int]) -> List[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<TreeNode> delNodes(TreeNode root, int[] to_delete) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number[]} to_delete\n * @return {TreeNode[]}\n */\nvar delNodes = function(root, to_delete) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc delNodes(root *TreeNode, to_delete []int) []*TreeNode {\n    \n}"
@@ -37172,7 +37172,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> maxDepthAfterSplit(string seq) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxDepthAfterSplit(self, seq: str) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxDepthAfterSplit(self, seq: str) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] maxDepthAfterSplit(String seq) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} seq\n * @return {number[]}\n */\nvar maxDepthAfterSplit = function(seq) {\n    \n};",
       "Go": "func maxDepthAfterSplit(seq string) []int {\n    \n}"
@@ -37477,7 +37477,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> relativeSortArray(vector<int>& arr1, vector<int>& arr2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def relativeSortArray(self, arr1: List[int], arr2: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def relativeSortArray(self, arr1: List[int], arr2: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] relativeSortArray(int[] arr1, int[] arr2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr1\n * @param {number[]} arr2\n * @return {number[]}\n */\nvar relativeSortArray = function(arr1, arr2) {\n    \n};",
       "Go": "func relativeSortArray(arr1 []int, arr2 []int) []int {\n    \n}"
@@ -37519,7 +37519,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* lcaDeepestLeaves(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def lcaDeepestLeaves(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def lcaDeepestLeaves(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode lcaDeepestLeaves(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar lcaDeepestLeaves = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc lcaDeepestLeaves(root *TreeNode) *TreeNode {\n    \n}"
@@ -37555,7 +37555,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestWPI(vector<int>& hours) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestWPI(self, hours: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestWPI(self, hours: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int longestWPI(int[] hours) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} hours\n * @return {number}\n */\nvar longestWPI = function(hours) {\n    \n};",
       "Go": "func longestWPI(hours []int) int {\n    \n}"
@@ -37589,7 +37589,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> smallestSufficientTeam(vector<string>& req_skills, vector<vector<string>>& people) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallestSufficientTeam(self, req_skills: List[str], people: List[List[str]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallestSufficientTeam(self, req_skills: List[str], people: List[List[str]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] smallestSufficientTeam(String[] req_skills, List<List<String>> people) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} req_skills\n * @param {string[][]} people\n * @return {number[]}\n */\nvar smallestSufficientTeam = function(req_skills, people) {\n    \n};",
       "Go": "func smallestSufficientTeam(req_skills []string, people [][]string) []int {\n    \n}"
@@ -37666,7 +37666,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numEquivDominoPairs(vector<vector<int>>& dominoes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numEquivDominoPairs(self, dominoes: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numEquivDominoPairs(self, dominoes: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int numEquivDominoPairs(int[][] dominoes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} dominoes\n * @return {number}\n */\nvar numEquivDominoPairs = function(dominoes) {\n    \n};",
       "Go": "func numEquivDominoPairs(dominoes [][]int) int {\n    \n}"
@@ -37698,7 +37698,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> shortestAlternatingPaths(int n, vector<vector<int>>& redEdges, vector<vector<int>>& blueEdges) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestAlternatingPaths(self, n: int, redEdges: List[List[int]], blueEdges: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestAlternatingPaths(self, n: int, redEdges: List[List[int]], blueEdges: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] shortestAlternatingPaths(int n, int[][] redEdges, int[][] blueEdges) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} redEdges\n * @param {number[][]} blueEdges\n * @return {number[]}\n */\nvar shortestAlternatingPaths = function(n, redEdges, blueEdges) {\n    \n};",
       "Go": "func shortestAlternatingPaths(n int, redEdges [][]int, blueEdges [][]int) []int {\n    \n}"
@@ -37734,7 +37734,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int mctFromLeafValues(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def mctFromLeafValues(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def mctFromLeafValues(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int mctFromLeafValues(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar mctFromLeafValues = function(arr) {\n    \n};",
       "Go": "func mctFromLeafValues(arr []int) int {\n    \n}"
@@ -37766,7 +37766,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxAbsValExpr(vector<int>& arr1, vector<int>& arr2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxAbsValExpr(self, arr1: List[int], arr2: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxAbsValExpr(self, arr1: List[int], arr2: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxAbsValExpr(int[] arr1, int[] arr2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr1\n * @param {number[]} arr2\n * @return {number}\n */\nvar maxAbsValExpr = function(arr1, arr2) {\n    \n};",
       "Go": "func maxAbsValExpr(arr1 []int, arr2 []int) int {\n    \n}"
@@ -37974,7 +37974,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int largest1BorderedSquare(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largest1BorderedSquare(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largest1BorderedSquare(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int largest1BorderedSquare(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar largest1BorderedSquare = function(grid) {\n    \n};",
       "Go": "func largest1BorderedSquare(grid [][]int) int {\n    \n}"
@@ -38009,7 +38009,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int stoneGameII(vector<int>& piles) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def stoneGameII(self, piles: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def stoneGameII(self, piles: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int stoneGameII(int[] piles) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} piles\n * @return {number}\n */\nvar stoneGameII = function(piles) {\n    \n};",
       "Go": "func stoneGameII(piles []int) int {\n    \n}"
@@ -38135,7 +38135,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int movesToMakeZigzag(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def movesToMakeZigzag(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def movesToMakeZigzag(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int movesToMakeZigzag(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar movesToMakeZigzag = function(nums) {\n    \n};",
       "Go": "func movesToMakeZigzag(nums []int) int {\n    \n}"
@@ -38169,7 +38169,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool btreeGameWinningMove(TreeNode* root, int n, int x) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def btreeGameWinningMove(self, root: Optional[TreeNode], n: int, x: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def btreeGameWinningMove(self, root: Optional[TreeNode], n: int, x: int) -> bool:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean btreeGameWinningMove(TreeNode root, int n, int x) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} n\n * @param {number} x\n * @return {boolean}\n */\nvar btreeGameWinningMove = function(root, n, x) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc btreeGameWinningMove(root *TreeNode, n int, x int) bool {\n    \n}"
@@ -38527,7 +38527,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class MajorityChecker {\npublic:\n    MajorityChecker(vector<int>& arr) {\n        \n    }\n    \n    int query(int left, int right, int threshold) {\n        \n    }\n};\n\n/**\n * Your MajorityChecker object will be instantiated and called as such:\n * MajorityChecker* obj = new MajorityChecker(arr);\n * int param_1 = obj->query(left,right,threshold);\n */",
-      "Python": "class MajorityChecker:\n\n    def __init__(self, arr: List[int]):\n        \n\n    def query(self, left: int, right: int, threshold: int) -> int:\n        \n\n\n# Your MajorityChecker object will be instantiated and called as such:\n# obj = MajorityChecker(arr)\n# param_1 = obj.query(left,right,threshold)",
+      "Python": "from typing import List, Optional\nclass MajorityChecker:\n\n    def __init__(self, arr: List[int]):\n        \n\n    def query(self, left: int, right: int, threshold: int) -> int:\n        \n\n\n# Your MajorityChecker object will be instantiated and called as such:\n# obj = MajorityChecker(arr)\n# param_1 = obj.query(left,right,threshold)",
       "Java": "class MajorityChecker {\n\n    public MajorityChecker(int[] arr) {\n        \n    }\n    \n    public int query(int left, int right, int threshold) {\n        \n    }\n}\n\n/**\n * Your MajorityChecker object will be instantiated and called as such:\n * MajorityChecker obj = new MajorityChecker(arr);\n * int param_1 = obj.query(left,right,threshold);\n */",
       "JavaScript": "/**\n * @param {number[]} arr\n */\nvar MajorityChecker = function(arr) {\n    \n};\n\n/** \n * @param {number} left \n * @param {number} right \n * @param {number} threshold\n * @return {number}\n */\nMajorityChecker.prototype.query = function(left, right, threshold) {\n    \n};\n\n/** \n * Your MajorityChecker object will be instantiated and called as such:\n * var obj = new MajorityChecker(arr)\n * var param_1 = obj.query(left,right,threshold)\n */",
       "Go": "type MajorityChecker struct {\n    \n}\n\n\nfunc Constructor(arr []int) MajorityChecker {\n    \n}\n\n\nfunc (this *MajorityChecker) Query(left int, right int, threshold int) int {\n    \n}\n\n\n/**\n * Your MajorityChecker object will be instantiated and called as such:\n * obj := Constructor(arr);\n * param_1 := obj.Query(left,right,threshold);\n */"
@@ -38624,7 +38624,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int countCharacters(vector<string>& words, string chars) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countCharacters(self, words: List[str], chars: str) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countCharacters(self, words: List[str], chars: str) -> int:\n        ",
       "Java": "class Solution {\n    public int countCharacters(String[] words, String chars) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {string} chars\n * @return {number}\n */\nvar countCharacters = function(words, chars) {\n    \n};",
       "Go": "func countCharacters(words []string, chars string) int {\n    \n}"
@@ -38658,7 +38658,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int maxLevelSum(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxLevelSum(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxLevelSum(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int maxLevelSum(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar maxLevelSum = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc maxLevelSum(root *TreeNode) int {\n    \n}"
@@ -38694,7 +38694,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxDistance(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxDistance(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxDistance(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxDistance(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar maxDistance = function(grid) {\n    \n};",
       "Go": "func maxDistance(grid [][]int) int {\n    \n}"
@@ -38885,7 +38885,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> invalidTransactions(vector<string>& transactions) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def invalidTransactions(self, transactions: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def invalidTransactions(self, transactions: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> invalidTransactions(String[] transactions) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} transactions\n * @return {string[]}\n */\nvar invalidTransactions = function(transactions) {\n    \n};",
       "Go": "func invalidTransactions(transactions []string) []string {\n    \n}"
@@ -38922,7 +38922,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> numSmallerByFrequency(vector<string>& queries, vector<string>& words) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numSmallerByFrequency(self, queries: List[str], words: List[str]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numSmallerByFrequency(self, queries: List[str], words: List[str]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] numSmallerByFrequency(String[] queries, String[] words) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} queries\n * @param {string[]} words\n * @return {number[]}\n */\nvar numSmallerByFrequency = function(queries, words) {\n    \n};",
       "Go": "func numSmallerByFrequency(queries []string, words []string) []int {\n    \n}"
@@ -38958,7 +38958,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode* removeZeroSumSublists(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def removeZeroSumSublists(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def removeZeroSumSublists(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public ListNode removeZeroSumSublists(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {ListNode}\n */\nvar removeZeroSumSublists = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc removeZeroSumSublists(head *ListNode) *ListNode {\n    \n}"
@@ -39130,7 +39130,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<bool> canMakePaliQueries(string s, vector<vector<int>>& queries) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canMakePaliQueries(self, s: str, queries: List[List[int]]) -> List[bool]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canMakePaliQueries(self, s: str, queries: List[List[int]]) -> List[bool]:\n        ",
       "Java": "class Solution {\n    public List<Boolean> canMakePaliQueries(String s, int[][] queries) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {number[][]} queries\n * @return {boolean[]}\n */\nvar canMakePaliQueries = function(s, queries) {\n    \n};",
       "Go": "func canMakePaliQueries(s string, queries [][]int) []bool {\n    \n}"
@@ -39165,7 +39165,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> findNumOfValidWords(vector<string>& words, vector<string>& puzzles) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findNumOfValidWords(self, words: List[str], puzzles: List[str]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findNumOfValidWords(self, words: List[str], puzzles: List[str]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> findNumOfValidWords(String[] words, String[] puzzles) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {string[]} puzzles\n * @return {number[]}\n */\nvar findNumOfValidWords = function(words, puzzles) {\n    \n};",
       "Go": "func findNumOfValidWords(words []string, puzzles []string) []int {\n    \n}"
@@ -39324,7 +39324,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int distanceBetweenBusStops(vector<int>& distance, int start, int destination) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def distanceBetweenBusStops(self, distance: List[int], start: int, destination: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def distanceBetweenBusStops(self, distance: List[int], start: int, destination: int) -> int:\n        ",
       "Java": "class Solution {\n    public int distanceBetweenBusStops(int[] distance, int start, int destination) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} distance\n * @param {number} start\n * @param {number} destination\n * @return {number}\n */\nvar distanceBetweenBusStops = function(distance, start, destination) {\n    \n};",
       "Go": "func distanceBetweenBusStops(distance []int, start int, destination int) int {\n    \n}"
@@ -39398,7 +39398,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maximumSum(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maximumSum(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maximumSum(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maximumSum(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar maximumSum = function(arr) {\n    \n};",
       "Go": "func maximumSum(arr []int) int {\n    \n}"
@@ -39439,7 +39439,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int makeArrayIncreasing(vector<int>& arr1, vector<int>& arr2) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def makeArrayIncreasing(self, arr1: List[int], arr2: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def makeArrayIncreasing(self, arr1: List[int], arr2: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int makeArrayIncreasing(int[] arr1, int[] arr2) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr1\n * @param {number[]} arr2\n * @return {number}\n */\nvar makeArrayIncreasing = function(arr1, arr2) {\n    \n};",
       "Go": "func makeArrayIncreasing(arr1 []int, arr2 []int) int {\n    \n}"
@@ -39572,7 +39572,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int kConcatenationMaxSum(vector<int>& arr, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def kConcatenationMaxSum(self, arr: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def kConcatenationMaxSum(self, arr: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int kConcatenationMaxSum(int[] arr, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} k\n * @return {number}\n */\nvar kConcatenationMaxSum = function(arr, k) {\n    \n};",
       "Go": "func kConcatenationMaxSum(arr []int, k int) int {\n    \n}"
@@ -39606,7 +39606,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> criticalConnections(int n, vector<vector<int>>& connections) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def criticalConnections(self, n: int, connections: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def criticalConnections(self, n: int, connections: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> criticalConnections(int n, List<List<Integer>> connections) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} connections\n * @return {number[][]}\n */\nvar criticalConnections = function(n, connections) {\n    \n};",
       "Go": "func criticalConnections(n int, connections [][]int) [][]int {\n    \n}"
@@ -39815,7 +39815,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> minimumAbsDifference(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minimumAbsDifference(self, arr: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minimumAbsDifference(self, arr: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> minimumAbsDifference(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number[][]}\n */\nvar minimumAbsDifference = function(arr) {\n    \n};",
       "Go": "func minimumAbsDifference(arr []int) [][]int {\n    \n}"
@@ -39897,7 +39897,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallestStringWithSwaps(self, s: str, pairs: List[List[int]]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallestStringWithSwaps(self, s: str, pairs: List[List[int]]) -> str:\n        ",
       "Java": "class Solution {\n    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @param {number[][]} pairs\n * @return {string}\n */\nvar smallestStringWithSwaps = function(s, pairs) {\n    \n};",
       "Go": "func smallestStringWithSwaps(s string, pairs [][]int) string {\n    \n}"
@@ -39932,7 +39932,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sortItems(int n, int m, vector<int>& group, vector<vector<int>>& beforeItems) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sortItems(self, n: int, m: int, group: List[int], beforeItems: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sortItems(self, n: int, m: int, group: List[int], beforeItems: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number} m\n * @param {number[]} group\n * @param {number[][]} beforeItems\n * @return {number[]}\n */\nvar sortItems = function(n, m, group, beforeItems) {\n    \n};",
       "Go": "func sortItems(n int, m int, group []int, beforeItems [][]int) []int {\n    \n}"
@@ -40051,7 +40051,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool uniqueOccurrences(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def uniqueOccurrences(self, arr: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def uniqueOccurrences(self, arr: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean uniqueOccurrences(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {boolean}\n */\nvar uniqueOccurrences = function(arr) {\n    \n};",
       "Go": "func uniqueOccurrences(arr []int) bool {\n    \n}"
@@ -40162,7 +40162,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minimumMoves(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minimumMoves(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minimumMoves(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minimumMoves(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar minimumMoves = function(grid) {\n    \n};",
       "Go": "func minimumMoves(grid [][]int) int {\n    \n}"
@@ -40344,7 +40344,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minCostToMoveChips(vector<int>& position) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minCostToMoveChips(self, position: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minCostToMoveChips(self, position: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minCostToMoveChips(int[] position) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} position\n * @return {number}\n */\nvar minCostToMoveChips = function(position) {\n    \n};",
       "Go": "func minCostToMoveChips(position []int) int {\n    \n}"
@@ -40384,7 +40384,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int longestSubsequence(vector<int>& arr, int difference) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def longestSubsequence(self, arr: List[int], difference: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def longestSubsequence(self, arr: List[int], difference: int) -> int:\n        ",
       "Java": "class Solution {\n    public int longestSubsequence(int[] arr, int difference) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} difference\n * @return {number}\n */\nvar longestSubsequence = function(arr, difference) {\n    \n};",
       "Go": "func longestSubsequence(arr []int, difference int) int {\n    \n}"
@@ -40417,7 +40417,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int getMaximumGold(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def getMaximumGold(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def getMaximumGold(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int getMaximumGold(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar getMaximumGold = function(grid) {\n    \n};",
       "Go": "func getMaximumGold(grid [][]int) int {\n    \n}"
@@ -40529,7 +40529,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> queensAttacktheKing(vector<vector<int>>& queens, vector<int>& king) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def queensAttacktheKing(self, queens: List[List[int]], king: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def queensAttacktheKing(self, queens: List[List[int]], king: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> queensAttacktheKing(int[][] queens, int[] king) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} queens\n * @param {number[]} king\n * @return {number[][]}\n */\nvar queensAttacktheKing = function(queens, king) {\n    \n};",
       "Go": "func queensAttacktheKing(queens [][]int, king []int) [][]int {\n    \n}"
@@ -40566,7 +40566,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int dieSimulator(int n, vector<int>& rollMax) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def dieSimulator(self, n: int, rollMax: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def dieSimulator(self, n: int, rollMax: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int dieSimulator(int n, int[] rollMax) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[]} rollMax\n * @return {number}\n */\nvar dieSimulator = function(n, rollMax) {\n    \n};",
       "Go": "func dieSimulator(n int, rollMax []int) int {\n    \n}"
@@ -40599,7 +40599,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxEqualFreq(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxEqualFreq(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxEqualFreq(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxEqualFreq(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxEqualFreq = function(nums) {\n    \n};",
       "Go": "func maxEqualFreq(nums []int) int {\n    \n}"
@@ -40805,7 +40805,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool checkStraightLine(vector<vector<int>>& coordinates) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def checkStraightLine(self, coordinates: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def checkStraightLine(self, coordinates: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean checkStraightLine(int[][] coordinates) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} coordinates\n * @return {boolean}\n */\nvar checkStraightLine = function(coordinates) {\n    \n};",
       "Go": "func checkStraightLine(coordinates [][]int) bool {\n    \n}"
@@ -40845,7 +40845,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> removeSubfolders(vector<string>& folder) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeSubfolders(self, folder: List[str]) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeSubfolders(self, folder: List[str]) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> removeSubfolders(String[] folder) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} folder\n * @return {string[]}\n */\nvar removeSubfolders = function(folder) {\n    \n};",
       "Go": "func removeSubfolders(folder []string) []string {\n    \n}"
@@ -40924,7 +40924,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int jobScheduling(vector<int>& startTime, vector<int>& endTime, vector<int>& profit) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def jobScheduling(self, startTime: List[int], endTime: List[int], profit: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def jobScheduling(self, startTime: List[int], endTime: List[int], profit: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int jobScheduling(int[] startTime, int[] endTime, int[] profit) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} startTime\n * @param {number[]} endTime\n * @param {number[]} profit\n * @return {number}\n */\nvar jobScheduling = function(startTime, endTime, profit) {\n    \n};",
       "Go": "func jobScheduling(startTime []int, endTime []int, profit []int) int {\n    \n}"
@@ -40986,7 +40986,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/*\n * // This is the custom function interface.\n * // You should not implement it, or speculate about its implementation\n * class CustomFunction {\n * public:\n *     // Returns f(x, y) for any given positive integers x and y.\n *     // Note that f(x, y) is increasing with respect to both x and y.\n *     // i.e. f(x, y) < f(x + 1, y), f(x, y) < f(x, y + 1)\n *     int f(int x, int y);\n * };\n */\n\nclass Solution {\npublic:\n    vector<vector<int>> findSolution(CustomFunction& customfunction, int z) {\n        \n    }\n};",
-      "Python": "\"\"\"\n   This is the custom function interface.\n   You should not implement it, or speculate about its implementation\n   class CustomFunction:\n       # Returns f(x, y) for any given positive integers x and y.\n       # Note that f(x, y) is increasing with respect to both x and y.\n       # i.e. f(x, y) < f(x + 1, y), f(x, y) < f(x, y + 1)\n       def f(self, x, y):\n  \n\"\"\"\n\nclass Solution:\n    def findSolution(self, customfunction: 'CustomFunction', z: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\n\"\"\"\n   This is the custom function interface.\n   You should not implement it, or speculate about its implementation\n   class CustomFunction:\n       # Returns f(x, y) for any given positive integers x and y.\n       # Note that f(x, y) is increasing with respect to both x and y.\n       # i.e. f(x, y) < f(x + 1, y), f(x, y) < f(x, y + 1)\n       def f(self, x, y):\n  \n\"\"\"\n\nclass Solution:\n    def findSolution(self, customfunction: 'CustomFunction', z: int) -> List[List[int]]:\n        ",
       "Java": "/*\n * // This is the custom function interface.\n * // You should not implement it, or speculate about its implementation\n * class CustomFunction {\n *     // Returns f(x, y) for any given positive integers x and y.\n *     // Note that f(x, y) is increasing with respect to both x and y.\n *     // i.e. f(x, y) < f(x + 1, y), f(x, y) < f(x, y + 1)\n *     public int f(int x, int y);\n * };\n */\n\nclass Solution {\n    public List<List<Integer>> findSolution(CustomFunction customfunction, int z) {\n        \n    }\n}",
       "JavaScript": "/**\n * // This is the CustomFunction's API interface.\n * // You should not implement it, or speculate about its implementation\n * function CustomFunction() {\n *     @param {integer, integer} x, y\n *     @return {integer}\n *     this.f = function(x, y) {\n *         ...\n *     };\n * };\n */\n\n/**\n * @param {CustomFunction} customfunction\n * @param {integer} z\n * @return {integer[][]}\n */\nvar findSolution = function(customfunction, z) {\n    \n};",
       "Go": "/** \n * This is the declaration of customFunction API.\n * @param  x    int\n * @param  x    int\n * @return \t    Returns f(x, y) for any given positive integers x and y.\n *\t\t\t    Note that f(x, y) is increasing with respect to both x and y.\n *              i.e. f(x, y) < f(x + 1, y), f(x, y) < f(x, y + 1)\n */\n\nfunc findSolution(customFunction func(int, int) int, z int) [][]int {\n    \n}"
@@ -41021,7 +41021,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\r\npublic:\r\n    vector<int> circularPermutation(int n, int start) {\r\n        \r\n    }\r\n};",
-      "Python": "class Solution:\r\n    def circularPermutation(self, n: int, start: int) -> List[int]:",
+      "Python": "from typing import List, Optional\nclass Solution:\r\n    def circularPermutation(self, n: int, start: int) -> List[int]:",
       "Java": "class Solution {\r\n    public List<Integer> circularPermutation(int n, int start) {\r\n        \r\n    }\r\n}",
       "JavaScript": "/**\r\n * @param {number} n\r\n * @param {number} start\r\n * @return {number[]}\r\n */\r\nvar circularPermutation = function(n, start) {\r\n    \r\n};",
       "Go": "func circularPermutation(n int, start int) []int {\r\n    \r\n}"
@@ -41062,7 +41062,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxLength(vector<string>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxLength(self, arr: List[str]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxLength(self, arr: List[str]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxLength(List<String> arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} arr\n * @return {number}\n */\nvar maxLength = function(arr) {\n    \n};",
       "Go": "func maxLength(arr []string) int {\n    \n}"
@@ -41310,7 +41310,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numberOfSubarrays(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numberOfSubarrays(self, nums: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numberOfSubarrays(self, nums: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numberOfSubarrays(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar numberOfSubarrays = function(nums, k) {\n    \n};",
       "Go": "func numberOfSubarrays(nums []int, k int) int {\n    \n}"
@@ -41387,7 +41387,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isGoodArray(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isGoodArray(self, nums: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isGoodArray(self, nums: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isGoodArray(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar isGoodArray = function(nums) {\n    \n};",
       "Go": "func isGoodArray(nums []int) bool {\n    \n}"
@@ -41457,7 +41457,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int oddCells(int m, int n, vector<vector<int>>& indices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def oddCells(self, m: int, n: int, indices: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def oddCells(self, m: int, n: int, indices: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int oddCells(int m, int n, int[][] indices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} m\n * @param {number} n\n * @param {number[][]} indices\n * @return {number}\n */\nvar oddCells = function(m, n, indices) {\n    \n};",
       "Go": "func oddCells(m int, n int, indices [][]int) int {\n    \n}"
@@ -41495,7 +41495,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> reconstructMatrix(int upper, int lower, vector<int>& colsum) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def reconstructMatrix(self, upper: int, lower: int, colsum: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def reconstructMatrix(self, upper: int, lower: int, colsum: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> reconstructMatrix(int upper, int lower, int[] colsum) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} upper\n * @param {number} lower\n * @param {number[]} colsum\n * @return {number[][]}\n */\nvar reconstructMatrix = function(upper, lower, colsum) {\n    \n};",
       "Go": "func reconstructMatrix(upper int, lower int, colsum []int) [][]int {\n    \n}"
@@ -41534,7 +41534,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int closedIsland(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def closedIsland(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def closedIsland(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int closedIsland(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar closedIsland = function(grid) {\n    \n};",
       "Go": "func closedIsland(grid [][]int) int {\n    \n}"
@@ -41574,7 +41574,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxScoreWords(vector<string>& words, vector<char>& letters, vector<int>& score) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxScoreWords(self, words: List[str], letters: List[str], score: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxScoreWords(self, words: List[str], letters: List[str], score: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxScoreWords(String[] words, char[] letters, int[] score) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {character[]} letters\n * @param {number[]} score\n * @return {number}\n */\nvar maxScoreWords = function(words, letters, score) {\n    \n};",
       "Go": "func maxScoreWords(words []string, letters []byte, score []int) int {\n    \n}"
@@ -41699,7 +41699,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> shiftGrid(vector<vector<int>>& grid, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shiftGrid(self, grid: List[List[int]], k: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shiftGrid(self, grid: List[List[int]], k: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> shiftGrid(int[][] grid, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @param {number} k\n * @return {number[][]}\n */\nvar shiftGrid = function(grid, k) {\n    \n};",
       "Go": "func shiftGrid(grid [][]int, k int) [][]int {\n    \n}"
@@ -41739,7 +41739,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass FindElements {\npublic:\n    FindElements(TreeNode* root) {\n        \n    }\n    \n    bool find(int target) {\n        \n    }\n};\n\n/**\n * Your FindElements object will be instantiated and called as such:\n * FindElements* obj = new FindElements(root);\n * bool param_1 = obj->find(target);\n */",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass FindElements:\n\n    def __init__(self, root: Optional[TreeNode]):\n        \n\n    def find(self, target: int) -> bool:\n        \n\n\n# Your FindElements object will be instantiated and called as such:\n# obj = FindElements(root)\n# param_1 = obj.find(target)",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass FindElements:\n\n    def __init__(self, root: Optional[TreeNode]):\n        \n\n    def find(self, target: int) -> bool:\n        \n\n\n# Your FindElements object will be instantiated and called as such:\n# obj = FindElements(root)\n# param_1 = obj.find(target)",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass FindElements {\n\n    public FindElements(TreeNode root) {\n        \n    }\n    \n    public boolean find(int target) {\n        \n    }\n}\n\n/**\n * Your FindElements object will be instantiated and called as such:\n * FindElements obj = new FindElements(root);\n * boolean param_1 = obj.find(target);\n */",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n */\nvar FindElements = function(root) {\n    \n};\n\n/** \n * @param {number} target\n * @return {boolean}\n */\nFindElements.prototype.find = function(target) {\n    \n};\n\n/** \n * Your FindElements object will be instantiated and called as such:\n * var obj = new FindElements(root)\n * var param_1 = obj.find(target)\n */",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\ntype FindElements struct {\n    \n}\n\n\nfunc Constructor(root *TreeNode) FindElements {\n    \n}\n\n\nfunc (this *FindElements) Find(target int) bool {\n    \n}\n\n\n/**\n * Your FindElements object will be instantiated and called as such:\n * obj := Constructor(root);\n * param_1 := obj.Find(target);\n */"
@@ -41780,7 +41780,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSumDivThree(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSumDivThree(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSumDivThree(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSumDivThree(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxSumDivThree = function(nums) {\n    \n};",
       "Go": "func maxSumDivThree(nums []int) int {\n    \n}"
@@ -41820,7 +41820,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minPushBox(vector<vector<char>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minPushBox(self, grid: List[List[str]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minPushBox(self, grid: List[List[str]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minPushBox(char[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} grid\n * @return {number}\n */\nvar minPushBox = function(grid) {\n    \n};",
       "Go": "func minPushBox(grid [][]byte) int {\n    \n}"
@@ -41898,7 +41898,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minTimeToVisitAllPoints(vector<vector<int>>& points) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minTimeToVisitAllPoints(self, points: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minTimeToVisitAllPoints(self, points: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minTimeToVisitAllPoints(int[][] points) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} points\n * @return {number}\n */\nvar minTimeToVisitAllPoints = function(points) {\n    \n};",
       "Go": "func minTimeToVisitAllPoints(points [][]int) int {\n    \n}"
@@ -41941,7 +41941,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int countServers(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countServers(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countServers(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int countServers(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar countServers = function(grid) {\n    \n};",
       "Go": "func countServers(grid [][]int) int {\n    \n}"
@@ -41979,7 +41979,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<string>> suggestedProducts(vector<string>& products, string searchWord) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def suggestedProducts(self, products: List[str], searchWord: str) -> List[List[str]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def suggestedProducts(self, products: List[str], searchWord: str) -> List[List[str]]:\n        ",
       "Java": "class Solution {\n    public List<List<String>> suggestedProducts(String[] products, String searchWord) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} products\n * @param {string} searchWord\n * @return {string[][]}\n */\nvar suggestedProducts = function(products, searchWord) {\n    \n};",
       "Go": "func suggestedProducts(products []string, searchWord string) [][]string {\n    \n}"
@@ -42167,7 +42167,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string tictactoe(vector<vector<int>>& moves) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def tictactoe(self, moves: List[List[int]]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def tictactoe(self, moves: List[List[int]]) -> str:\n        ",
       "Java": "class Solution {\n    public String tictactoe(int[][] moves) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} moves\n * @return {string}\n */\nvar tictactoe = function(moves) {\n    \n};",
       "Go": "func tictactoe(moves [][]int) string {\n    \n}"
@@ -42202,7 +42202,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> numOfBurgers(int tomatoSlices, int cheeseSlices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numOfBurgers(self, tomatoSlices: int, cheeseSlices: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numOfBurgers(self, tomatoSlices: int, cheeseSlices: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> numOfBurgers(int tomatoSlices, int cheeseSlices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} tomatoSlices\n * @param {number} cheeseSlices\n * @return {number[]}\n */\nvar numOfBurgers = function(tomatoSlices, cheeseSlices) {\n    \n};",
       "Go": "func numOfBurgers(tomatoSlices int, cheeseSlices int) []int {\n    \n}"
@@ -42235,7 +42235,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int countSquares(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countSquares(self, matrix: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countSquares(self, matrix: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int countSquares(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {number}\n */\nvar countSquares = function(matrix) {\n    \n};",
       "Go": "func countSquares(matrix [][]int) int {\n    \n}"
@@ -42398,7 +42398,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> groupThePeople(vector<int>& groupSizes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def groupThePeople(self, groupSizes: List[int]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def groupThePeople(self, groupSizes: List[int]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public List<List<Integer>> groupThePeople(int[] groupSizes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} groupSizes\n * @return {number[][]}\n */\nvar groupThePeople = function(groupSizes) {\n    \n};",
       "Go": "func groupThePeople(groupSizes []int) [][]int {\n    \n}"
@@ -42431,7 +42431,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int smallestDivisor(vector<int>& nums, int threshold) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallestDivisor(self, nums: List[int], threshold: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallestDivisor(self, nums: List[int], threshold: int) -> int:\n        ",
       "Java": "class Solution {\n    public int smallestDivisor(int[] nums, int threshold) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} threshold\n * @return {number}\n */\nvar smallestDivisor = function(nums, threshold) {\n    \n};",
       "Go": "func smallestDivisor(nums []int, threshold int) int {\n    \n}"
@@ -42473,7 +42473,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minFlips(vector<vector<int>>& mat) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minFlips(self, mat: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minFlips(self, mat: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minFlips(int[][] mat) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @return {number}\n */\nvar minFlips = function(mat) {\n    \n};",
       "Go": "func minFlips(mat [][]int) int {\n    \n}"
@@ -42556,7 +42556,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findSpecialInteger(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findSpecialInteger(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findSpecialInteger(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findSpecialInteger(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar findSpecialInteger = function(arr) {\n    \n};",
       "Go": "func findSpecialInteger(arr []int) int {\n    \n}"
@@ -42589,7 +42589,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int removeCoveredIntervals(vector<vector<int>>& intervals) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def removeCoveredIntervals(self, intervals: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def removeCoveredIntervals(self, intervals: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int removeCoveredIntervals(int[][] intervals) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} intervals\n * @return {number}\n */\nvar removeCoveredIntervals = function(intervals) {\n    \n};",
       "Go": "func removeCoveredIntervals(intervals [][]int) int {\n    \n}"
@@ -42622,7 +42622,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minFallingPathSum(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minFallingPathSum(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minFallingPathSum(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minFallingPathSum(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar minFallingPathSum = function(grid) {\n    \n};",
       "Go": "func minFallingPathSum(grid [][]int) int {\n    \n}"
@@ -42655,7 +42655,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\nclass Solution {\npublic:\n    int getDecimalValue(ListNode* head) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def getDecimalValue(self, head: Optional[ListNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def getDecimalValue(self, head: Optional[ListNode]) -> int:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\nclass Solution {\n    public int getDecimalValue(ListNode head) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * @param {ListNode} head\n * @return {number}\n */\nvar getDecimalValue = function(head) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\nfunc getDecimalValue(head *ListNode) int {\n    \n}"
@@ -42686,7 +42686,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sequentialDigits(int low, int high) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sequentialDigits(self, low: int, high: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sequentialDigits(self, low: int, high: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> sequentialDigits(int low, int high) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} low\n * @param {number} high\n * @return {number[]}\n */\nvar sequentialDigits = function(low, high) {\n    \n};",
       "Go": "func sequentialDigits(low int, high int) []int {\n    \n}"
@@ -42721,7 +42721,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSideLength(vector<vector<int>>& mat, int threshold) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSideLength(self, mat: List[List[int]], threshold: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSideLength(self, mat: List[List[int]], threshold: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSideLength(int[][] mat, int threshold) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @param {number} threshold\n * @return {number}\n */\nvar maxSideLength = function(mat, threshold) {\n    \n};",
       "Go": "func maxSideLength(mat [][]int, threshold int) int {\n    \n}"
@@ -42755,7 +42755,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int shortestPath(vector<vector<int>>& grid, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def shortestPath(self, grid: List[List[int]], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def shortestPath(self, grid: List[List[int]], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int shortestPath(int[][] grid, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @param {number} k\n * @return {number}\n */\nvar shortestPath = function(grid, k) {\n    \n};",
       "Go": "func shortestPath(grid [][]int, k int) int {\n    \n}"
@@ -42809,7 +42809,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findNumbers(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findNumbers(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findNumbers(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findNumbers(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findNumbers = function(nums) {\n    \n};",
       "Go": "func findNumbers(nums []int) int {\n    \n}"
@@ -42850,7 +42850,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isPossibleDivide(vector<int>& nums, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isPossibleDivide(self, nums: List[int], k: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isPossibleDivide(self, nums: List[int], k: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isPossibleDivide(int[] nums, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {boolean}\n */\nvar isPossibleDivide = function(nums, k) {\n    \n};",
       "Go": "func isPossibleDivide(nums []int, k int) bool {\n    \n}"
@@ -42920,7 +42920,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxCandies(vector<int>& status, vector<int>& candies, vector<vector<int>>& keys, vector<vector<int>>& containedBoxes, vector<int>& initialBoxes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxCandies(self, status: List[int], candies: List[int], keys: List[List[int]], containedBoxes: List[List[int]], initialBoxes: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxCandies(self, status: List[int], candies: List[int], keys: List[List[int]], containedBoxes: List[List[int]], initialBoxes: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxCandies(int[] status, int[] candies, int[][] keys, int[][] containedBoxes, int[] initialBoxes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} status\n * @param {number[]} candies\n * @param {number[][]} keys\n * @param {number[][]} containedBoxes\n * @param {number[]} initialBoxes\n * @return {number}\n */\nvar maxCandies = function(status, candies, keys, containedBoxes, initialBoxes) {\n    \n};",
       "Go": "func maxCandies(status []int, candies []int, keys [][]int, containedBoxes [][]int, initialBoxes []int) int {\n    \n}"
@@ -42952,7 +42952,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> replaceElements(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def replaceElements(self, arr: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def replaceElements(self, arr: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] replaceElements(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number[]}\n */\nvar replaceElements = function(arr) {\n    \n};",
       "Go": "func replaceElements(arr []int) []int {\n    \n}"
@@ -42990,7 +42990,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findBestValue(vector<int>& arr, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findBestValue(self, arr: List[int], target: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findBestValue(self, arr: List[int], target: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findBestValue(int[] arr, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} target\n * @return {number}\n */\nvar findBestValue = function(arr, target) {\n    \n};",
       "Go": "func findBestValue(arr []int, target int) int {\n    \n}"
@@ -43027,7 +43027,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> pathsWithMaxScore(vector<string>& board) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def pathsWithMaxScore(self, board: List[str]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def pathsWithMaxScore(self, board: List[str]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] pathsWithMaxScore(List<String> board) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} board\n * @return {number[]}\n */\nvar pathsWithMaxScore = function(board) {\n    \n};",
       "Go": "func pathsWithMaxScore(board []string) []int {\n    \n}"
@@ -43061,7 +43061,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int deepestLeavesSum(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def deepestLeavesSum(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def deepestLeavesSum(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int deepestLeavesSum(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar deepestLeavesSum = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc deepestLeavesSum(root *TreeNode) int {\n    \n}"
@@ -43120,7 +43120,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sumZero(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sumZero(self, n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sumZero(self, n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sumZero(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {number[]}\n */\nvar sumZero = function(n) {\n    \n};",
       "Go": "func sumZero(n int) []int {\n    \n}"
@@ -43155,7 +43155,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<int> getAllElements(TreeNode* root1, TreeNode* root2) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def getAllElements(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def getAllElements(self, root1: Optional[TreeNode], root2: Optional[TreeNode]) -> List[int]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public List<Integer> getAllElements(TreeNode root1, TreeNode root2) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root1\n * @param {TreeNode} root2\n * @return {number[]}\n */\nvar getAllElements = function(root1, root2) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc getAllElements(root1 *TreeNode, root2 *TreeNode) []int {\n    \n}"
@@ -43193,7 +43193,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool canReach(vector<int>& arr, int start) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def canReach(self, arr: List[int], start: int) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def canReach(self, arr: List[int], start: int) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean canReach(int[] arr, int start) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} start\n * @return {boolean}\n */\nvar canReach = function(arr, start) {\n    \n};",
       "Go": "func canReach(arr []int, start int) bool {\n    \n}"
@@ -43234,7 +43234,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isSolvable(vector<string>& words, string result) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isSolvable(self, words: List[str], result: str) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isSolvable(self, words: List[str], result: str) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isSolvable(String[] words, String result) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} words\n * @param {string} result\n * @return {boolean}\n */\nvar isSolvable = function(words, result) {\n    \n};",
       "Go": "func isSolvable(words []string, result string) bool {\n    \n}"
@@ -43321,7 +43321,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> xorQueries(vector<int>& arr, vector<vector<int>>& queries) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def xorQueries(self, arr: List[int], queries: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def xorQueries(self, arr: List[int], queries: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] xorQueries(int[] arr, int[][] queries) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number[][]} queries\n * @return {number[]}\n */\nvar xorQueries = function(arr, queries) {\n    \n};",
       "Go": "func xorQueries(arr []int, queries [][]int) []int {\n    \n}"
@@ -43356,7 +43356,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> watchedVideosByFriends(vector<vector<string>>& watchedVideos, vector<vector<int>>& friends, int id, int level) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def watchedVideosByFriends(self, watchedVideos: List[List[str]], friends: List[List[int]], id: int, level: int) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def watchedVideosByFriends(self, watchedVideos: List[List[str]], friends: List[List[int]], id: int, level: int) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> watchedVideosByFriends(List<List<String>> watchedVideos, int[][] friends, int id, int level) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[][]} watchedVideos\n * @param {number[][]} friends\n * @param {number} id\n * @param {number} level\n * @return {string[]}\n */\nvar watchedVideosByFriends = function(watchedVideos, friends, id, level) {\n    \n};",
       "Go": "func watchedVideosByFriends(watchedVideos [][]string, friends [][]int, id int, level int) []string {\n    \n}"
@@ -43427,7 +43427,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> decompressRLElist(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def decompressRLElist(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def decompressRLElist(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] decompressRLElist(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar decompressRLElist = function(nums) {\n    \n};",
       "Go": "func decompressRLElist(nums []int) []int {\n    \n}"
@@ -43460,7 +43460,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> matrixBlockSum(vector<vector<int>>& mat, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def matrixBlockSum(self, mat: List[List[int]], k: int) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def matrixBlockSum(self, mat: List[List[int]], k: int) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] matrixBlockSum(int[][] mat, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @param {number} k\n * @return {number[][]}\n */\nvar matrixBlockSum = function(mat, k) {\n    \n};",
       "Go": "func matrixBlockSum(mat [][]int, k int) [][]int {\n    \n}"
@@ -43495,7 +43495,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int sumEvenGrandparent(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumEvenGrandparent(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumEvenGrandparent(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int sumEvenGrandparent(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar sumEvenGrandparent = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc sumEvenGrandparent(root *TreeNode) int {\n    \n}"
@@ -43564,7 +43564,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> getNoZeroIntegers(int n) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def getNoZeroIntegers(self, n: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def getNoZeroIntegers(self, n: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] getNoZeroIntegers(int n) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @return {number[]}\n */\nvar getNoZeroIntegers = function(n) {\n    \n};",
       "Go": "func getNoZeroIntegers(n int) []int {\n    \n}"
@@ -43640,7 +43640,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int makeConnected(int n, vector<vector<int>>& connections) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def makeConnected(self, n: int, connections: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def makeConnected(self, n: int, connections: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int makeConnected(int n, int[][] connections) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} connections\n * @return {number}\n */\nvar makeConnected = function(n, connections) {\n    \n};",
       "Go": "func makeConnected(n int, connections [][]int) int {\n    \n}"
@@ -43804,7 +43804,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<string> printVertically(string s) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def printVertically(self, s: str) -> List[str]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def printVertically(self, s: str) -> List[str]:\n        ",
       "Java": "class Solution {\n    public List<String> printVertically(String s) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string} s\n * @return {string[]}\n */\nvar printVertically = function(s) {\n    \n};",
       "Go": "func printVertically(s string) []string {\n    \n}"
@@ -43843,7 +43843,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* removeLeafNodes(TreeNode* root, int target) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def removeLeafNodes(self, root: Optional[TreeNode], target: int) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def removeLeafNodes(self, root: Optional[TreeNode], target: int) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode removeLeafNodes(TreeNode root, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @param {number} target\n * @return {TreeNode}\n */\nvar removeLeafNodes = function(root, target) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc removeLeafNodes(root *TreeNode, target int) *TreeNode {\n    \n}"
@@ -43878,7 +43878,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minTaps(int n, vector<int>& ranges) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minTaps(self, n: int, ranges: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minTaps(self, n: int, ranges: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minTaps(int n, int[] ranges) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[]} ranges\n * @return {number}\n */\nvar minTaps = function(n, ranges) {\n    \n};",
       "Go": "func minTaps(n int, ranges []int) int {\n    \n}"
@@ -43980,7 +43980,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<vector<int>> diagonalSort(vector<vector<int>>& mat) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def diagonalSort(self, mat: List[List[int]]) -> List[List[int]]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def diagonalSort(self, mat: List[List[int]]) -> List[List[int]]:\n        ",
       "Java": "class Solution {\n    public int[][] diagonalSort(int[][] mat) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @return {number[][]}\n */\nvar diagonalSort = function(mat) {\n    \n};",
       "Go": "func diagonalSort(mat [][]int) [][]int {\n    \n}"
@@ -44014,7 +44014,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxValueAfterReverse(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxValueAfterReverse(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxValueAfterReverse(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxValueAfterReverse(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar maxValueAfterReverse = function(nums) {\n    \n};",
       "Go": "func maxValueAfterReverse(nums []int) int {\n    \n}"
@@ -44053,7 +44053,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> arrayRankTransform(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def arrayRankTransform(self, arr: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def arrayRankTransform(self, arr: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] arrayRankTransform(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number[]}\n */\nvar arrayRankTransform = function(arr) {\n    \n};",
       "Go": "func arrayRankTransform(arr []int) []int {\n    \n}"
@@ -44129,7 +44129,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> filterRestaurants(vector<vector<int>>& restaurants, int veganFriendly, int maxPrice, int maxDistance) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def filterRestaurants(self, restaurants: List[List[int]], veganFriendly: int, maxPrice: int, maxDistance: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def filterRestaurants(self, restaurants: List[List[int]], veganFriendly: int, maxPrice: int, maxDistance: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> filterRestaurants(int[][] restaurants, int veganFriendly, int maxPrice, int maxDistance) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} restaurants\n * @param {number} veganFriendly\n * @param {number} maxPrice\n * @param {number} maxDistance\n * @return {number[]}\n */\nvar filterRestaurants = function(restaurants, veganFriendly, maxPrice, maxDistance) {\n    \n};",
       "Go": "func filterRestaurants(restaurants [][]int, veganFriendly int, maxPrice int, maxDistance int) []int {\n    \n}"
@@ -44164,7 +44164,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findTheCity(int n, vector<vector<int>>& edges, int distanceThreshold) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findTheCity(self, n: int, edges: List[List[int]], distanceThreshold: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findTheCity(self, n: int, edges: List[List[int]], distanceThreshold: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findTheCity(int n, int[][] edges, int distanceThreshold) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} edges\n * @param {number} distanceThreshold\n * @return {number}\n */\nvar findTheCity = function(n, edges, distanceThreshold) {\n    \n};",
       "Go": "func findTheCity(n int, edges [][]int, distanceThreshold int) int {\n    \n}"
@@ -44203,7 +44203,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minDifficulty(vector<int>& jobDifficulty, int d) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minDifficulty(self, jobDifficulty: List[int], d: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minDifficulty(self, jobDifficulty: List[int], d: int) -> int:\n        ",
       "Java": "class Solution {\n    public int minDifficulty(int[] jobDifficulty, int d) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} jobDifficulty\n * @param {number} d\n * @return {number}\n */\nvar minDifficulty = function(jobDifficulty, d) {\n    \n};",
       "Go": "func minDifficulty(jobDifficulty []int, d int) int {\n    \n}"
@@ -44260,7 +44260,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> kWeakestRows(vector<vector<int>>& mat, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def kWeakestRows(self, mat: List[List[int]], k: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def kWeakestRows(self, mat: List[List[int]], k: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] kWeakestRows(int[][] mat, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} mat\n * @param {number} k\n * @return {number[]}\n */\nvar kWeakestRows = function(mat, k) {\n    \n};",
       "Go": "func kWeakestRows(mat [][]int, k int) []int {\n    \n}"
@@ -44297,7 +44297,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minSetSize(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minSetSize(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minSetSize(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minSetSize(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar minSetSize = function(arr) {\n    \n};",
       "Go": "func minSetSize(arr []int) int {\n    \n}"
@@ -44332,7 +44332,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int maxProduct(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxProduct(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxProduct(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int maxProduct(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar maxProduct = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc maxProduct(root *TreeNode) int {\n    \n}"
@@ -44372,7 +44372,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxJumps(vector<int>& arr, int d) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxJumps(self, arr: List[int], d: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxJumps(self, arr: List[int], d: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxJumps(int[] arr, int d) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} d\n * @return {number}\n */\nvar maxJumps = function(arr, d) {\n    \n};",
       "Go": "func maxJumps(arr []int, d int) int {\n    \n}"
@@ -44481,7 +44481,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numOfSubarrays(vector<int>& arr, int k, int threshold) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numOfSubarrays(self, arr: List[int], k: int, threshold: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numOfSubarrays(self, arr: List[int], k: int, threshold: int) -> int:\n        ",
       "Java": "class Solution {\n    public int numOfSubarrays(int[] arr, int k, int threshold) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @param {number} k\n * @param {number} threshold\n * @return {number}\n */\nvar numOfSubarrays = function(arr, k, threshold) {\n    \n};",
       "Go": "func numOfSubarrays(arr []int, k int, threshold int) int {\n    \n}"
@@ -44556,7 +44556,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minJumps(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minJumps(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minJumps(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int minJumps(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar minJumps = function(arr) {\n    \n};",
       "Go": "func minJumps(arr []int) int {\n    \n}"
@@ -44593,7 +44593,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool checkIfExist(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def checkIfExist(self, arr: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def checkIfExist(self, arr: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean checkIfExist(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {boolean}\n */\nvar checkIfExist = function(arr) {\n    \n};",
       "Go": "func checkIfExist(arr []int) bool {\n    \n}"
@@ -44664,7 +44664,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class TweetCounts {\npublic:\n    TweetCounts() {\n        \n    }\n    \n    void recordTweet(string tweetName, int time) {\n        \n    }\n    \n    vector<int> getTweetCountsPerFrequency(string freq, string tweetName, int startTime, int endTime) {\n        \n    }\n};\n\n/**\n * Your TweetCounts object will be instantiated and called as such:\n * TweetCounts* obj = new TweetCounts();\n * obj->recordTweet(tweetName,time);\n * vector<int> param_2 = obj->getTweetCountsPerFrequency(freq,tweetName,startTime,endTime);\n */",
-      "Python": "class TweetCounts:\n\n    def __init__(self):\n        \n\n    def recordTweet(self, tweetName: str, time: int) -> None:\n        \n\n    def getTweetCountsPerFrequency(self, freq: str, tweetName: str, startTime: int, endTime: int) -> List[int]:\n        \n\n\n# Your TweetCounts object will be instantiated and called as such:\n# obj = TweetCounts()\n# obj.recordTweet(tweetName,time)\n# param_2 = obj.getTweetCountsPerFrequency(freq,tweetName,startTime,endTime)",
+      "Python": "from typing import List, Optional\nclass TweetCounts:\n\n    def __init__(self):\n        \n\n    def recordTweet(self, tweetName: str, time: int) -> None:\n        \n\n    def getTweetCountsPerFrequency(self, freq: str, tweetName: str, startTime: int, endTime: int) -> List[int]:\n        \n\n\n# Your TweetCounts object will be instantiated and called as such:\n# obj = TweetCounts()\n# obj.recordTweet(tweetName,time)\n# param_2 = obj.getTweetCountsPerFrequency(freq,tweetName,startTime,endTime)",
       "Java": "class TweetCounts {\n\n    public TweetCounts() {\n        \n    }\n    \n    public void recordTweet(String tweetName, int time) {\n        \n    }\n    \n    public List<Integer> getTweetCountsPerFrequency(String freq, String tweetName, int startTime, int endTime) {\n        \n    }\n}\n\n/**\n * Your TweetCounts object will be instantiated and called as such:\n * TweetCounts obj = new TweetCounts();\n * obj.recordTweet(tweetName,time);\n * List<Integer> param_2 = obj.getTweetCountsPerFrequency(freq,tweetName,startTime,endTime);\n */",
       "JavaScript": "\nvar TweetCounts = function() {\n    \n};\n\n/** \n * @param {string} tweetName \n * @param {number} time\n * @return {void}\n */\nTweetCounts.prototype.recordTweet = function(tweetName, time) {\n    \n};\n\n/** \n * @param {string} freq \n * @param {string} tweetName \n * @param {number} startTime \n * @param {number} endTime\n * @return {number[]}\n */\nTweetCounts.prototype.getTweetCountsPerFrequency = function(freq, tweetName, startTime, endTime) {\n    \n};\n\n/** \n * Your TweetCounts object will be instantiated and called as such:\n * var obj = new TweetCounts()\n * obj.recordTweet(tweetName,time)\n * var param_2 = obj.getTweetCountsPerFrequency(freq,tweetName,startTime,endTime)\n */",
       "Go": "type TweetCounts struct {\n    \n}\n\n\nfunc Constructor() TweetCounts {\n    \n}\n\n\nfunc (this *TweetCounts) RecordTweet(tweetName string, time int)  {\n    \n}\n\n\nfunc (this *TweetCounts) GetTweetCountsPerFrequency(freq string, tweetName string, startTime int, endTime int) []int {\n    \n}\n\n\n/**\n * Your TweetCounts object will be instantiated and called as such:\n * obj := Constructor();\n * obj.RecordTweet(tweetName,time);\n * param_2 := obj.GetTweetCountsPerFrequency(freq,tweetName,startTime,endTime);\n */"
@@ -44706,7 +44706,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxStudents(vector<vector<char>>& seats) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxStudents(self, seats: List[List[str]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxStudents(self, seats: List[List[str]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxStudents(char[][] seats) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {character[][]} seats\n * @return {number}\n */\nvar maxStudents = function(seats) {\n    \n};",
       "Go": "func maxStudents(seats [][]byte) int {\n    \n}"
@@ -44762,7 +44762,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int countNegatives(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def countNegatives(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def countNegatives(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int countNegatives(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar countNegatives = function(grid) {\n    \n};",
       "Go": "func countNegatives(grid [][]int) int {\n    \n}"
@@ -44828,7 +44828,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxEvents(vector<vector<int>>& events) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxEvents(self, events: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxEvents(self, events: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxEvents(int[][] events) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} events\n * @return {number}\n */\nvar maxEvents = function(events) {\n    \n};",
       "Go": "func maxEvents(events [][]int) int {\n    \n}"
@@ -44866,7 +44866,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool isPossible(vector<int>& target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def isPossible(self, target: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def isPossible(self, target: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean isPossible(int[] target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} target\n * @return {boolean}\n */\nvar isPossible = function(target) {\n    \n};",
       "Go": "func isPossible(target []int) bool {\n    \n}"
@@ -44922,7 +44922,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> sortByBits(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sortByBits(self, arr: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sortByBits(self, arr: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] sortByBits(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number[]}\n */\nvar sortByBits = function(arr) {\n    \n};",
       "Go": "func sortByBits(arr []int) []int {\n    \n}"
@@ -44951,7 +44951,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Cashier {\npublic:\n    Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {\n        \n    }\n    \n    double getBill(vector<int> product, vector<int> amount) {\n        \n    }\n};\n\n/**\n * Your Cashier object will be instantiated and called as such:\n * Cashier* obj = new Cashier(n, discount, products, prices);\n * double param_1 = obj->getBill(product,amount);\n */",
-      "Python": "class Cashier:\n\n    def __init__(self, n: int, discount: int, products: List[int], prices: List[int]):\n        \n\n    def getBill(self, product: List[int], amount: List[int]) -> float:\n        \n\n\n# Your Cashier object will be instantiated and called as such:\n# obj = Cashier(n, discount, products, prices)\n# param_1 = obj.getBill(product,amount)",
+      "Python": "from typing import List, Optional\nclass Cashier:\n\n    def __init__(self, n: int, discount: int, products: List[int], prices: List[int]):\n        \n\n    def getBill(self, product: List[int], amount: List[int]) -> float:\n        \n\n\n# Your Cashier object will be instantiated and called as such:\n# obj = Cashier(n, discount, products, prices)\n# param_1 = obj.getBill(product,amount)",
       "Java": "class Cashier {\n\n    public Cashier(int n, int discount, int[] products, int[] prices) {\n        \n    }\n    \n    public double getBill(int[] product, int[] amount) {\n        \n    }\n}\n\n/**\n * Your Cashier object will be instantiated and called as such:\n * Cashier obj = new Cashier(n, discount, products, prices);\n * double param_1 = obj.getBill(product,amount);\n */",
       "JavaScript": "/**\n * @param {number} n\n * @param {number} discount\n * @param {number[]} products\n * @param {number[]} prices\n */\nvar Cashier = function(n, discount, products, prices) {\n    \n};\n\n/** \n * @param {number[]} product \n * @param {number[]} amount\n * @return {number}\n */\nCashier.prototype.getBill = function(product, amount) {\n    \n};\n\n/** \n * Your Cashier object will be instantiated and called as such:\n * var obj = new Cashier(n, discount, products, prices)\n * var param_1 = obj.getBill(product,amount)\n */",
       "Go": "type Cashier struct {\n    \n}\n\n\nfunc Constructor(n int, discount int, products []int, prices []int) Cashier {\n    \n}\n\n\nfunc (this *Cashier) GetBill(product []int, amount []int) float64 {\n    \n}\n\n\n/**\n * Your Cashier object will be instantiated and called as such:\n * obj := Constructor(n, discount, products, prices);\n * param_1 := obj.GetBill(product,amount);\n */"
@@ -45101,7 +45101,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool validateBinaryTreeNodes(int n, vector<int>& leftChild, vector<int>& rightChild) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def validateBinaryTreeNodes(self, n: int, leftChild: List[int], rightChild: List[int]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def validateBinaryTreeNodes(self, n: int, leftChild: List[int], rightChild: List[int]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean validateBinaryTreeNodes(int n, int[] leftChild, int[] rightChild) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[]} leftChild\n * @param {number[]} rightChild\n * @return {boolean}\n */\nvar validateBinaryTreeNodes = function(n, leftChild, rightChild) {\n    \n};",
       "Go": "func validateBinaryTreeNodes(n int, leftChild []int, rightChild []int) bool {\n    \n}"
@@ -45137,7 +45137,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> closestDivisors(int num) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def closestDivisors(self, num: int) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def closestDivisors(self, num: int) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] closestDivisors(int num) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} num\n * @return {number[]}\n */\nvar closestDivisors = function(num) {\n    \n};",
       "Go": "func closestDivisors(num int) []int {\n    \n}"
@@ -45176,7 +45176,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string largestMultipleOfThree(vector<int>& digits) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def largestMultipleOfThree(self, digits: List[int]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def largestMultipleOfThree(self, digits: List[int]) -> str:\n        ",
       "Java": "class Solution {\n    public String largestMultipleOfThree(int[] digits) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} digits\n * @return {string}\n */\nvar largestMultipleOfThree = function(digits) {\n    \n};",
       "Go": "func largestMultipleOfThree(digits []int) string {\n    \n}"
@@ -45236,7 +45236,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> smallerNumbersThanCurrent(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def smallerNumbersThanCurrent(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def smallerNumbersThanCurrent(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] smallerNumbersThanCurrent(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar smallerNumbersThanCurrent = function(nums) {\n    \n};",
       "Go": "func smallerNumbersThanCurrent(nums []int) []int {\n    \n}"
@@ -45276,7 +45276,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string rankTeams(vector<string>& votes) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def rankTeams(self, votes: List[str]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def rankTeams(self, votes: List[str]) -> str:\n        ",
       "Java": "class Solution {\n    public String rankTeams(String[] votes) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {string[]} votes\n * @return {string}\n */\nvar rankTeams = function(votes) {\n    \n};",
       "Go": "func rankTeams(votes []string) string {\n    \n}"
@@ -45316,7 +45316,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode() : val(0), next(nullptr) {}\n *     ListNode(int x) : val(x), next(nullptr) {}\n *     ListNode(int x, ListNode *next) : val(x), next(next) {}\n * };\n */\n/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isSubPath(ListNode* head, TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSubPath(self, head: Optional[ListNode], root: Optional[TreeNode]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def isSubPath(self, head: Optional[ListNode], root: Optional[TreeNode]) -> bool:\n        ",
       "Java": "/**\n * Definition for singly-linked list.\n * public class ListNode {\n *     int val;\n *     ListNode next;\n *     ListNode() {}\n *     ListNode(int val) { this.val = val; }\n *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n * }\n */\n/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public boolean isSubPath(ListNode head, TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for singly-linked list.\n * function ListNode(val, next) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.next = (next===undefined ? null : next)\n * }\n */\n/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {ListNode} head\n * @param {TreeNode} root\n * @return {boolean}\n */\nvar isSubPath = function(head, root) {\n    \n};",
       "Go": "/**\n * Definition for singly-linked list.\n * type ListNode struct {\n *     Val int\n *     Next *ListNode\n * }\n */\n/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc isSubPath(head *ListNode, root *TreeNode) bool {\n    \n}"
@@ -45358,7 +45358,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int minCost(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minCost(self, grid: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minCost(self, grid: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int minCost(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar minCost = function(grid) {\n    \n};",
       "Go": "func minCost(grid [][]int) int {\n    \n}"
@@ -45496,7 +45496,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int longestZigZag(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def longestZigZag(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def longestZigZag(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int longestZigZag(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar longestZigZag = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc longestZigZag(root *TreeNode) int {\n    \n}"
@@ -45538,7 +45538,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int maxSumBST(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxSumBST(self, root: Optional[TreeNode]) -> int:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def maxSumBST(self, root: Optional[TreeNode]) -> int:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public int maxSumBST(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {number}\n */\nvar maxSumBST = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc maxSumBST(root *TreeNode) int {\n    \n}"
@@ -45608,7 +45608,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numTimesAllBlue(vector<int>& flips) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numTimesAllBlue(self, flips: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numTimesAllBlue(self, flips: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numTimesAllBlue(int[] flips) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} flips\n * @return {number}\n */\nvar numTimesAllBlue = function(flips) {\n    \n};",
       "Go": "func numTimesAllBlue(flips []int) int {\n    \n}"
@@ -45643,7 +45643,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numOfMinutes(int n, int headID, vector<int>& manager, vector<int>& informTime) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numOfMinutes(self, n: int, headID: int, manager: List[int], informTime: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numOfMinutes(self, n: int, headID: int, manager: List[int], informTime: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numOfMinutes(int n, int headID, int[] manager, int[] informTime) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number} headID\n * @param {number[]} manager\n * @param {number[]} informTime\n * @return {number}\n */\nvar numOfMinutes = function(n, headID, manager, informTime) {\n    \n};",
       "Go": "func numOfMinutes(n int, headID int, manager []int, informTime []int) int {\n    \n}"
@@ -45679,7 +45679,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    double frogPosition(int n, vector<vector<int>>& edges, int t, int target) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def frogPosition(self, n: int, edges: List[List[int]], t: int, target: int) -> float:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def frogPosition(self, n: int, edges: List[List[int]], t: int, target: int) -> float:\n        ",
       "Java": "class Solution {\n    public double frogPosition(int n, int[][] edges, int t, int target) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} edges\n * @param {number} t\n * @param {number} target\n * @return {number}\n */\nvar frogPosition = function(n, edges, t, target) {\n    \n};",
       "Go": "func frogPosition(n int, edges [][]int, t int, target int) float64 {\n    \n}"
@@ -45792,7 +45792,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> luckyNumbers(vector<vector<int>>& matrix) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def luckyNumbers(self, matrix: List[List[int]]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def luckyNumbers(self, matrix: List[List[int]]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> luckyNumbers(int[][] matrix) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} matrix\n * @return {number[]}\n */\nvar luckyNumbers = function(matrix) {\n    \n};",
       "Go": "func luckyNumbers(matrix [][]int) []int {\n    \n}"
@@ -45858,7 +45858,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* balanceBST(TreeNode* root) {\n        \n    }\n};",
-      "Python": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def balanceBST(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
+      "Python": "from typing import List, Optional\n# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def balanceBST(self, root: Optional[TreeNode]) -> Optional[TreeNode]:\n        ",
       "Java": "/**\n * Definition for a binary tree node.\n * public class TreeNode {\n *     int val;\n *     TreeNode left;\n *     TreeNode right;\n *     TreeNode() {}\n *     TreeNode(int val) { this.val = val; }\n *     TreeNode(int val, TreeNode left, TreeNode right) {\n *         this.val = val;\n *         this.left = left;\n *         this.right = right;\n *     }\n * }\n */\nclass Solution {\n    public TreeNode balanceBST(TreeNode root) {\n        \n    }\n}",
       "JavaScript": "/**\n * Definition for a binary tree node.\n * function TreeNode(val, left, right) {\n *     this.val = (val===undefined ? 0 : val)\n *     this.left = (left===undefined ? null : left)\n *     this.right = (right===undefined ? null : right)\n * }\n */\n/**\n * @param {TreeNode} root\n * @return {TreeNode}\n */\nvar balanceBST = function(root) {\n    \n};",
       "Go": "/**\n * Definition for a binary tree node.\n * type TreeNode struct {\n *     Val int\n *     Left *TreeNode\n *     Right *TreeNode\n * }\n */\nfunc balanceBST(root *TreeNode) *TreeNode {\n    \n}"
@@ -45896,7 +45896,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxPerformance(int n, vector<int>& speed, vector<int>& efficiency, int k) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxPerformance(self, n: int, speed: List[int], efficiency: List[int], k: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxPerformance(self, n: int, speed: List[int], efficiency: List[int], k: int) -> int:\n        ",
       "Java": "class Solution {\n    public int maxPerformance(int n, int[] speed, int[] efficiency, int k) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[]} speed\n * @param {number[]} efficiency\n * @param {number} k\n * @return {number}\n */\nvar maxPerformance = function(n, speed, efficiency, k) {\n    \n};",
       "Go": "func maxPerformance(n int, speed []int, efficiency []int, k int) int {\n    \n}"
@@ -45956,7 +45956,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findTheDistanceValue(vector<int>& arr1, vector<int>& arr2, int d) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findTheDistanceValue(self, arr1: List[int], arr2: List[int], d: int) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findTheDistanceValue(self, arr1: List[int], arr2: List[int], d: int) -> int:\n        ",
       "Java": "class Solution {\n    public int findTheDistanceValue(int[] arr1, int[] arr2, int d) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr1\n * @param {number[]} arr2\n * @param {number} d\n * @return {number}\n */\nvar findTheDistanceValue = function(arr1, arr2, d) {\n    \n};",
       "Go": "func findTheDistanceValue(arr1 []int, arr2 []int, d int) int {\n    \n}"
@@ -45995,7 +45995,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxNumberOfFamilies(int n, vector<vector<int>>& reservedSeats) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxNumberOfFamilies(self, n: int, reservedSeats: List[List[int]]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxNumberOfFamilies(self, n: int, reservedSeats: List[List[int]]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxNumberOfFamilies(int n, int[][] reservedSeats) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number} n\n * @param {number[][]} reservedSeats\n * @return {number}\n */\nvar maxNumberOfFamilies = function(n, reservedSeats) {\n    \n};",
       "Go": "func maxNumberOfFamilies(n int, reservedSeats [][]int) int {\n    \n}"
@@ -46066,7 +46066,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSizeSlices(vector<int>& slices) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSizeSlices(self, slices: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSizeSlices(self, slices: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSizeSlices(int[] slices) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} slices\n * @return {number}\n */\nvar maxSizeSlices = function(slices) {\n    \n};",
       "Go": "func maxSizeSlices(slices []int) int {\n    \n}"
@@ -46102,7 +46102,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> createTargetArray(vector<int>& nums, vector<int>& index) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def createTargetArray(self, nums: List[int], index: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def createTargetArray(self, nums: List[int], index: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public int[] createTargetArray(int[] nums, int[] index) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @param {number[]} index\n * @return {number[]}\n */\nvar createTargetArray = function(nums, index) {\n    \n};",
       "Go": "func createTargetArray(nums []int, index []int) []int {\n    \n}"
@@ -46138,7 +46138,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int sumFourDivisors(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def sumFourDivisors(self, nums: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def sumFourDivisors(self, nums: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int sumFourDivisors(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar sumFourDivisors = function(nums) {\n    \n};",
       "Go": "func sumFourDivisors(nums []int) int {\n    \n}"
@@ -46180,7 +46180,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    bool hasValidPath(vector<vector<int>>& grid) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def hasValidPath(self, grid: List[List[int]]) -> bool:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def hasValidPath(self, grid: List[List[int]]) -> bool:\n        ",
       "Java": "class Solution {\n    public boolean hasValidPath(int[][] grid) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[][]} grid\n * @return {boolean}\n */\nvar hasValidPath = function(grid) {\n    \n};",
       "Go": "func hasValidPath(grid [][]int) bool {\n    \n}"
@@ -46287,7 +46287,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int findLucky(vector<int>& arr) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def findLucky(self, arr: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def findLucky(self, arr: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int findLucky(int[] arr) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} arr\n * @return {number}\n */\nvar findLucky = function(arr) {\n    \n};",
       "Go": "func findLucky(arr []int) int {\n    \n}"
@@ -46327,7 +46327,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int numTeams(vector<int>& rating) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def numTeams(self, rating: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def numTeams(self, rating: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int numTeams(int[] rating) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} rating\n * @return {number}\n */\nvar numTeams = function(rating) {\n    \n};",
       "Go": "func numTeams(rating []int) int {\n    \n}"
@@ -46574,7 +46574,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    int maxSatisfaction(vector<int>& satisfaction) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def maxSatisfaction(self, satisfaction: List[int]) -> int:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def maxSatisfaction(self, satisfaction: List[int]) -> int:\n        ",
       "Java": "class Solution {\n    public int maxSatisfaction(int[] satisfaction) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} satisfaction\n * @return {number}\n */\nvar maxSatisfaction = function(satisfaction) {\n    \n};",
       "Go": "func maxSatisfaction(satisfaction []int) int {\n    \n}"
@@ -46609,7 +46609,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    vector<int> minSubsequence(vector<int>& nums) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def minSubsequence(self, nums: List[int]) -> List[int]:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def minSubsequence(self, nums: List[int]) -> List[int]:\n        ",
       "Java": "class Solution {\n    public List<Integer> minSubsequence(int[] nums) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar minSubsequence = function(nums) {\n    \n};",
       "Go": "func minSubsequence(nums []int) []int {\n    \n}"
@@ -46724,7 +46724,7 @@ export const PROBLEMS_DATA: Problem[] = [
     ],
     "starterCode": {
       "C++": "class Solution {\npublic:\n    string stoneGameIII(vector<int>& stoneValue) {\n        \n    }\n};",
-      "Python": "class Solution:\n    def stoneGameIII(self, stoneValue: List[int]) -> str:\n        ",
+      "Python": "from typing import List, Optional\nclass Solution:\n    def stoneGameIII(self, stoneValue: List[int]) -> str:\n        ",
       "Java": "class Solution {\n    public String stoneGameIII(int[] stoneValue) {\n        \n    }\n}",
       "JavaScript": "/**\n * @param {number[]} stoneValue\n * @return {string}\n */\nvar stoneGameIII = function(stoneValue) {\n    \n};",
       "Go": "func stoneGameIII(stoneValue []int) string {\n    \n}"

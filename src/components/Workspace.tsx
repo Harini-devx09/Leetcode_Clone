@@ -43,6 +43,113 @@ import { cpp } from '@codemirror/lang-cpp';
 import { go } from '@codemirror/lang-go';
 import { oneDark } from '@codemirror/theme-one-dark';
 
+// ─── SQL / Database helpers ────────────────────────────────────────────────
+
+/**
+ * Parses an ASCII-art table (the kind LeetCode embeds in problem descriptions)
+ * into a { headers, rows } structure.
+ *
+ * Handles lines like:
+ *   +----+--------+
+ *   | id | salary |
+ */
+function parseSqlAsciiTable(block: string): { headers: string[]; rows: string[][] } | null {
+  const lines = block.split('\n').map(l => l.trim()).filter(Boolean);
+  // Data lines are those starting with '|'
+  const dataLines = lines.filter(l => l.startsWith('|'));
+  if (dataLines.length < 1) return null;
+
+  const splitRow = (line: string) =>
+    line.split('|').map(c => c.trim()).filter((c, i, arr) => i > 0 && i < arr.length - 1);
+
+  const [headerLine, ...bodyLines] = dataLines;
+  const headers = splitRow(headerLine);
+  const rows = bodyLines.map(splitRow);
+  return { headers, rows };
+}
+
+/** Renders a parsed SQL table as a styled component. */
+function SqlTable({ headers, rows, caption }: { headers: string[]; rows: string[][]; caption?: string }) {
+  if (!headers.length) return null;
+  return (
+    <div className="overflow-x-auto rounded-lg border border-border-card">
+      {caption && (
+        <div className="px-3 py-1.5 bg-elevated/60 border-b border-border-card text-[10px] font-mono text-secondary font-semibold">
+          {caption}
+        </div>
+      )}
+      <table className="w-full text-[11px] font-mono border-collapse">
+        <thead>
+          <tr className="bg-elevated/40">
+            {headers.map((h, i) => (
+              <th
+                key={i}
+                className="px-3 py-1.5 text-left text-emerald-400 font-semibold border-b border-border-card whitespace-nowrap"
+              >
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row, ri) => (
+            <tr key={ri} className={ri % 2 === 0 ? 'bg-card/20' : 'bg-transparent'}>
+              {row.map((cell, ci) => (
+                <td
+                  key={ci}
+                  className="px-3 py-1 text-text-main border-b border-border-card/50 whitespace-nowrap"
+                >
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/**
+ * Given a full SQL problem description string, extracts all fenced code blocks
+ * (```...```) and returns structured sections. Each section has:
+ *   - label  : the heading immediately before the block (e.g. "Input:", "Output:")
+ *   - content: the raw text inside the block
+ */
+interface SqlSection {
+  label: string;
+  table: { headers: string[]; rows: string[][] } | null;
+  raw: string;
+}
+
+function extractSqlSections(description: string): SqlSection[] {
+  const sections: SqlSection[] = [];
+  const fenceRe = /```([\s\S]*?)```/g;
+  let match: RegExpExecArray | null;
+  while ((match = fenceRe.exec(description)) !== null) {
+    const content = match[1].trim();
+    // Find the label on the line immediately before this fence
+    const before = description.slice(0, match.index);
+    const prevLines = before.split('\n');
+    const label = prevLines[prevLines.length - 1].trim().replace(/^\*\*|\*\*$/g, '');
+    const table = parseSqlAsciiTable(content);
+    sections.push({ label, raw: content, table });
+  }
+  return sections;
+}
+
+/**
+ * Strips the fenced code blocks and markdown bold markers from a description,
+ * returning the plain prose portions.
+ */
+function stripSqlCodeBlocks(description: string): string {
+  return description
+    .replace(/```[\s\S]*?```/g, '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .trim();
+}
+
+
 // ---------- Client-side Judge0 fallback ----------
 // When the server's Judge0 runner is unreachable (rate-limited / down), the server
 // returns a `fallback` payload. The browser then submits each pre-wrapped test case
@@ -257,7 +364,8 @@ export default function Workspace({
   const [userCode, setUserCode] = useState('');
   const [isSaving, setIsSaving] = useState(false);
 
-
+  // Detect SQL / Database problems
+  const isSqlProblem = problem.category === 'Database' || problem.topics.includes('Database') || language === 'SQL';
   // CodeMirror: language extension mapping
   const getLangExt = (lang: string) => {
     switch (lang) {
@@ -266,6 +374,7 @@ export default function Workspace({
       case 'Java': return java();
       case 'C++': return cpp();
       case 'Go': return go();
+      case 'SQL': return [];
       default: return javascript();
     }
   };
@@ -292,8 +401,12 @@ export default function Workspace({
     return diagnostics;
   });
 
-  // Synchronize language from URL parameter on initial mount
+  // Synchronize language from URL parameter on initial mount or set SQL for Database problems
   useEffect(() => {
+    if (problem.category === 'Database' || problem.topics.includes('Database')) {
+      setLanguage('SQL');
+      return;
+    }
     if (typeof window !== 'undefined') {
       const searchParams = new URLSearchParams(window.location.search);
       const urlLang = searchParams.get('lang')?.toLowerCase();
@@ -304,6 +417,7 @@ export default function Workspace({
           java: 'Java',
           cpp: 'C++',
           go: 'Go',
+          sql: 'SQL',
         };
         const mappedLang = langMap[urlLang];
         if (mappedLang) {
@@ -311,7 +425,7 @@ export default function Workspace({
         }
       }
     }
-  }, []);
+  }, [problem]);
 
   // Terminal & Execution State
   const [isTerminalExpanded, setIsTerminalExpanded] = useState(true);
@@ -375,7 +489,13 @@ export default function Workspace({
       initialCode = '';
     }
     if (!initialCode) {
-      if (problem.difficulty === 'Easy' || problem.difficulty === 'Medium') {
+      if (language === 'SQL') {
+        initialCode = problem.starterCode?.['SQL'] || (
+          problem.id === 1148
+            ? "-- Write your SQL query solution below\nSELECT DISTINCT author_id AS id FROM Views WHERE author_id = viewer_id ORDER BY id ASC;"
+            : "-- Write your SQL query solution below\n"
+        );
+      } else if (problem.difficulty === 'Easy' || problem.difficulty === 'Medium') {
         initialCode = '';
       } else {
         initialCode = problem.starterCode[language] || problem.starterCode['C++'] || '';
@@ -940,30 +1060,144 @@ export default function Workspace({
                       </div>
 
                       {/* Examples Execution Blocks */}
-                      <div className="flex flex-col gap-4">
-                        <p className="text-xs font-mono text-text-muted uppercase tracking-wider">Example Executions</p>
-                        {problem.examples.map((ex, idx) => (
-                          <div 
-                            key={idx}
-                            className="bg-elevated/35 border border-border-card rounded-xl p-4 flex flex-col gap-2 text-xs font-mono"
-                          >
-                            <p className="font-semibold text-primary">Example {idx + 1}:</p>
-                            <div className="grid grid-cols-1 gap-1 text-text-main pl-2 border-l-2 border-border-card">
-                              <div>
-                                <span className="text-text-muted">Input:</span> {ex.input}
-                              </div>
-                              <div>
-                                <span className="text-text-muted">Output:</span> {ex.output}
-                              </div>
-                              {ex.explanation && (
-                                <div className="mt-1 leading-relaxed">
-                                  <span className="text-text-muted">Explanation:</span> {ex.explanation}
-                                </div>
-                              )}
+                      {isSqlProblem ? (
+                        // ── SQL problem: parse ASCII tables from description ──
+                        (() => {
+                          const sections = extractSqlSections(problem.description);
+                          const prose = stripSqlCodeBlocks(problem.description);
+                          if (sections.length === 0) return null;
+
+                          // Group sections into Input/Output pairs
+                          const groups: { input?: SqlSection; schema?: SqlSection[]; output?: SqlSection; explanation?: string }[] = [];
+                          let current: typeof groups[0] = { schema: [] };
+
+                          sections.forEach((sec) => {
+                            const lbl = sec.label.toLowerCase();
+                            if (lbl.includes('input') || lbl.includes('example')) {
+                              if (current.input || (current.schema && current.schema.length > 0)) {
+                                groups.push(current);
+                                current = { schema: [] };
+                              }
+                              current.input = sec;
+                            } else if (lbl.includes('output')) {
+                              current.output = sec;
+                            } else if (lbl.includes('column name') || lbl.includes('column') || !lbl) {
+                              current.schema = [...(current.schema || []), sec];
+                            } else {
+                              current.schema = [...(current.schema || []), sec];
+                            }
+                          });
+                          if (current.input || (current.schema && current.schema.length > 0)) groups.push(current);
+
+                          return (
+                            <div className="flex flex-col gap-5">
+                              <p className="text-xs font-mono text-text-muted uppercase tracking-wider">Table Schema &amp; Examples</p>
+
+                              {/* Schema tables (Column Name / Type tables) */}
+                              {(() => {
+                                const schemaSecs = sections.filter(s =>
+                                  s.table && s.table.headers.some(h =>
+                                    /column.?name|type/i.test(h)
+                                  )
+                                );
+                                if (schemaSecs.length === 0) return null;
+                                return (
+                                  <div className="flex flex-col gap-3">
+                                    <p className="text-[10px] font-mono text-secondary uppercase tracking-widest">Table Schema</p>
+                                    {schemaSecs.map((sec, i) => {
+                                      // extract table name from surrounding text
+                                      const beforeSec = problem.description.slice(0, problem.description.indexOf('```' + sec.raw));
+                                      const labelMatch = beforeSec.match(/(\w+)\s+table[:\s]*$/im);
+                                      const tblName = labelMatch ? labelMatch[1] : `Table ${i + 1}`;
+                                      return sec.table ? (
+                                        <SqlTable key={i} headers={sec.table.headers} rows={sec.table.rows} caption={tblName} />
+                                      ) : null;
+                                    })}
+                                  </div>
+                                );
+                              })()}
+
+                              {/* Input / Output example pairs */}
+                              {(() => {
+                                const ioSecs = sections.filter(s =>
+                                  s.table && !s.table.headers.some(h => /column.?name|type/i.test(h))
+                                );
+                                if (ioSecs.length === 0) return null;
+
+                                // Pair input-like and output-like sections
+                                const inputSecs = ioSecs.filter(s => {
+                                  const lbl = s.label.toLowerCase();
+                                  return lbl.includes('input') || (!lbl.includes('output') && !lbl.includes('result'));
+                                });
+                                const outputSecs = ioSecs.filter(s =>
+                                  s.label.toLowerCase().includes('output') || s.label.toLowerCase().includes('result')
+                                );
+
+                                const pairs = Math.max(inputSecs.length, outputSecs.length);
+                                if (pairs === 0) return null;
+
+                                return (
+                                  <div className="flex flex-col gap-5">
+                                    <p className="text-[10px] font-mono text-secondary uppercase tracking-widest">Input / Output Examples</p>
+                                    {Array.from({ length: pairs }).map((_, i) => (
+                                      <div key={i} className="bg-elevated/35 border border-border-card rounded-xl p-4 flex flex-col gap-3">
+                                        <p className="text-xs font-semibold text-primary font-mono">Example {i + 1}:</p>
+                                        <div className="flex flex-col gap-3">
+                                          {inputSecs[i] && inputSecs[i].table && (
+                                            <div className="flex flex-col gap-1.5">
+                                              <span className="text-[10px] text-text-muted font-mono uppercase">Input</span>
+                                              <SqlTable
+                                                headers={inputSecs[i].table!.headers}
+                                                rows={inputSecs[i].table!.rows}
+                                                caption={inputSecs[i].label.replace(/[Ii]nput[:\s]*/g, '').trim() || undefined}
+                                              />
+                                            </div>
+                                          )}
+                                          {outputSecs[i] && outputSecs[i].table && (
+                                            <div className="flex flex-col gap-1.5">
+                                              <span className="text-[10px] text-text-muted font-mono uppercase">Output</span>
+                                              <SqlTable
+                                                headers={outputSecs[i].table!.headers}
+                                                rows={outputSecs[i].table!.rows}
+                                              />
+                                            </div>
+                                          )}
+                                        </div>
+                                      </div>
+                                    ))}
+                                  </div>
+                                );
+                              })()}
                             </div>
-                          </div>
-                        ))}
-                      </div>
+                          );
+                        })()
+                      ) : (
+                        // ── Regular algorithmic problem examples ──
+                        <div className="flex flex-col gap-4">
+                          <p className="text-xs font-mono text-text-muted uppercase tracking-wider">Example Executions</p>
+                          {problem.examples.map((ex, idx) => (
+                            <div 
+                              key={idx}
+                              className="bg-elevated/35 border border-border-card rounded-xl p-4 flex flex-col gap-2 text-xs font-mono"
+                            >
+                              <p className="font-semibold text-primary">Example {idx + 1}:</p>
+                              <div className="grid grid-cols-1 gap-1 text-text-main pl-2 border-l-2 border-border-card">
+                                <div>
+                                  <span className="text-text-muted">Input:</span> {ex.input}
+                                </div>
+                                <div>
+                                  <span className="text-text-muted">Output:</span> {ex.output}
+                                </div>
+                                {ex.explanation && (
+                                  <div className="mt-1 leading-relaxed">
+                                    <span className="text-text-muted">Explanation:</span> {ex.explanation}
+                                  </div>
+                                )}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
                     </>
                   )}
 
@@ -1171,7 +1405,10 @@ export default function Workspace({
                     onChange={(e) => setLanguage(e.target.value)}
                     className="bg-card border border-border-light focus:outline-none rounded text-xs text-primary px-3 py-1 pr-6 cursor-pointer appearance-none font-mono"
                   >
-                    {['JavaScript', 'Python', 'C++', 'Java', 'Go'].map(lang => (
+                    {(problem.category === 'Database' || problem.topics.includes('Database')
+                      ? ['SQL', 'JavaScript', 'Python', 'C++', 'Java', 'Go']
+                      : ['JavaScript', 'Python', 'C++', 'Java', 'Go']
+                    ).map(lang => (
                       <option key={lang} value={lang}>{lang}</option>
                     ))}
                   </select>
@@ -1272,27 +1509,87 @@ export default function Workspace({
             {isTerminalExpanded && (
               <div className="flex-1 p-4 overflow-y-auto bg-term text-xs font-mono min-h-0">
                 {activeConsoleTab === 'Testcase' ? (
-                  <div className="flex flex-col gap-3">
-                    <span className="text-muted">Enter testcase parameters:</span>
-                    <textarea
-                      value={customTestcaseInput}
-                      onChange={(e) => setCustomTestcaseInput(e.target.value)}
-                      placeholder={`[2,7,11,15]\n9`}
-                      spellCheck={false}
-                      className="w-full h-24 bg-card border border-border-light focus:border-hover focus:outline-none rounded-lg p-3 text-emerald-400 placeholder-line-text"
-                    />
-                    <span className="text-[10px] text-muted">
-                      Each line is one function argument in JSON format.
-                    </span>
-                    <span className="text-muted">Expected output:</span>
-                    <textarea
-                      value={customExpectedOutput}
-                      onChange={(e) => setCustomExpectedOutput(e.target.value)}
-                      placeholder={`[0,1]`}
-                      spellCheck={false}
-                      className="w-full h-12 bg-card border border-border-light focus:border-hover focus:outline-none rounded-lg p-3 text-emerald-400 placeholder-line-text"
-                    />
-                  </div>
+                  isSqlProblem ? (
+                    // ── SQL testcase panel: show info + the input tables from description ──
+                    <div className="flex flex-col gap-4">
+                      <div className="flex items-center gap-2 text-secondary">
+                        <span className="text-[10px] font-mono bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2 py-0.5 rounded">SQL</span>
+                        <span className="text-muted text-[10px]">Test cases are executed against the sample tables defined in the problem.</span>
+                      </div>
+
+                      {/* Render SQL input tables from the description */}
+                      {(() => {
+                        const sections = extractSqlSections(problem.description);
+                        const dataTables = sections.filter(s =>
+                          s.table &&
+                          !s.table.headers.some(h => /column.?name|type/i.test(h)) &&
+                          !s.label.toLowerCase().includes('output') &&
+                          !s.label.toLowerCase().includes('result')
+                        );
+                        if (dataTables.length === 0) {
+                          return (
+                            <div className="text-muted text-[11px] py-4 text-center">
+                              Sample input tables will appear here once the problem data includes examples.
+                            </div>
+                          );
+                        }
+                        return (
+                          <div className="flex flex-col gap-3">
+                            <span className="text-[10px] text-muted uppercase font-mono tracking-wider">Sample Input Tables</span>
+                            {dataTables.map((sec, i) => (
+                              sec.table ? (
+                                <SqlTable
+                                  key={i}
+                                  headers={sec.table.headers}
+                                  rows={sec.table.rows}
+                                  caption={sec.label.replace(/[Ii]nput[:\s]*/g, '').trim() || `Table ${i + 1}`}
+                                />
+                              ) : null
+                            ))}
+                          </div>
+                        );
+                      })()}
+
+                      {/* Expected output table */}
+                      {(() => {
+                        const sections = extractSqlSections(problem.description);
+                        const outputSec = sections.find(s =>
+                          s.table &&
+                          (s.label.toLowerCase().includes('output') || s.label.toLowerCase().includes('result'))
+                        );
+                        if (!outputSec?.table) return null;
+                        return (
+                          <div className="flex flex-col gap-2">
+                            <span className="text-[10px] text-muted uppercase font-mono tracking-wider">Expected Output</span>
+                            <SqlTable headers={outputSec.table.headers} rows={outputSec.table.rows} />
+                          </div>
+                        );
+                      })()}
+                    </div>
+                  ) : (
+                    // ── Regular testcase panel ──
+                    <div className="flex flex-col gap-3">
+                      <span className="text-muted">Enter testcase parameters:</span>
+                      <textarea
+                        value={customTestcaseInput}
+                        onChange={(e) => setCustomTestcaseInput(e.target.value)}
+                        placeholder={`[2,7,11,15]\n9`}
+                        spellCheck={false}
+                        className="w-full h-24 bg-card border border-border-light focus:border-hover focus:outline-none rounded-lg p-3 text-emerald-400 placeholder-line-text"
+                      />
+                      <span className="text-[10px] text-muted">
+                        Each line is one function argument in JSON format.
+                      </span>
+                      <span className="text-muted">Expected output:</span>
+                      <textarea
+                        value={customExpectedOutput}
+                        onChange={(e) => setCustomExpectedOutput(e.target.value)}
+                        placeholder={`[0,1]`}
+                        spellCheck={false}
+                        className="w-full h-12 bg-card border border-border-light focus:border-hover focus:outline-none rounded-lg p-3 text-emerald-400 placeholder-line-text"
+                      />
+                    </div>
+                  )
                 ) : (
                   <div className="flex flex-col gap-3">
                     {isEvaluating ? (
@@ -1349,20 +1646,56 @@ export default function Workspace({
                                     {tr.passed ? '✓ PASSED' : '✗ FAILED'}
                                   </span>
                                 </div>
-                                <div className="grid grid-cols-1 md:grid-cols-3 gap-2 text-[11px]">
-                                  <div className="bg-card p-2 rounded">
-                                    <span className="text-muted block text-[9px] mb-0.5 uppercase font-mono">Input:</span>
-                                    <span className="text-body">{tr.input}</span>
+                                {isSqlProblem ? (
+                                  // ── SQL result: try to parse and display as tables ──
+                                  <div className="flex flex-col gap-2 text-[11px]">
+                                    {(() => {
+                                      const tryParseTable = (raw: string) => {
+                                        if (!raw) return null;
+                                        const parsed = parseSqlAsciiTable(raw);
+                                        return parsed;
+                                      };
+                                      const expTable = tryParseTable(tr.expected || '');
+                                      const actTable = tryParseTable(tr.actual || '');
+                                      return (
+                                        <>
+                                          <div className="flex flex-col gap-1">
+                                            <span className="text-[9px] text-muted uppercase font-mono tracking-wider">Expected Result</span>
+                                            {expTable ? (
+                                              <SqlTable headers={expTable.headers} rows={expTable.rows} />
+                                            ) : (
+                                              <span className="text-emerald-400 font-mono">{tr.expected}</span>
+                                            )}
+                                          </div>
+                                          <div className="flex flex-col gap-1">
+                                            <span className="text-[9px] text-muted uppercase font-mono tracking-wider">Your Result</span>
+                                            {actTable ? (
+                                              <SqlTable headers={actTable.headers} rows={actTable.rows} />
+                                            ) : (
+                                              <span className={`font-mono ${tr.passed ? 'text-emerald-400' : 'text-rose-400'}`}>{tr.actual}</span>
+                                            )}
+                                          </div>
+                                        </>
+                                      );
+                                    })()}
                                   </div>
-                                  <div className="bg-card p-2 rounded">
-                                    <span className="text-muted block text-[9px] mb-0.5 uppercase font-mono">Expected:</span>
-                                    <span className="text-emerald-400">{tr.expected}</span>
+                                ) : (
+                                  // ── Regular algorithmic result ──
+                                  <div className="grid grid-cols-1 md:grid-cols-3 gap-2 text-[11px]">
+                                    <div className="bg-card p-2 rounded">
+                                      <span className="text-muted block text-[9px] mb-0.5 uppercase font-mono">Input:</span>
+                                      <span className="text-body">{tr.input}</span>
+                                    </div>
+                                    <div className="bg-card p-2 rounded">
+                                      <span className="text-muted block text-[9px] mb-0.5 uppercase font-mono">Expected:</span>
+                                      <span className="text-emerald-400">{tr.expected}</span>
+                                    </div>
+                                    <div className="bg-card p-2 rounded">
+                                      <span className="text-muted block text-[9px] mb-0.5 uppercase font-mono">Actual:</span>
+                                      <span className={tr.passed ? 'text-emerald-400 font-bold' : 'text-rose-400 font-bold'}>{tr.actual}</span>
+                                    </div>
                                   </div>
-                                  <div className="bg-card p-2 rounded">
-                                    <span className="text-muted block text-[9px] mb-0.5 uppercase font-mono">Actual:</span>
-                                    <span className={tr.passed ? 'text-emerald-400 font-bold' : 'text-rose-400 font-bold'}>{tr.actual}</span>
-                                  </div>
-                                </div>
+                                )}
 
                                 {tr.stdout && (
                                   <div className="mt-2 text-[10px] text-muted border-t border-border pt-1 font-mono">

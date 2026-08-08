@@ -15,6 +15,7 @@ const LANG_MAP: Record<string, any> = {
   'C++': 'Cpp',
   'Java': 'Java',
   'Go': 'Go',
+  'SQL': 'JavaScript',
 }
 
 const DISPLAY_STATUS_MAP: Record<string, string> = {
