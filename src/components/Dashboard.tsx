@@ -105,6 +105,27 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
   const [sortBy, setSortBy] = useState<'title' | 'difficulty' | 'acceptance'>('title');
   const [sortOrder, setSortOrder] = useState<'asc' | 'desc'>('asc');
 
+  // Real-time per-language progress (from submissions DB)
+  const [languageProgress, setLanguageProgress] = useState<Record<string, { solved: number; total: number }> | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    const load = async () => {
+      try {
+        const { data: { session } } = await supabase.auth.getSession();
+        if (!session?.user) return;
+        const res = await fetch(`/api/progress/languages?userId=${session.user.id}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (!cancelled) setLanguageProgress(data.languages || null);
+      } catch {
+        // keep hardcoded fallback
+      }
+    };
+    load();
+    return () => { cancelled = true; };
+  }, []);
+
   useEffect(() => {
     setDisplayName(userProfile?.name || userName || 'Coder');
   }, [userProfile, userName]);
@@ -201,14 +222,6 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
     { name: 'Easy', value: solvedProblemIds.filter(id => PROBLEMS_DATA.find(p => p.id === id)?.difficulty === 'Easy').length, color: '#00C853' },
     { name: 'Medium', value: solvedProblemIds.filter(id => PROBLEMS_DATA.find(p => p.id === id)?.difficulty === 'Medium').length, color: '#D97706' },
     { name: 'Hard', value: solvedProblemIds.filter(id => PROBLEMS_DATA.find(p => p.id === id)?.difficulty === 'Hard').length, color: '#DC2626' }
-  ];
-
-  const leaderboard = [
-    { rank: 1, name: 'algo_sorcerer', score: 3480, streak: 42 },
-    { rank: 2, name: 'callback_hero', score: 2950, streak: 18 },
-    { rank: 3, name: displayName || 'You', score: 1000 + xp, streak: streak, isUser: true },
-    { rank: 4, name: 'byte_cruncher', score: 940, streak: 9 },
-    { rank: 5, name: 'kernel_guru', score: 810, streak: 4 }
   ];
 
   const achievements = [
@@ -372,15 +385,17 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
         <div className="relative w-full">
           <div className="flex gap-5 overflow-x-auto pb-4 pt-1 px-1 snap-x scroll-smooth custom-scrollbar">
             {[
-              { name: 'C++', total: 40, completed: 12, estLeft: '28 lessons left', lastUsed: 'Accessed 2h ago', diff: 'Medium', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
-              { name: 'Python', total: 30, completed: 18, estLeft: '12 lessons left', lastUsed: 'Accessed 1d ago', diff: 'Easy', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
-              { name: 'Java', total: 45, completed: 15, estLeft: '30 lessons left', lastUsed: 'Accessed 3d ago', diff: 'Hard', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
-              { name: 'JavaScript', total: 25, completed: 19, estLeft: '6 lessons left', lastUsed: 'Accessed 5h ago', diff: 'Easy', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
-              { name: 'SQL', total: 35, completed: 10, estLeft: '25 lessons left', lastUsed: 'Accessed 1w ago', diff: 'Easy', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
-              { name: 'React', total: 50, completed: 25, estLeft: '25 lessons left', lastUsed: 'Accessed 4d ago', diff: 'Medium', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
-              { name: 'Node.js', total: 38, completed: 8, estLeft: '30 lessons left', lastUsed: 'Accessed 2w ago', diff: 'Hard', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' }
+              { name: 'C++', total: 1407, completed: 0, estLeft: 'No activity yet', lastUsed: 'No activity yet', diff: 'Medium', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
+              { name: 'Python', total: 1407, completed: 0, estLeft: 'No activity yet', lastUsed: 'No activity yet', diff: 'Easy', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
+              { name: 'Java', total: 1407, completed: 0, estLeft: 'No activity yet', lastUsed: 'No activity yet', diff: 'Medium', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
+              { name: 'JavaScript', total: 1407, completed: 0, estLeft: 'No activity yet', lastUsed: 'No activity yet', diff: 'Easy', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' },
+              { name: 'Go', total: 1407, completed: 0, estLeft: 'No activity yet', lastUsed: 'No activity yet', diff: 'Medium', barColor: 'bg-primary shadow-[0_0_8px_rgba(0,122,51,0.35)]' }
             ].map((lang) => {
-              const progressPercent = Math.min(100, Math.floor((lang.completed / lang.total) * 100));
+              const real = languageProgress?.[lang.name];
+              const completed = real ? real.solved : lang.completed;
+              const total = real ? real.total : lang.total;
+              const progressPercent = Math.min(100, total > 0 ? Math.floor((completed / total) * 100) : 0);
+              const estLeft = real ? `${total - completed} lessons left` : lang.estLeft;
               return (
                 <div 
                   key={lang.name}
@@ -390,7 +405,7 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
                     <div className="flex items-center gap-3">
                       <div className="flex flex-col leading-none">
                         <h4 className="text-[13.5px] font-black text-text-main group-hover:text-primary transition-colors">{lang.name}</h4>
-                        <span className="text-[9px] text-text-muted font-mono font-bold mt-1 uppercase">{lang.lastUsed}</span>
+                        <span className="text-[9px] text-text-muted font-mono font-bold mt-1 uppercase">{real ? `${completed} solved` : lang.lastUsed}</span>
                       </div>
                     </div>
                     <Badge variant={lang.diff === 'Easy' ? 'easy' : lang.diff === 'Medium' ? 'medium' : 'hard'}>
@@ -400,13 +415,13 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
 
                   <div className="flex flex-col gap-2">
                     <div className="flex justify-between items-center text-[10px] font-mono font-bold text-text-muted">
-                      <span>{lang.completed}/{lang.total} lessons</span>
+                      <span>{completed}/{total} lessons</span>
                       <span className="text-text-main">{progressPercent}%</span>
                     </div>
                     <div className="w-full h-1.5 bg-hover rounded-full overflow-hidden">
                       <div className={`h-full ${lang.barColor} rounded-full transition-all duration-500`} style={{ width: `${progressPercent}%` }} />
                     </div>
-                    <span className="text-[9.5px] text-text-muted font-mono font-bold mt-1 leading-none">{lang.estLeft}</span>
+                    <span className="text-[9.5px] text-text-muted font-mono font-bold mt-1 leading-none">{estLeft}</span>
                   </div>
 
                   <Button 
@@ -456,8 +471,8 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
         </div>
       </div>
 
-      {/* 5. Contests & Leaderboard */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 border-t border-border-card/65 pt-5">
+      {/* 5. Upcoming Contests */}
+      <div className="grid grid-cols-1 gap-4 border-t border-border-card/65 pt-5">
         <Link href="/test-arena" className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs hover:border-primary/20 transition-all">
           <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5 mb-3"><Trophy className="w-4 h-4 text-primary" /> Upcoming Contests</h4>
           <div className="flex flex-col gap-2.5">
@@ -473,25 +488,6 @@ export default function Dashboard({ userProfile = null, solvedProblemIds, onSele
           </div>
           <div className="mt-3 text-[10px] font-mono font-bold text-primary flex items-center gap-1">View all contests <ArrowRight className="w-3 h-3" /></div>
         </Link>
-
-        <div className="bg-bg-card border border-border-card rounded-xl p-5 shadow-xs">
-          <h4 className="text-xs font-bold uppercase tracking-wider font-mono text-text-main flex items-center gap-1.5 mb-3"><Award className="w-4 h-4 text-primary" /> Global Leaderboard</h4>
-          <div className="flex flex-col gap-2">
-            {leaderboard.map((entry) => (
-              <div key={entry.rank} className={`flex items-center justify-between text-xs py-1 px-2 rounded ${entry.isUser ? 'bg-primary/10 border border-primary/20' : ''}`}>
-                <div className="flex items-center gap-2">
-                  <span className="font-mono font-bold text-text-muted w-4">#{entry.rank}</span>
-                  <span className="font-bold text-text-main">{entry.name}</span>
-                  {entry.isUser && <Badge variant="easy">You</Badge>}
-                </div>
-                <div className="flex items-center gap-2">
-                  <span className="font-mono text-text-muted">{entry.country}</span>
-                  <span className="font-mono font-bold text-text-main">{entry.score.toLocaleString()}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
 
       {/* 6. Go to Practice Arena CTA */}
